@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { projects, filterProjects, evaluateChoice } from '../lib/catalog.mjs';
+import { projects, tracks, filterProjects, evaluateChoice } from '../lib/catalog.mjs';
 
 test('catalog has unique IDs and inspectable evidence links', () => {
   assert.equal(new Set(projects.map(p => p.id)).size, projects.length);
@@ -10,6 +10,18 @@ test('catalog has unique IDs and inspectable evidence links', () => {
     assert.ok(p.limitations.length > 40);
     assert.ok(p.provenance.length > 40);
   }
+});
+test('six core projects are organized into four recruiter-facing tracks', () => {
+  assert.deepEqual(tracks.map(track => track.id), ['response', 'code-model', 'language-search', 'annotation']);
+  assert.deepEqual(
+    Object.fromEntries(tracks.map(track => [track.id, projects.filter(project => project.track === track.id).map(project => project.id)])),
+    {
+      response: ['bilingual'],
+      'code-model': ['regression', 'code'],
+      'language-search': ['search', 'localization'],
+      annotation: ['coco'],
+    },
+  );
 });
 test('filters support skill matching, combined text and empty results', () => {
   assert.deepEqual(filterProjects(projects, 'all', 'COCO').map(p => p.id), ['coco']);

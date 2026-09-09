@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 const html = readFileSync(new URL('../out/index.html', import.meta.url), 'utf8');
-for (const phrase of ['Good evaluation','Bilingual response evaluation','COCO annotation quality audit','Regression model benchmark','Code evaluation benchmark','Chinese search relevance','Mandarin localization QA','100 items were reviewed','September 2026']) assert.ok(html.includes(phrase), `Missing rendered content: ${phrase}`);
+for (const phrase of ['2026 PUBLIC EDITION','Six case studies. Four connected disciplines.','AI Response Evaluation','Code and Model Evaluation','Chinese Language and Search Quality','Annotation Quality','Bilingual response evaluation','COCO annotation quality audit','Regression model benchmark','Code evaluation benchmark','Chinese search relevance','Mandarin localization QA','100 items were reviewed','AUGUST–SEPTEMBER 2026']) assert.ok(html.includes(phrase), `Missing rendered content: ${phrase}`);
 assert.ok(html.includes('Skip to content'));
 assert.ok(html.includes('aria-live="polite"'));
 for(const forbidden of ['mailto:', 'tel:', '2023-Present', '/downloads/']) assert.ok(!html.includes(forbidden), `Unexpected private or stale content: ${forbidden}`);

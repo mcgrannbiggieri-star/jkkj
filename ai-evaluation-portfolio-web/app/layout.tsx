@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import './globals.css';
 export const metadata: Metadata = {
-  title: 'Jinkun Huang | AI Evaluation & Engineering',
-  description: 'Independent evaluation projects with inspectable methods, reproducible results and explicit evidence limits.',
+  title: 'AI Evaluation & Engineering Portfolio | Jinkun Huang',
+  description: '2026 public portfolio edition: six inspectable case studies across AI response, code and model evaluation, Chinese language and search quality, and annotation QA.',
 };
 export default function RootLayout({children}: Readonly<{children: React.ReactNode}>) {
   return <html lang="en"><body>{children}</body></html>;

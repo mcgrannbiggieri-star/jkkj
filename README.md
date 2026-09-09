@@ -1,35 +1,38 @@
-# Jinkun Huang — Engineering & AI Evaluation Portfolio
+# AI Evaluation & Engineering Portfolio — 2026 Public Edition
 
-Four independent, inspectable projects: executable code review, Chinese search relevance, Mandarin language QA, and a React / Next.js portfolio interface.
+[**View the portfolio website →**](https://mcgrannbiggieri-star.github.io/jkkj/)
 
-**Publication context:** These project editions were made with AI assistance in **September 2026**. Synthetic samples, authored labels and teaching examples are explicitly documented in each project. This repository existed as an empty container before these files were added; its earlier creation date does not establish earlier creation of these projects.
+This portfolio was consolidated and published in 2026 to demonstrate evaluation and engineering methods developed through project-based work since 2023. All public examples use synthetic, constructed, or public data and do not disclose client materials.
 
-## Explore the projects
+The website is the primary viewing experience. The repositories provide the underlying methods, datasets, executable checks, outputs, and evidence boundaries for technical review.
 
-| Project | What you can inspect | Evidence |
+## Six core case studies
+
+| Professional focus | Case study | Evidence at a glance |
 |---|---|---|
-| [Code Evaluation Benchmark](ai-code-evaluation-benchmark/) | Requirements, paired constructed Python candidates, failure reasons and exact case outcomes | 20 tasks · 40 candidates · 240 executed checks |
-| [Chinese Search Relevance](chinese-search-relevance-evaluation/) | Query intent, graded relevance, deterministic baseline and per-query diagnostics | 40 queries · 120 candidate snippets · macro nDCG@3 0.7999 on this fixture |
-| [Mandarin Annotation & Localization QA](mandarin-annotation-localization-qa/) | Context, intent labels, terminology, proposed corrections and mechanical rules | 48 examples · 32 deliberately flawed records · 8 intents |
-| [AI Evaluation Portfolio Web](ai-evaluation-portfolio-web/) | React / Next.js / TypeScript source, skill filters and interactive review exercise | Static build · six linked projects · tested filter/decision logic |
+| AI Response Evaluation | [Bilingual LLM Response Evaluation](https://github.com/mcgrannbiggieri-star/bilingual-llm-evaluation) | 60 prompt instances · 120 responses · two scoring runs |
+| Code and Model Evaluation | [Code Evaluation Benchmark](ai-code-evaluation-benchmark/) | 20 tasks · 40 constructed candidates · 240 executed checks |
+| Code and Model Evaluation | [Regression Model Benchmark](https://github.com/mcgrannbiggieri-star/regression-model-benchmark) | 20,640 rows · eight features · held-out evaluation |
+| Chinese Language and Search Quality | [Chinese Search Relevance Evaluation](chinese-search-relevance-evaluation/) | 40 synthetic queries · 120 candidate snippets · query-level diagnostics |
+| Chinese Language and Search Quality | [Mandarin Annotation and Localization QA](mandarin-annotation-localization-qa/) | 48 examples · eight intents · auditable corrections |
+| Annotation Quality | [COCO Annotation Quality Audit](https://github.com/mcgrannbiggieri-star/coco-annotation-quality-audit) | 300 images · 2,168 annotations · 77 categories |
 
-## Quick review
+## Portfolio presentation layer
 
-Start with a project's README, inspect the source data and method, then open its generated results. Every project includes commands to rerun its checks from that project directory. The Python evaluation paths use the standard library; optional PNG generation requires Pillow. The web project uses Node.js and npm.
+The [React / Next.js portfolio source](ai-evaluation-portfolio-web/) organizes the six case studies into four connected professional disciplines, supports category and text filtering, and includes an interactive evidence-review exercise. It is the viewing layer rather than a seventh core AI evaluation case study.
 
-![Code evaluation overview](ai-code-evaluation-benchmark/results/overview.svg)
+![Portfolio website preview](ai-evaluation-portfolio-web/artifacts/page-preview.png)
 
-## Evidence boundaries
+## How to review the evidence
 
-- The code candidates are constructed fixtures, not sampled outputs from actual AI models. Execute only trusted code; the subprocess runner is not a security sandbox.
-- Search labels and language annotations are authored examples, not independently collected human gold judgments.
-- Results measure the documented fixture and workflow. They do not establish production performance, historical employment, platform affiliation or past client delivery.
-- New source and publication dates are preserved. No historical commits or platform relationships are fabricated.
+Open a case study README, inspect its source data and method, then review the generated results. Each project explains what its evidence supports and where its conclusions stop. The Python projects include commands to rerun their checks; the portfolio interface includes automated logic tests and a production static build.
 
-## Earlier public projects
+## Publication context and evidence boundaries
 
-- [Bilingual LLM evaluation](https://github.com/mcgrannbiggieri-star/bilingual-llm-evaluation)
-- [COCO annotation quality audit](https://github.com/mcgrannbiggieri-star/coco-annotation-quality-audit)
-- [Regression model benchmark](https://github.com/mcgrannbiggieri-star/regression-model-benchmark)
+- The public portfolio was consolidated in August and September 2026. Repository and commit dates remain unchanged and visible.
+- Constructed code candidates are teaching fixtures rather than sampled outputs from deployed AI models.
+- Search labels and language annotations are authored examples rather than independently collected human gold judgments.
+- Public case studies demonstrate transferable evaluation and engineering methods. They do not establish platform affiliation, historical employment, client delivery, or production performance.
+- The repository existed as an empty container before these files were added; its earlier creation date does not establish earlier creation of the projects.
 
-For Turing or another application, each project directory has its own stable GitHub URL. Describe these as independent portfolio work and use the actual project period; a skills match does not make a portfolio a client's deliverable.
+For a role-specific application, link directly to the one or two case studies that best match the position. Use the portfolio website when a reviewer needs the complete professional overview.

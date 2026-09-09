@@ -1,6 +1,8 @@
-# AI Evaluation Portfolio — Public Source Edition
+# AI Evaluation & Engineering Portfolio — 2026 Public Edition
 
-A responsive React / Next.js / TypeScript portfolio that lets a reviewer browse evidence by skill, search projects, inspect provenance and limitations, and try a self-contained evaluation decision.
+A responsive React / Next.js / TypeScript presentation layer for six inspectable case studies across AI response evaluation, code and model evaluation, Chinese language and search quality, and annotation QA.
+
+**Public portfolio:** https://mcgrannbiggieri-star.github.io/jkkj/
 
 ![Actual built page preview](artifacts/page-preview.png)
 
