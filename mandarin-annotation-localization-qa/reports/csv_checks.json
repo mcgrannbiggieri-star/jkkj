@@ -1,0 +1,8 @@
+{
+  "records_csv_matches_json": true,
+  "csv_record_count": 48,
+  "clean_export_record_count": 48,
+  "clean_export_rule_hits": 0,
+  "list_encoding": "JSON arrays in quoted CSV cells",
+  "encoding": "UTF-8 with BOM"
+}

@@ -1,0 +1,1985 @@
+[
+  {
+    "id": "01_factorial",
+    "title": "Factorial",
+    "specification": "Return n! for integer n >= 0. Invalid inputs raise ValueError; booleans are not integers.",
+    "error_label": "off_by_one",
+    "rationale": "Exclusive upper bound omits the final factor.",
+    "cases": [
+      {
+        "id": "c1",
+        "category": "normal",
+        "input": 5,
+        "expected": {
+          "kind": "value",
+          "value": 120
+        }
+      },
+      {
+        "id": "c2",
+        "category": "normal",
+        "input": 3,
+        "expected": {
+          "kind": "value",
+          "value": 6
+        }
+      },
+      {
+        "id": "c3",
+        "category": "boundary",
+        "input": 0,
+        "expected": {
+          "kind": "value",
+          "value": 1
+        }
+      },
+      {
+        "id": "c4",
+        "category": "boundary",
+        "input": 1,
+        "expected": {
+          "kind": "value",
+          "value": 1
+        }
+      },
+      {
+        "id": "c5",
+        "category": "invalid",
+        "input": -1,
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      },
+      {
+        "id": "c6",
+        "category": "invalid",
+        "input": true,
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "role": "reference",
+        "code": "def solve(x):\n    if not (type(x) is int and x >= 0):\n        raise ValueError(\"Invalid input\")\n    result = 1\n    for n in range(2, x + 1): result *= n\n    return result\n"
+      },
+      {
+        "id": "B",
+        "role": "constructed_error",
+        "code": "def solve(x):\n    if not (type(x) is int and x >= 0):\n        raise ValueError(\"Invalid input\")\n    result = 1\n    for n in range(2, x): result *= n\n    return result\n"
+      }
+    ]
+  },
+  {
+    "id": "02_prime",
+    "title": "Primality",
+    "specification": "Return whether nonnegative integer n is prime. Invalid inputs raise ValueError; booleans are not integers.",
+    "error_label": "square_boundary",
+    "rationale": "Excluding the square-root divisor misclassifies perfect squares.",
+    "cases": [
+      {
+        "id": "c1",
+        "category": "normal",
+        "input": 17,
+        "expected": {
+          "kind": "value",
+          "value": true
+        }
+      },
+      {
+        "id": "c2",
+        "category": "normal",
+        "input": 9,
+        "expected": {
+          "kind": "value",
+          "value": false
+        }
+      },
+      {
+        "id": "c3",
+        "category": "boundary",
+        "input": 2,
+        "expected": {
+          "kind": "value",
+          "value": true
+        }
+      },
+      {
+        "id": "c4",
+        "category": "boundary",
+        "input": 4,
+        "expected": {
+          "kind": "value",
+          "value": false
+        }
+      },
+      {
+        "id": "c5",
+        "category": "invalid",
+        "input": -2,
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      },
+      {
+        "id": "c6",
+        "category": "invalid",
+        "input": "7",
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "role": "constructed_error",
+        "code": "def solve(x):\n    if not (type(x) is int and x >= 0):\n        raise ValueError(\"Invalid input\")\n    if x < 2: return False\n    return all(x % d for d in range(2, __import__(\"math\").isqrt(x)))\n"
+      },
+      {
+        "id": "B",
+        "role": "reference",
+        "code": "def solve(x):\n    if not (type(x) is int and x >= 0):\n        raise ValueError(\"Invalid input\")\n    if x < 2: return False\n    return all(x % d for d in range(2, __import__(\"math\").isqrt(x) + 1))\n"
+      }
+    ]
+  },
+  {
+    "id": "03_median",
+    "title": "Median",
+    "specification": "Return the median of a nonempty integer list; odd length returns int, even length float. Invalid inputs raise ValueError; booleans are not integers.",
+    "error_label": "even_length",
+    "rationale": "Upper middle alone does not implement the even-length median.",
+    "cases": [
+      {
+        "id": "c1",
+        "category": "normal",
+        "input": [
+          3,
+          1,
+          2
+        ],
+        "expected": {
+          "kind": "value",
+          "value": 2
+        }
+      },
+      {
+        "id": "c2",
+        "category": "normal",
+        "input": [
+          1,
+          4,
+          2,
+          3
+        ],
+        "expected": {
+          "kind": "value",
+          "value": 2.5
+        }
+      },
+      {
+        "id": "c3",
+        "category": "boundary",
+        "input": [
+          7
+        ],
+        "expected": {
+          "kind": "value",
+          "value": 7
+        }
+      },
+      {
+        "id": "c4",
+        "category": "boundary",
+        "input": [
+          0,
+          0
+        ],
+        "expected": {
+          "kind": "value",
+          "value": 0.0
+        }
+      },
+      {
+        "id": "c5",
+        "category": "invalid",
+        "input": [],
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      },
+      {
+        "id": "c6",
+        "category": "invalid",
+        "input": [
+          1,
+          "2"
+        ],
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "role": "reference",
+        "code": "def solve(x):\n    if not (isinstance(x, list) and all(type(v) is int for v in x) and len(x) > 0):\n        raise ValueError(\"Invalid input\")\n    v = sorted(x)\n    n = len(v)\n    return v[n // 2] if n % 2 else (v[n // 2 - 1] + v[n // 2]) / 2\n"
+      },
+      {
+        "id": "B",
+        "role": "constructed_error",
+        "code": "def solve(x):\n    if not (isinstance(x, list) and all(type(v) is int for v in x) and len(x) > 0):\n        raise ValueError(\"Invalid input\")\n    v = sorted(x)\n    return v[len(v) // 2]\n"
+      }
+    ]
+  },
+  {
+    "id": "04_brackets",
+    "title": "Balanced brackets",
+    "specification": "Return whether a string containing only ()[]{} is properly nested. Empty is balanced. Invalid inputs raise ValueError; booleans are not integers.",
+    "error_label": "order_ignored",
+    "rationale": "Matching counts cannot establish correct nesting or order.",
+    "cases": [
+      {
+        "id": "c1",
+        "category": "normal",
+        "input": "([])",
+        "expected": {
+          "kind": "value",
+          "value": true
+        }
+      },
+      {
+        "id": "c2",
+        "category": "normal",
+        "input": "([)]",
+        "expected": {
+          "kind": "value",
+          "value": false
+        }
+      },
+      {
+        "id": "c3",
+        "category": "boundary",
+        "input": "",
+        "expected": {
+          "kind": "value",
+          "value": true
+        }
+      },
+      {
+        "id": "c4",
+        "category": "boundary",
+        "input": ")(",
+        "expected": {
+          "kind": "value",
+          "value": false
+        }
+      },
+      {
+        "id": "c5",
+        "category": "invalid",
+        "input": "a",
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      },
+      {
+        "id": "c6",
+        "category": "invalid",
+        "input": 12,
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "role": "constructed_error",
+        "code": "def solve(x):\n    if not (type(x) is str and all(c in '()[]{}' for c in x)):\n        raise ValueError(\"Invalid input\")\n    return all(x.count(a) == x.count(b) for a, b in [('(', ')'), ('[', ']'), ('{', '}')])\n"
+      },
+      {
+        "id": "B",
+        "role": "reference",
+        "code": "def solve(x):\n    if not (type(x) is str and all(c in '()[]{}' for c in x)):\n        raise ValueError(\"Invalid input\")\n    stack = []\n    for c in x:\n        if c in '([{': stack.append(c)\n        elif not stack or stack.pop() != {')': '(', ']': '[', '}': '{'}[c]: return False\n    return not stack\n"
+      }
+    ]
+  },
+  {
+    "id": "05_unique",
+    "title": "Stable deduplication",
+    "specification": "Remove duplicate integers while preserving first occurrence order. Invalid inputs raise ValueError; booleans are not integers.",
+    "error_label": "order_lost",
+    "rationale": "Sorting the set changes the required stable order.",
+    "cases": [
+      {
+        "id": "c1",
+        "category": "normal",
+        "input": [
+          3,
+          1,
+          3,
+          2
+        ],
+        "expected": {
+          "kind": "value",
+          "value": [
+            3,
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "category": "normal",
+        "input": [
+          2,
+          2,
+          1
+        ],
+        "expected": {
+          "kind": "value",
+          "value": [
+            2,
+            1
+          ]
+        }
+      },
+      {
+        "id": "c3",
+        "category": "boundary",
+        "input": [],
+        "expected": {
+          "kind": "value",
+          "value": []
+        }
+      },
+      {
+        "id": "c4",
+        "category": "boundary",
+        "input": [
+          1
+        ],
+        "expected": {
+          "kind": "value",
+          "value": [
+            1
+          ]
+        }
+      },
+      {
+        "id": "c5",
+        "category": "invalid",
+        "input": [
+          true
+        ],
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      },
+      {
+        "id": "c6",
+        "category": "invalid",
+        "input": null,
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "role": "reference",
+        "code": "def solve(x):\n    if not (isinstance(x, list) and all(type(v) is int for v in x)):\n        raise ValueError(\"Invalid input\")\n    return list(dict.fromkeys(x))\n"
+      },
+      {
+        "id": "B",
+        "role": "constructed_error",
+        "code": "def solve(x):\n    if not (isinstance(x, list) and all(type(v) is int for v in x)):\n        raise ValueError(\"Invalid input\")\n    return sorted(set(x))\n"
+      }
+    ]
+  },
+  {
+    "id": "06_flatten",
+    "title": "One-level flatten",
+    "specification": "Concatenate a list of integer lists in order, flattening exactly one level. Invalid inputs raise ValueError; booleans are not integers.",
+    "error_label": "data_loss",
+    "rationale": "Selecting the first element silently drops the rest of each row.",
+    "cases": [
+      {
+        "id": "c1",
+        "category": "normal",
+        "input": [
+          [
+            1,
+            2
+          ],
+          [
+            3
+          ]
+        ],
+        "expected": {
+          "kind": "value",
+          "value": [
+            1,
+            2,
+            3
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "category": "normal",
+        "input": [
+          [],
+          [
+            4,
+            5
+          ]
+        ],
+        "expected": {
+          "kind": "value",
+          "value": [
+            4,
+            5
+          ]
+        }
+      },
+      {
+        "id": "c3",
+        "category": "boundary",
+        "input": [],
+        "expected": {
+          "kind": "value",
+          "value": []
+        }
+      },
+      {
+        "id": "c4",
+        "category": "boundary",
+        "input": [
+          []
+        ],
+        "expected": {
+          "kind": "value",
+          "value": []
+        }
+      },
+      {
+        "id": "c5",
+        "category": "invalid",
+        "input": [
+          1,
+          2
+        ],
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      },
+      {
+        "id": "c6",
+        "category": "invalid",
+        "input": [
+          [
+            [
+              1
+            ]
+          ]
+        ],
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "role": "constructed_error",
+        "code": "def solve(x):\n    if not (isinstance(x, list) and all(isinstance(row, list) and all(type(v) is int for v in row) for row in x)):\n        raise ValueError(\"Invalid input\")\n    return [row[0] for row in x if row]\n"
+      },
+      {
+        "id": "B",
+        "role": "reference",
+        "code": "def solve(x):\n    if not (isinstance(x, list) and all(isinstance(row, list) and all(type(v) is int for v in row) for row in x)):\n        raise ValueError(\"Invalid input\")\n    return [v for row in x for v in row]\n"
+      }
+    ]
+  },
+  {
+    "id": "07_intervals",
+    "title": "Merge closed intervals",
+    "specification": "Merge sorted or unsorted closed integer intervals [start,end] where start <= end. Touching intervals merge. Invalid inputs raise ValueError; booleans are not integers.",
+    "error_label": "endpoint_semantics",
+    "rationale": "Strict overlap fails to merge intervals that share an endpoint.",
+    "cases": [
+      {
+        "id": "c1",
+        "category": "normal",
+        "input": [
+          [
+            4,
+            6
+          ],
+          [
+            1,
+            5
+          ]
+        ],
+        "expected": {
+          "kind": "value",
+          "value": [
+            [
+              1,
+              6
+            ]
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "category": "normal",
+        "input": [
+          [
+            1,
+            2
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "expected": {
+          "kind": "value",
+          "value": [
+            [
+              1,
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "c3",
+        "category": "boundary",
+        "input": [],
+        "expected": {
+          "kind": "value",
+          "value": []
+        }
+      },
+      {
+        "id": "c4",
+        "category": "boundary",
+        "input": [
+          [
+            1,
+            1
+          ],
+          [
+            1,
+            2
+          ]
+        ],
+        "expected": {
+          "kind": "value",
+          "value": [
+            [
+              1,
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "c5",
+        "category": "invalid",
+        "input": [
+          [
+            3,
+            1
+          ]
+        ],
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      },
+      {
+        "id": "c6",
+        "category": "invalid",
+        "input": [
+          [
+            1,
+            "2"
+          ]
+        ],
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "role": "reference",
+        "code": "def solve(x):\n    if not (isinstance(x, list) and all(isinstance(v, list) and len(v) == 2 and all(type(n) is int for n in v) and v[0] <= v[1] for v in x)):\n        raise ValueError(\"Invalid input\")\n    out = []\n    for lo, hi in sorted(x):\n        if out and lo <= out[-1][1]: out[-1][1] = max(out[-1][1], hi)\n        else: out.append([lo, hi])\n    return out\n"
+      },
+      {
+        "id": "B",
+        "role": "constructed_error",
+        "code": "def solve(x):\n    if not (isinstance(x, list) and all(isinstance(v, list) and len(v) == 2 and all(type(n) is int for n in v) and v[0] <= v[1] for v in x)):\n        raise ValueError(\"Invalid input\")\n    out = []\n    for lo, hi in sorted(x):\n        if out and lo < out[-1][1]: out[-1][1] = max(out[-1][1], hi)\n        else: out.append([lo, hi])\n    return out\n"
+      }
+    ]
+  },
+  {
+    "id": "08_search",
+    "title": "First matching index",
+    "specification": "Input is {values: sorted integer list, target: integer}. Return the first matching index, or -1. Invalid inputs raise ValueError; booleans are not integers.",
+    "error_label": "duplicate_index",
+    "rationale": "Rightmost match violates the first-occurrence requirement.",
+    "cases": [
+      {
+        "id": "c1",
+        "category": "normal",
+        "input": {
+          "values": [
+            1,
+            2,
+            2,
+            3
+          ],
+          "target": 2
+        },
+        "expected": {
+          "kind": "value",
+          "value": 1
+        }
+      },
+      {
+        "id": "c2",
+        "category": "normal",
+        "input": {
+          "values": [
+            1,
+            3
+          ],
+          "target": 2
+        },
+        "expected": {
+          "kind": "value",
+          "value": -1
+        }
+      },
+      {
+        "id": "c3",
+        "category": "boundary",
+        "input": {
+          "values": [],
+          "target": 1
+        },
+        "expected": {
+          "kind": "value",
+          "value": -1
+        }
+      },
+      {
+        "id": "c4",
+        "category": "boundary",
+        "input": {
+          "values": [
+            5,
+            5
+          ],
+          "target": 5
+        },
+        "expected": {
+          "kind": "value",
+          "value": 0
+        }
+      },
+      {
+        "id": "c5",
+        "category": "invalid",
+        "input": {
+          "values": [
+            2,
+            1
+          ],
+          "target": 1
+        },
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      },
+      {
+        "id": "c6",
+        "category": "invalid",
+        "input": {
+          "values": [
+            1
+          ],
+          "target": true
+        },
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "role": "constructed_error",
+        "code": "def solve(x):\n    if not (isinstance(x, dict) and set(x) == {'values', 'target'} and isinstance(x['values'], list) and all(type(v) is int for v in x['values']) and x['values'] == sorted(x['values']) and type(x['target']) is int):\n        raise ValueError(\"Invalid input\")\n    v = x['values']\n    t = x['target']\n    i = __import__('bisect').bisect_right(v, t) - 1\n    return i if i >= 0 and v[i] == t else -1\n"
+      },
+      {
+        "id": "B",
+        "role": "reference",
+        "code": "def solve(x):\n    if not (isinstance(x, dict) and set(x) == {'values', 'target'} and isinstance(x['values'], list) and all(type(v) is int for v in x['values']) and x['values'] == sorted(x['values']) and type(x['target']) is int):\n        raise ValueError(\"Invalid input\")\n    v = x['values']\n    t = x['target']\n    i = __import__('bisect').bisect_left(v, t)\n    return i if i < len(v) and v[i] == t else -1\n"
+      }
+    ]
+  },
+  {
+    "id": "09_chunk",
+    "title": "Fixed-size chunks",
+    "specification": "Input is {values: integer list, size: positive integer}. Include a final partial chunk. Invalid inputs raise ValueError; booleans are not integers.",
+    "error_label": "tail_dropped",
+    "rationale": "Only full chunks are returned, losing a partial tail.",
+    "cases": [
+      {
+        "id": "c1",
+        "category": "normal",
+        "input": {
+          "values": [
+            1,
+            2,
+            3
+          ],
+          "size": 2
+        },
+        "expected": {
+          "kind": "value",
+          "value": [
+            [
+              1,
+              2
+            ],
+            [
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "category": "normal",
+        "input": {
+          "values": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "size": 2
+        },
+        "expected": {
+          "kind": "value",
+          "value": [
+            [
+              1,
+              2
+            ],
+            [
+              3,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "id": "c3",
+        "category": "boundary",
+        "input": {
+          "values": [],
+          "size": 1
+        },
+        "expected": {
+          "kind": "value",
+          "value": []
+        }
+      },
+      {
+        "id": "c4",
+        "category": "boundary",
+        "input": {
+          "values": [
+            9
+          ],
+          "size": 3
+        },
+        "expected": {
+          "kind": "value",
+          "value": [
+            [
+              9
+            ]
+          ]
+        }
+      },
+      {
+        "id": "c5",
+        "category": "invalid",
+        "input": {
+          "values": [],
+          "size": 0
+        },
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      },
+      {
+        "id": "c6",
+        "category": "invalid",
+        "input": {
+          "values": [
+            1
+          ],
+          "size": true
+        },
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "role": "reference",
+        "code": "def solve(x):\n    if not (isinstance(x, dict) and set(x) == {'values', 'size'} and isinstance(x['values'], list) and all(type(v) is int for v in x['values']) and type(x['size']) is int and x['size'] > 0):\n        raise ValueError(\"Invalid input\")\n    v, n = x['values'], x['size']\n    return [v[i:i+n] for i in range(0, len(v), n)]\n"
+      },
+      {
+        "id": "B",
+        "role": "constructed_error",
+        "code": "def solve(x):\n    if not (isinstance(x, dict) and set(x) == {'values', 'size'} and isinstance(x['values'], list) and all(type(v) is int for v in x['values']) and type(x['size']) is int and x['size'] > 0):\n        raise ValueError(\"Invalid input\")\n    v, n = x['values'], x['size']\n    return [v[i:i+n] for i in range(0, len(v) - n + 1, n)]\n"
+      }
+    ]
+  },
+  {
+    "id": "10_rotate",
+    "title": "Rotate right",
+    "specification": "Input is {values: integer list, steps: nonnegative integer}. Rotate right modulo length; empty returns []. Invalid inputs raise ValueError; booleans are not integers.",
+    "error_label": "modulo_missing",
+    "rationale": "Steps larger than length must be reduced modulo length.",
+    "cases": [
+      {
+        "id": "c1",
+        "category": "normal",
+        "input": {
+          "values": [
+            1,
+            2,
+            3
+          ],
+          "steps": 1
+        },
+        "expected": {
+          "kind": "value",
+          "value": [
+            3,
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "category": "normal",
+        "input": {
+          "values": [
+            1,
+            2,
+            3
+          ],
+          "steps": 4
+        },
+        "expected": {
+          "kind": "value",
+          "value": [
+            3,
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "id": "c3",
+        "category": "boundary",
+        "input": {
+          "values": [],
+          "steps": 4
+        },
+        "expected": {
+          "kind": "value",
+          "value": []
+        }
+      },
+      {
+        "id": "c4",
+        "category": "boundary",
+        "input": {
+          "values": [
+            1,
+            2
+          ],
+          "steps": 0
+        },
+        "expected": {
+          "kind": "value",
+          "value": [
+            1,
+            2
+          ]
+        }
+      },
+      {
+        "id": "c5",
+        "category": "invalid",
+        "input": {
+          "values": [],
+          "steps": -1
+        },
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      },
+      {
+        "id": "c6",
+        "category": "invalid",
+        "input": {
+          "values": "abc",
+          "steps": 1
+        },
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "role": "constructed_error",
+        "code": "def solve(x):\n    if not (isinstance(x, dict) and set(x) == {'values', 'steps'} and isinstance(x['values'], list) and all(type(v) is int for v in x['values']) and type(x['steps']) is int and x['steps'] >= 0):\n        raise ValueError(\"Invalid input\")\n    v = x['values']\n    n = x['steps']\n    return v[-n:] + v[:-n] if n else v[:]\n"
+      },
+      {
+        "id": "B",
+        "role": "reference",
+        "code": "def solve(x):\n    if not (isinstance(x, dict) and set(x) == {'values', 'steps'} and isinstance(x['values'], list) and all(type(v) is int for v in x['values']) and type(x['steps']) is int and x['steps'] >= 0):\n        raise ValueError(\"Invalid input\")\n    v = x['values']\n    if not v: return []\n    n = x['steps'] % len(v)\n    return v[-n:] + v[:-n] if n else v[:]\n"
+      }
+    ]
+  },
+  {
+    "id": "11_rle",
+    "title": "Run-length encoding",
+    "specification": "Encode consecutive equal characters as [character, count] pairs. Accept any string. Invalid inputs raise ValueError; booleans are not integers.",
+    "error_label": "global_vs_local",
+    "rationale": "Global counts merge separate runs of the same character.",
+    "cases": [
+      {
+        "id": "c1",
+        "category": "normal",
+        "input": "aabb",
+        "expected": {
+          "kind": "value",
+          "value": [
+            [
+              "a",
+              2
+            ],
+            [
+              "b",
+              2
+            ]
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "category": "normal",
+        "input": "aba",
+        "expected": {
+          "kind": "value",
+          "value": [
+            [
+              "a",
+              1
+            ],
+            [
+              "b",
+              1
+            ],
+            [
+              "a",
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "id": "c3",
+        "category": "boundary",
+        "input": "",
+        "expected": {
+          "kind": "value",
+          "value": []
+        }
+      },
+      {
+        "id": "c4",
+        "category": "boundary",
+        "input": "x",
+        "expected": {
+          "kind": "value",
+          "value": [
+            [
+              "x",
+              1
+            ]
+          ]
+        }
+      },
+      {
+        "id": "c5",
+        "category": "invalid",
+        "input": [],
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      },
+      {
+        "id": "c6",
+        "category": "invalid",
+        "input": 4,
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "role": "reference",
+        "code": "def solve(x):\n    if not (type(x) is str):\n        raise ValueError(\"Invalid input\")\n    out = []\n    for c in x:\n        if out and out[-1][0] == c: out[-1][1] += 1\n        else: out.append([c, 1])\n    return out\n"
+      },
+      {
+        "id": "B",
+        "role": "constructed_error",
+        "code": "def solve(x):\n    if not (type(x) is str):\n        raise ValueError(\"Invalid input\")\n    return [[c, x.count(c)] for c in dict.fromkeys(x)]\n"
+      }
+    ]
+  },
+  {
+    "id": "12_words",
+    "title": "Whitespace word count",
+    "specification": "Count casefolded whitespace-delimited tokens. Punctuation remains part of each token. Invalid inputs raise ValueError; booleans are not integers.",
+    "error_label": "normalization",
+    "rationale": "Literal space splitting creates empty tokens and misses tabs; lower differs from casefold.",
+    "cases": [
+      {
+        "id": "c1",
+        "category": "normal",
+        "input": "Hello hello world",
+        "expected": {
+          "kind": "value",
+          "value": {
+            "hello": 2,
+            "world": 1
+          }
+        }
+      },
+      {
+        "id": "c2",
+        "category": "normal",
+        "input": "a\tb a",
+        "expected": {
+          "kind": "value",
+          "value": {
+            "a": 2,
+            "b": 1
+          }
+        }
+      },
+      {
+        "id": "c3",
+        "category": "boundary",
+        "input": "",
+        "expected": {
+          "kind": "value",
+          "value": {}
+        }
+      },
+      {
+        "id": "c4",
+        "category": "boundary",
+        "input": "Straße STRASSE",
+        "expected": {
+          "kind": "value",
+          "value": {
+            "strasse": 2
+          }
+        }
+      },
+      {
+        "id": "c5",
+        "category": "invalid",
+        "input": null,
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      },
+      {
+        "id": "c6",
+        "category": "invalid",
+        "input": [
+          "a"
+        ],
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "role": "constructed_error",
+        "code": "def solve(x):\n    if not (type(x) is str):\n        raise ValueError(\"Invalid input\")\n    return dict(__import__('collections').Counter(x.lower().split(' ')))\n"
+      },
+      {
+        "id": "B",
+        "role": "reference",
+        "code": "def solve(x):\n    if not (type(x) is str):\n        raise ValueError(\"Invalid input\")\n    return dict(__import__('collections').Counter(x.casefold().split()))\n"
+      }
+    ]
+  },
+  {
+    "id": "13_transpose",
+    "title": "Matrix transpose",
+    "specification": "Transpose a rectangular list of integer rows. [] and matrices with zero columns return []. Invalid inputs raise ValueError; booleans are not integers.",
+    "error_label": "rotation_vs_transpose",
+    "rationale": "Reversing rows before transposition rotates the matrix instead.",
+    "cases": [
+      {
+        "id": "c1",
+        "category": "normal",
+        "input": [
+          [
+            1,
+            2
+          ],
+          [
+            3,
+            4
+          ]
+        ],
+        "expected": {
+          "kind": "value",
+          "value": [
+            [
+              1,
+              3
+            ],
+            [
+              2,
+              4
+            ]
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "category": "normal",
+        "input": [
+          [
+            1,
+            2,
+            3
+          ]
+        ],
+        "expected": {
+          "kind": "value",
+          "value": [
+            [
+              1
+            ],
+            [
+              2
+            ],
+            [
+              3
+            ]
+          ]
+        }
+      },
+      {
+        "id": "c3",
+        "category": "boundary",
+        "input": [],
+        "expected": {
+          "kind": "value",
+          "value": []
+        }
+      },
+      {
+        "id": "c4",
+        "category": "boundary",
+        "input": [
+          [],
+          []
+        ],
+        "expected": {
+          "kind": "value",
+          "value": []
+        }
+      },
+      {
+        "id": "c5",
+        "category": "invalid",
+        "input": [
+          [
+            1
+          ],
+          [
+            2,
+            3
+          ]
+        ],
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      },
+      {
+        "id": "c6",
+        "category": "invalid",
+        "input": [
+          [
+            true
+          ]
+        ],
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "role": "reference",
+        "code": "def solve(x):\n    if not (isinstance(x, list) and all(isinstance(row, list) and all(type(v) is int for v in row) for row in x) and (not x or all(len(row) == len(x[0]) for row in x))):\n        raise ValueError(\"Invalid input\")\n    return [list(row) for row in zip(*x)]\n"
+      },
+      {
+        "id": "B",
+        "role": "constructed_error",
+        "code": "def solve(x):\n    if not (isinstance(x, list) and all(isinstance(row, list) and all(type(v) is int for v in row) for row in x) and (not x or all(len(row) == len(x[0]) for row in x))):\n        raise ValueError(\"Invalid input\")\n    return [list(row) for row in zip(*x[::-1])]\n"
+      }
+    ]
+  },
+  {
+    "id": "14_leap",
+    "title": "Gregorian leap year",
+    "specification": "Return whether a positive integer year is leap under the proleptic Gregorian rule. Invalid inputs raise ValueError; booleans are not integers.",
+    "error_label": "century_rule",
+    "rationale": "Years divisible by 100 but not 400 are not leap years.",
+    "cases": [
+      {
+        "id": "c1",
+        "category": "normal",
+        "input": 2024,
+        "expected": {
+          "kind": "value",
+          "value": true
+        }
+      },
+      {
+        "id": "c2",
+        "category": "normal",
+        "input": 2023,
+        "expected": {
+          "kind": "value",
+          "value": false
+        }
+      },
+      {
+        "id": "c3",
+        "category": "boundary",
+        "input": 1900,
+        "expected": {
+          "kind": "value",
+          "value": false
+        }
+      },
+      {
+        "id": "c4",
+        "category": "boundary",
+        "input": 2000,
+        "expected": {
+          "kind": "value",
+          "value": true
+        }
+      },
+      {
+        "id": "c5",
+        "category": "invalid",
+        "input": 0,
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      },
+      {
+        "id": "c6",
+        "category": "invalid",
+        "input": 2024.0,
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "role": "constructed_error",
+        "code": "def solve(x):\n    if not (type(x) is int and x > 0):\n        raise ValueError(\"Invalid input\")\n    return x % 4 == 0\n"
+      },
+      {
+        "id": "B",
+        "role": "reference",
+        "code": "def solve(x):\n    if not (type(x) is int and x > 0):\n        raise ValueError(\"Invalid input\")\n    return x % 4 == 0 and (x % 100 != 0 or x % 400 == 0)\n"
+      }
+    ]
+  },
+  {
+    "id": "15_gcd",
+    "title": "Greatest common divisor",
+    "specification": "Input is a two-integer list. Return the nonnegative GCD; gcd(0,0) = 0. Invalid inputs raise ValueError; booleans are not integers.",
+    "error_label": "sign_normalization",
+    "rationale": "Euclidean iteration can return a negative result without absolute normalization.",
+    "cases": [
+      {
+        "id": "c1",
+        "category": "normal",
+        "input": [
+          18,
+          24
+        ],
+        "expected": {
+          "kind": "value",
+          "value": 6
+        }
+      },
+      {
+        "id": "c2",
+        "category": "normal",
+        "input": [
+          -18,
+          -24
+        ],
+        "expected": {
+          "kind": "value",
+          "value": 6
+        }
+      },
+      {
+        "id": "c3",
+        "category": "boundary",
+        "input": [
+          0,
+          0
+        ],
+        "expected": {
+          "kind": "value",
+          "value": 0
+        }
+      },
+      {
+        "id": "c4",
+        "category": "boundary",
+        "input": [
+          -5,
+          0
+        ],
+        "expected": {
+          "kind": "value",
+          "value": 5
+        }
+      },
+      {
+        "id": "c5",
+        "category": "invalid",
+        "input": [
+          1
+        ],
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      },
+      {
+        "id": "c6",
+        "category": "invalid",
+        "input": [
+          true,
+          2
+        ],
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "role": "reference",
+        "code": "def solve(x):\n    if not (isinstance(x, list) and all(type(v) is int for v in x) and len(x) == 2):\n        raise ValueError(\"Invalid input\")\n    a, b = map(abs, x)\n    while b: a, b = b, a % b\n    return a\n"
+      },
+      {
+        "id": "B",
+        "role": "constructed_error",
+        "code": "def solve(x):\n    if not (isinstance(x, list) and all(type(v) is int for v in x) and len(x) == 2):\n        raise ValueError(\"Invalid input\")\n    a, b = x\n    while b: a, b = b, a % b\n    return a\n"
+      }
+    ]
+  },
+  {
+    "id": "16_slug",
+    "title": "ASCII slug",
+    "specification": "Lowercase ASCII alphanumerics; replace every run of other characters with one hyphen and strip edge hyphens. Non-ASCII letters are separators. Invalid inputs raise ValueError; booleans are not integers.",
+    "error_label": "separator_collapse",
+    "rationale": "Per-character replacement leaves repeated and edge separators.",
+    "cases": [
+      {
+        "id": "c1",
+        "category": "normal",
+        "input": "Hello World",
+        "expected": {
+          "kind": "value",
+          "value": "hello-world"
+        }
+      },
+      {
+        "id": "c2",
+        "category": "normal",
+        "input": "  Hello,,, World! ",
+        "expected": {
+          "kind": "value",
+          "value": "hello-world"
+        }
+      },
+      {
+        "id": "c3",
+        "category": "boundary",
+        "input": "",
+        "expected": {
+          "kind": "value",
+          "value": ""
+        }
+      },
+      {
+        "id": "c4",
+        "category": "boundary",
+        "input": "---",
+        "expected": {
+          "kind": "value",
+          "value": ""
+        }
+      },
+      {
+        "id": "c5",
+        "category": "invalid",
+        "input": 7,
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      },
+      {
+        "id": "c6",
+        "category": "invalid",
+        "input": null,
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "role": "constructed_error",
+        "code": "def solve(x):\n    if not (type(x) is str):\n        raise ValueError(\"Invalid input\")\n    return __import__('re').sub('[^a-z0-9]', '-', x.lower())\n"
+      },
+      {
+        "id": "B",
+        "role": "reference",
+        "code": "def solve(x):\n    if not (type(x) is str):\n        raise ValueError(\"Invalid input\")\n    return __import__('re').sub('[^a-z0-9]+', '-', x.lower()).strip('-')\n"
+      }
+    ]
+  },
+  {
+    "id": "17_window_sum",
+    "title": "Sliding window sums",
+    "specification": "Input is {values: integer list, size: positive integer}. Return sums of complete contiguous windows only. Invalid inputs raise ValueError; booleans are not integers.",
+    "error_label": "partial_window",
+    "rationale": "Trailing partial windows violate the complete-window contract.",
+    "cases": [
+      {
+        "id": "c1",
+        "category": "normal",
+        "input": {
+          "values": [
+            1,
+            2,
+            3,
+            4
+          ],
+          "size": 2
+        },
+        "expected": {
+          "kind": "value",
+          "value": [
+            3,
+            5,
+            7
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "category": "normal",
+        "input": {
+          "values": [
+            -1,
+            1,
+            2
+          ],
+          "size": 3
+        },
+        "expected": {
+          "kind": "value",
+          "value": [
+            2
+          ]
+        }
+      },
+      {
+        "id": "c3",
+        "category": "boundary",
+        "input": {
+          "values": [],
+          "size": 2
+        },
+        "expected": {
+          "kind": "value",
+          "value": []
+        }
+      },
+      {
+        "id": "c4",
+        "category": "boundary",
+        "input": {
+          "values": [
+            1
+          ],
+          "size": 2
+        },
+        "expected": {
+          "kind": "value",
+          "value": []
+        }
+      },
+      {
+        "id": "c5",
+        "category": "invalid",
+        "input": {
+          "values": [
+            1
+          ],
+          "size": 0
+        },
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      },
+      {
+        "id": "c6",
+        "category": "invalid",
+        "input": {
+          "values": [
+            1.0
+          ],
+          "size": 1
+        },
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "role": "reference",
+        "code": "def solve(x):\n    if not (isinstance(x, dict) and set(x) == {'values', 'size'} and isinstance(x['values'], list) and all(type(v) is int for v in x['values']) and type(x['size']) is int and x['size'] > 0):\n        raise ValueError(\"Invalid input\")\n    v, n = x['values'], x['size']\n    return [sum(v[i:i+n]) for i in range(len(v) - n + 1)]\n"
+      },
+      {
+        "id": "B",
+        "role": "constructed_error",
+        "code": "def solve(x):\n    if not (isinstance(x, dict) and set(x) == {'values', 'size'} and isinstance(x['values'], list) and all(type(v) is int for v in x['values']) and type(x['size']) is int and x['size'] > 0):\n        raise ValueError(\"Invalid input\")\n    v, n = x['values'], x['size']\n    return [sum(v[i:i+n]) for i in range(len(v))]\n"
+      }
+    ]
+  },
+  {
+    "id": "18_top_k",
+    "title": "Top k with duplicates",
+    "specification": "Input is {values: integer list, k: nonnegative integer}. Return up to k largest values descending, retaining duplicates. Invalid inputs raise ValueError; booleans are not integers.",
+    "error_label": "duplicates_removed",
+    "rationale": "Deduplication removes valid repeated entries from the top k.",
+    "cases": [
+      {
+        "id": "c1",
+        "category": "normal",
+        "input": {
+          "values": [
+            3,
+            3,
+            1,
+            2
+          ],
+          "k": 2
+        },
+        "expected": {
+          "kind": "value",
+          "value": [
+            3,
+            3
+          ]
+        }
+      },
+      {
+        "id": "c2",
+        "category": "normal",
+        "input": {
+          "values": [
+            1,
+            4,
+            2
+          ],
+          "k": 2
+        },
+        "expected": {
+          "kind": "value",
+          "value": [
+            4,
+            2
+          ]
+        }
+      },
+      {
+        "id": "c3",
+        "category": "boundary",
+        "input": {
+          "values": [
+            1
+          ],
+          "k": 0
+        },
+        "expected": {
+          "kind": "value",
+          "value": []
+        }
+      },
+      {
+        "id": "c4",
+        "category": "boundary",
+        "input": {
+          "values": [],
+          "k": 5
+        },
+        "expected": {
+          "kind": "value",
+          "value": []
+        }
+      },
+      {
+        "id": "c5",
+        "category": "invalid",
+        "input": {
+          "values": [
+            1
+          ],
+          "k": -1
+        },
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      },
+      {
+        "id": "c6",
+        "category": "invalid",
+        "input": {
+          "values": [
+            1
+          ],
+          "k": true
+        },
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "role": "constructed_error",
+        "code": "def solve(x):\n    if not (isinstance(x, dict) and set(x) == {'values', 'k'} and isinstance(x['values'], list) and all(type(v) is int for v in x['values']) and type(x['k']) is int and x['k'] >= 0):\n        raise ValueError(\"Invalid input\")\n    return sorted(set(x['values']), reverse=True)[:x['k']]\n"
+      },
+      {
+        "id": "B",
+        "role": "reference",
+        "code": "def solve(x):\n    if not (isinstance(x, dict) and set(x) == {'values', 'k'} and isinstance(x['values'], list) and all(type(v) is int for v in x['values']) and type(x['k']) is int and x['k'] >= 0):\n        raise ValueError(\"Invalid input\")\n    return sorted(x['values'], reverse=True)[:x['k']]\n"
+      }
+    ]
+  },
+  {
+    "id": "19_merge_counts",
+    "title": "Merge counters",
+    "specification": "Input is a list of objects mapping string keys to nonnegative integer counts. Sum matching keys; keep zero counts. Invalid inputs raise ValueError; booleans are not integers.",
+    "error_label": "overwrite_vs_sum",
+    "rationale": "Dictionary update overwrites repeated keys instead of accumulating counts.",
+    "cases": [
+      {
+        "id": "c1",
+        "category": "normal",
+        "input": [
+          {
+            "a": 2
+          },
+          {
+            "a": 3,
+            "b": 1
+          }
+        ],
+        "expected": {
+          "kind": "value",
+          "value": {
+            "a": 5,
+            "b": 1
+          }
+        }
+      },
+      {
+        "id": "c2",
+        "category": "normal",
+        "input": [
+          {
+            "x": 1
+          },
+          {
+            "y": 2
+          }
+        ],
+        "expected": {
+          "kind": "value",
+          "value": {
+            "x": 1,
+            "y": 2
+          }
+        }
+      },
+      {
+        "id": "c3",
+        "category": "boundary",
+        "input": [],
+        "expected": {
+          "kind": "value",
+          "value": {}
+        }
+      },
+      {
+        "id": "c4",
+        "category": "boundary",
+        "input": [
+          {
+            "z": 0
+          }
+        ],
+        "expected": {
+          "kind": "value",
+          "value": {
+            "z": 0
+          }
+        }
+      },
+      {
+        "id": "c5",
+        "category": "invalid",
+        "input": [
+          {
+            "a": -1
+          }
+        ],
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      },
+      {
+        "id": "c6",
+        "category": "invalid",
+        "input": [
+          {
+            "a": true
+          }
+        ],
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "role": "reference",
+        "code": "def solve(x):\n    if not (isinstance(x, list) and all(isinstance(d, dict) and all(isinstance(k, str) and type(v) is int and v >= 0 for k, v in d.items()) for d in x)):\n        raise ValueError(\"Invalid input\")\n    out = {}\n    for d in x:\n        for k, v in d.items(): out[k] = out.get(k, 0) + v\n    return out\n"
+      },
+      {
+        "id": "B",
+        "role": "constructed_error",
+        "code": "def solve(x):\n    if not (isinstance(x, list) and all(isinstance(d, dict) and all(isinstance(k, str) and type(v) is int and v >= 0 for k, v in d.items()) for d in x)):\n        raise ValueError(\"Invalid input\")\n    out = {}\n    for d in x: out.update(d)\n    return out\n"
+      }
+    ]
+  },
+  {
+    "id": "20_divide",
+    "title": "Finite integer division",
+    "specification": "Input is two integers [numerator,denominator] with nonzero denominator and absolute values <= 1000000. Return true division as float. Invalid inputs raise ValueError; booleans are not integers.",
+    "error_label": "floor_vs_true",
+    "rationale": "Floor division loses fractional results and rounds negatives downward.",
+    "cases": [
+      {
+        "id": "c1",
+        "category": "normal",
+        "input": [
+          5,
+          2
+        ],
+        "expected": {
+          "kind": "value",
+          "value": 2.5
+        }
+      },
+      {
+        "id": "c2",
+        "category": "normal",
+        "input": [
+          -5,
+          2
+        ],
+        "expected": {
+          "kind": "value",
+          "value": -2.5
+        }
+      },
+      {
+        "id": "c3",
+        "category": "boundary",
+        "input": [
+          0,
+          3
+        ],
+        "expected": {
+          "kind": "value",
+          "value": 0.0
+        }
+      },
+      {
+        "id": "c4",
+        "category": "boundary",
+        "input": [
+          4,
+          2
+        ],
+        "expected": {
+          "kind": "value",
+          "value": 2.0
+        }
+      },
+      {
+        "id": "c5",
+        "category": "invalid",
+        "input": [
+          1,
+          0
+        ],
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      },
+      {
+        "id": "c6",
+        "category": "invalid",
+        "input": [
+          true,
+          2
+        ],
+        "expected": {
+          "kind": "exception",
+          "exception": "ValueError"
+        }
+      }
+    ],
+    "candidates": [
+      {
+        "id": "A",
+        "role": "constructed_error",
+        "code": "def solve(x):\n    if not (isinstance(x, list) and all(type(v) is int for v in x) and len(x) == 2 and x[1] != 0 and all(abs(v) <= 1000000 for v in x)):\n        raise ValueError(\"Invalid input\")\n    return float(x[0] // x[1])\n"
+      },
+      {
+        "id": "B",
+        "role": "reference",
+        "code": "def solve(x):\n    if not (isinstance(x, list) and all(type(v) is int for v in x) and len(x) == 2 and x[1] != 0 and all(abs(v) <= 1000000 for v in x)):\n        raise ValueError(\"Invalid input\")\n    return x[0] / x[1]\n"
+      }
+    ]
+  }
+]

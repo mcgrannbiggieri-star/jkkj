@@ -1,0 +1,210 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1580" viewBox="0 0 1600 1580" role="img" aria-labelledby="title desc">
+<title id="title">Constructed code evaluation results</title>
+<desc id="desc">Per-candidate passing cases for 20 hand-specified tasks. These are constructed examples, not real model outputs.</desc>
+<rect x="0" y="0" width="1600" height="1580" rx="0" fill="#0c1525"/>
+<rect x="52" y="48" width="6" height="84" rx="3" fill="#5ce0c0"/>
+<text x="82" y="70" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#5ce0c0">INDEPENDENT PORTFOLIO  /  CREATED 2026-09-09</text>
+<text x="82" y="116" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="42" font-weight="700" fill="#dde7f6">Code evaluation, made inspectable.</text>
+<text x="82" y="157" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="22" font-weight="400" fill="#a3b4cf">A small test-based evaluation pipeline with explicit edge cases and traceable outcomes.</text>
+<rect x="64" y="200" width="350" height="145" rx="14" fill="#142239"/>
+<text x="86" y="233" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#99acc9">TASKS</text>
+<text x="86" y="281" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="38" font-weight="700" fill="#dde7f6">20</text>
+<text x="86" y="316" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#a3b4cf">6 cases per task</text>
+<rect x="434" y="200" width="350" height="145" rx="14" fill="#142239"/>
+<text x="456" y="233" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#99acc9">CANDIDATES</text>
+<text x="456" y="281" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="38" font-weight="700" fill="#dde7f6">40</text>
+<text x="456" y="316" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#a3b4cf">2 constructed samples each</text>
+<rect x="804" y="200" width="350" height="145" rx="14" fill="#142239"/>
+<text x="826" y="233" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#99acc9">CASE EVALUATIONS</text>
+<text x="826" y="281" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="38" font-weight="700" fill="#dde7f6">240</text>
+<text x="826" y="316" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#a3b4cf">one fresh process per case</text>
+<rect x="1174" y="200" width="350" height="145" rx="14" fill="#142239"/>
+<text x="1196" y="233" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#99acc9">PASSING CASES</text>
+<text x="1196" y="281" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="38" font-weight="700" fill="#dde7f6">204 / 240</text>
+<text x="1196" y="316" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#a3b4cf">85% pooled case pass rate</text>
+<text x="64" y="395" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="22" font-weight="700" fill="#dde7f6">PASSING CASES BY TASK</text>
+<rect x="970" y="380" width="16" height="16" rx="3" fill="#5ce0c0"/>
+<text x="995" y="394" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">Reference</text>
+<rect x="1160" y="380" width="16" height="16" rx="3" fill="#f5b869"/>
+<text x="1185" y="394" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">Constructed error</text>
+<text x="64" y="431" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#a3b4cf">A/B order alternates. Preference follows test results only; all cases have equal weight.</text>
+<text x="64" y="476" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#8199bc">TASK / KNOWN DEFECT</text>
+<text x="620" y="476" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#8199bc">CANDIDATE A</text>
+<text x="1060" y="476" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#8199bc">CANDIDATE B</text>
+<rect x="54" y="490" width="1490" height="42" rx="4" fill="#101e32"/>
+<text x="68" y="509" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#dde7f6">Factorial</text>
+<text x="350" y="509" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#91a6c5">off by one</text>
+<rect x="620" y="495" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="620" y="495" width="305.0" height="16" rx="5" fill="#5ce0c0"/>
+<text x="943" y="511" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">6/6</text>
+<rect x="1060" y="495" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="1060" y="495" width="203.33333333333331" height="16" rx="5" fill="#f5b869"/>
+<text x="1383" y="511" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">4/6</text>
+<text x="68" y="552" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#dde7f6">Primality</text>
+<text x="350" y="552" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#91a6c5">square boundary</text>
+<rect x="620" y="538" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="620" y="538" width="203.33333333333331" height="16" rx="5" fill="#f5b869"/>
+<text x="943" y="554" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">4/6</text>
+<rect x="1060" y="538" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="1060" y="538" width="305.0" height="16" rx="5" fill="#5ce0c0"/>
+<text x="1383" y="554" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">6/6</text>
+<rect x="54" y="576" width="1490" height="42" rx="4" fill="#101e32"/>
+<text x="68" y="595" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#dde7f6">Median</text>
+<text x="350" y="595" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#91a6c5">even length</text>
+<rect x="620" y="581" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="620" y="581" width="305.0" height="16" rx="5" fill="#5ce0c0"/>
+<text x="943" y="597" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">6/6</text>
+<rect x="1060" y="581" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="1060" y="581" width="203.33333333333331" height="16" rx="5" fill="#f5b869"/>
+<text x="1383" y="597" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">4/6</text>
+<text x="68" y="638" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#dde7f6">Balanced brackets</text>
+<text x="350" y="638" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#91a6c5">order ignored</text>
+<rect x="620" y="624" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="620" y="624" width="203.33333333333331" height="16" rx="5" fill="#f5b869"/>
+<text x="943" y="640" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">4/6</text>
+<rect x="1060" y="624" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="1060" y="624" width="305.0" height="16" rx="5" fill="#5ce0c0"/>
+<text x="1383" y="640" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">6/6</text>
+<rect x="54" y="662" width="1490" height="42" rx="4" fill="#101e32"/>
+<text x="68" y="681" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#dde7f6">Stable deduplication</text>
+<text x="350" y="681" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#91a6c5">order lost</text>
+<rect x="620" y="667" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="620" y="667" width="305.0" height="16" rx="5" fill="#5ce0c0"/>
+<text x="943" y="683" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">6/6</text>
+<rect x="1060" y="667" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="1060" y="667" width="203.33333333333331" height="16" rx="5" fill="#f5b869"/>
+<text x="1383" y="683" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">4/6</text>
+<text x="68" y="724" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#dde7f6">One-level flatten</text>
+<text x="350" y="724" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#91a6c5">data loss</text>
+<rect x="620" y="710" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="620" y="710" width="203.33333333333331" height="16" rx="5" fill="#f5b869"/>
+<text x="943" y="726" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">4/6</text>
+<rect x="1060" y="710" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="1060" y="710" width="305.0" height="16" rx="5" fill="#5ce0c0"/>
+<text x="1383" y="726" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">6/6</text>
+<rect x="54" y="748" width="1490" height="42" rx="4" fill="#101e32"/>
+<text x="68" y="767" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#dde7f6">Merge closed intervals</text>
+<text x="350" y="767" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#91a6c5">endpoint semantics</text>
+<rect x="620" y="753" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="620" y="753" width="305.0" height="16" rx="5" fill="#5ce0c0"/>
+<text x="943" y="769" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">6/6</text>
+<rect x="1060" y="753" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="1060" y="753" width="203.33333333333331" height="16" rx="5" fill="#f5b869"/>
+<text x="1383" y="769" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">4/6</text>
+<text x="68" y="810" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#dde7f6">First matching index</text>
+<text x="350" y="810" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#91a6c5">duplicate index</text>
+<rect x="620" y="796" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="620" y="796" width="203.33333333333331" height="16" rx="5" fill="#f5b869"/>
+<text x="943" y="812" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">4/6</text>
+<rect x="1060" y="796" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="1060" y="796" width="305.0" height="16" rx="5" fill="#5ce0c0"/>
+<text x="1383" y="812" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">6/6</text>
+<rect x="54" y="834" width="1490" height="42" rx="4" fill="#101e32"/>
+<text x="68" y="853" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#dde7f6">Fixed-size chunks</text>
+<text x="350" y="853" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#91a6c5">tail dropped</text>
+<rect x="620" y="839" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="620" y="839" width="305.0" height="16" rx="5" fill="#5ce0c0"/>
+<text x="943" y="855" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">6/6</text>
+<rect x="1060" y="839" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="1060" y="839" width="203.33333333333331" height="16" rx="5" fill="#f5b869"/>
+<text x="1383" y="855" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">4/6</text>
+<text x="68" y="896" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#dde7f6">Rotate right</text>
+<text x="350" y="896" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#91a6c5">modulo missing</text>
+<rect x="620" y="882" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="620" y="882" width="254.16666666666669" height="16" rx="5" fill="#f5b869"/>
+<text x="943" y="898" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">5/6</text>
+<rect x="1060" y="882" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="1060" y="882" width="305.0" height="16" rx="5" fill="#5ce0c0"/>
+<text x="1383" y="898" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">6/6</text>
+<rect x="54" y="920" width="1490" height="42" rx="4" fill="#101e32"/>
+<text x="68" y="939" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#dde7f6">Run-length encoding</text>
+<text x="350" y="939" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#91a6c5">global vs local</text>
+<rect x="620" y="925" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="620" y="925" width="305.0" height="16" rx="5" fill="#5ce0c0"/>
+<text x="943" y="941" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">6/6</text>
+<rect x="1060" y="925" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="1060" y="925" width="254.16666666666669" height="16" rx="5" fill="#f5b869"/>
+<text x="1383" y="941" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">5/6</text>
+<text x="68" y="982" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#dde7f6">Whitespace word count</text>
+<text x="350" y="982" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#91a6c5">normalization</text>
+<rect x="620" y="968" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="620" y="968" width="152.5" height="16" rx="5" fill="#f5b869"/>
+<text x="943" y="984" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">3/6</text>
+<rect x="1060" y="968" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="1060" y="968" width="305.0" height="16" rx="5" fill="#5ce0c0"/>
+<text x="1383" y="984" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">6/6</text>
+<rect x="54" y="1006" width="1490" height="42" rx="4" fill="#101e32"/>
+<text x="68" y="1025" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#dde7f6">Matrix transpose</text>
+<text x="350" y="1025" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#91a6c5">rotation vs transpose</text>
+<rect x="620" y="1011" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="620" y="1011" width="305.0" height="16" rx="5" fill="#5ce0c0"/>
+<text x="943" y="1027" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">6/6</text>
+<rect x="1060" y="1011" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="1060" y="1011" width="254.16666666666669" height="16" rx="5" fill="#f5b869"/>
+<text x="1383" y="1027" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">5/6</text>
+<text x="68" y="1068" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#dde7f6">Gregorian leap year</text>
+<text x="350" y="1068" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#91a6c5">century rule</text>
+<rect x="620" y="1054" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="620" y="1054" width="254.16666666666669" height="16" rx="5" fill="#f5b869"/>
+<text x="943" y="1070" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">5/6</text>
+<rect x="1060" y="1054" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="1060" y="1054" width="305.0" height="16" rx="5" fill="#5ce0c0"/>
+<text x="1383" y="1070" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">6/6</text>
+<rect x="54" y="1092" width="1490" height="42" rx="4" fill="#101e32"/>
+<text x="68" y="1111" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#dde7f6">Greatest common divisor</text>
+<text x="350" y="1111" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#91a6c5">sign normalization</text>
+<rect x="620" y="1097" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="620" y="1097" width="305.0" height="16" rx="5" fill="#5ce0c0"/>
+<text x="943" y="1113" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">6/6</text>
+<rect x="1060" y="1097" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="1060" y="1097" width="203.33333333333331" height="16" rx="5" fill="#f5b869"/>
+<text x="1383" y="1113" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">4/6</text>
+<text x="68" y="1154" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#dde7f6">ASCII slug</text>
+<text x="350" y="1154" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#91a6c5">separator collapse</text>
+<rect x="620" y="1140" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="620" y="1140" width="203.33333333333331" height="16" rx="5" fill="#f5b869"/>
+<text x="943" y="1156" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">4/6</text>
+<rect x="1060" y="1140" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="1060" y="1140" width="305.0" height="16" rx="5" fill="#5ce0c0"/>
+<text x="1383" y="1156" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">6/6</text>
+<rect x="54" y="1178" width="1490" height="42" rx="4" fill="#101e32"/>
+<text x="68" y="1197" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#dde7f6">Sliding window sums</text>
+<text x="350" y="1197" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#91a6c5">partial window</text>
+<rect x="620" y="1183" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="620" y="1183" width="305.0" height="16" rx="5" fill="#5ce0c0"/>
+<text x="943" y="1199" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">6/6</text>
+<rect x="1060" y="1183" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="1060" y="1183" width="152.5" height="16" rx="5" fill="#f5b869"/>
+<text x="1383" y="1199" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">3/6</text>
+<text x="68" y="1240" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#dde7f6">Top k with duplicates</text>
+<text x="350" y="1240" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#91a6c5">duplicates removed</text>
+<rect x="620" y="1226" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="620" y="1226" width="254.16666666666669" height="16" rx="5" fill="#f5b869"/>
+<text x="943" y="1242" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">5/6</text>
+<rect x="1060" y="1226" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="1060" y="1226" width="305.0" height="16" rx="5" fill="#5ce0c0"/>
+<text x="1383" y="1242" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">6/6</text>
+<rect x="54" y="1264" width="1490" height="42" rx="4" fill="#101e32"/>
+<text x="68" y="1283" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#dde7f6">Merge counters</text>
+<text x="350" y="1283" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#91a6c5">overwrite vs sum</text>
+<rect x="620" y="1269" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="620" y="1269" width="305.0" height="16" rx="5" fill="#5ce0c0"/>
+<text x="943" y="1285" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">6/6</text>
+<rect x="1060" y="1269" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="1060" y="1269" width="254.16666666666669" height="16" rx="5" fill="#f5b869"/>
+<text x="1383" y="1285" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">5/6</text>
+<text x="68" y="1326" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="700" fill="#dde7f6">Finite integer division</text>
+<text x="350" y="1326" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#91a6c5">floor vs true</text>
+<rect x="620" y="1312" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="620" y="1312" width="203.33333333333331" height="16" rx="5" fill="#f5b869"/>
+<text x="943" y="1328" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">4/6</text>
+<rect x="1060" y="1312" width="305" height="16" rx="5" fill="#213149"/>
+<rect x="1060" y="1312" width="305.0" height="16" rx="5" fill="#5ce0c0"/>
+<text x="1383" y="1328" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="18" font-weight="400" fill="#dde7f6">6/6</text>
+<rect x="64" y="1380" width="1470" height="138" rx="12" fill="#142239"/>
+<text x="86" y="1411" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#5ce0c0">READ THIS RESULT CORRECTLY</text>
+<text x="86" y="1443" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="21" font-weight="400" fill="#dde7f6">Synthetic, intentionally constructed candidates. No captured model responses or model ranking.</text>
+<text x="86" y="1473" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="19" font-weight="400" fill="#a3b4cf">New AI-assisted work; no company or client affiliation, and no claim of historical work.</text>
+<text x="86" y="1500" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#a3b4cf">Source: results/metrics.json + data/tasks.json. Subprocess timeout is not a security sandbox.</text>
+<text x="64" y="1553" font-family="Segoe UI, DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#8199bc">REPRODUCIBLE  /  STANDARD-LIBRARY EVALUATOR  /  CASE-LEVEL JSON + CSV</text>
+</svg>

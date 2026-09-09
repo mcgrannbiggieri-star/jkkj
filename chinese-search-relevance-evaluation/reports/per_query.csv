@@ -1,0 +1,41 @@
+query_id,query,intent,edge_case,candidate_count,ndcg_at_1,ndcg_at_3,top_candidate_id,top_label,best_available_label,top_is_best,zero_ideal,top_tie
+q001,星河图书馆官网,navigational,authority,3,1.0,1.0,q001-b,3,3,1,0,0
+q002,青禾学院教务系统登录,navigational,destination,3,0.42857142857142855,0.7591919243197319,q002-a,2,3,0,0,1
+q003,云杉笔记下载,navigational,authority,3,0.14285714285714285,0.7098097413968655,q003-b,1,3,0,0,0
+q004,山岚博物馆预约入口,navigational,destination,3,0.42857142857142855,0.8339912323981488,q004-a,2,3,0,0,0
+q005,星帆邮箱网页版,navigational,platform,3,0.14285714285714285,0.6310385047070085,q005-b,1,3,0,0,0
+q006,松果商城订单查询,navigational,task,3,0.42857142857142855,0.8339912323981488,q006-a,2,3,0,0,0
+q007,澄明社区密码重置,navigational,task,3,0.14285714285714285,0.7098097413968655,q007-a,1,3,0,0,0
+q008,北辰书店营业时间,navigational,freshness,3,0.42857142857142855,0.8428282648809379,q008-c,2,3,0,0,0
+q009,白鹭云服务状态页,navigational,destination,3,0.42857142857142855,0.8428282648809379,q009-b,2,3,0,0,0
+q010,新叶文档 API 文档,navigational,authority,3,0.14285714285714285,0.7098097413968655,q010-a,1,3,0,0,0
+q011,怎么给手机照片分类,informational,procedure,3,1.0,0.95583058934618,q011-a,3,3,1,0,1
+q012,表格去重和筛选有什么区别,informational,comparison,3,1.0,1.0,q012-b,3,3,1,0,0
+q013,室内绿萝叶子发黄原因,informational,uncertainty,3,0.14285714285714285,0.7098097413968655,q013-b,1,3,0,0,0
+q014,离线地图怎么下载,informational,offline,3,1.0,1.0,q014-a,3,3,1,0,1
+q015,怎样写会议纪要,informational,completeness,3,0.14285714285714285,0.7363636171343382,q015-a,1,3,0,0,0
+q016,为什么导出 CSV 中文乱码,informational,technical,3,1.0,1.0,q016-a,3,3,1,0,0
+q017,雨天拍照怎样保护相机,informational,task,3,0.0,0.6653152460429406,q017-b,0,3,0,0,0
+q018,番茄炒蛋先炒蛋还是番茄,informational,comparison,3,1.0,1.0,q018-a,3,3,1,0,0
+q019,如何给 PDF 添加书签,informational,word_sense,3,1.0,0.9828422279067397,q019-a,3,3,1,0,0
+q020,拉链卡住布料怎么办,informational,procedure,3,0.14285714285714285,0.7098097413968655,q020-b,1,3,0,0,0
+q021,上海周六双人陶艺课 300 元以内,transactional,budget,3,0.14285714285714285,0.6310385047070085,q021-a,1,3,0,0,0
+q022,杭州宠物友好民宿 两晚 800 以内,transactional,eligibility,3,0.14285714285714285,0.5897053367440438,q022-a,1,3,0,0,0
+q023,南京今晚 19 点素食餐厅订位,transactional,availability,3,1.0,1.0,q023-a,3,3,1,0,0
+q024,北京周日羽毛球场地 100 一小时,transactional,unit_price,3,0.14285714285714285,0.7482484020681008,q024-a,1,3,0,0,0
+q025,深圳明天上午自行车租赁,transactional,time,3,0.0,0.5413402936435214,q025-c,0,3,0,0,0
+q026,成都 200 元以内机械键盘现货,transactional,product_type,3,1.0,1.0,q026-a,3,3,1,0,0
+q027,苏州本周亲子烘焙 6 岁,transactional,age,3,0.0,0.6309297535714575,q027-b,0,3,0,0,0
+q028,青岛海边酒店可免费取消,transactional,cancellation,3,1.0,0.9828422279067397,q028-b,3,3,1,0,0
+q029,武汉打印店 A3 彩印 今天取,transactional,format,3,1.0,0.9828422279067397,q029-a,3,3,1,0,0
+q030,西安周末书法体验无需自带材料,transactional,included_items,3,1.0,1.0,q030-a,3,3,1,0,0
+q031,苹果,ambiguous,ambiguity,3,1.0,1.0,q031-a,3,3,1,0,1
+q032,小米,ambiguous,context_override,3,0.0,0.6309297535714575,q032-a,0,3,0,0,1
+q033,鼠标,ambiguous,word_sense,3,0.0,0.6442869262030828,q033-a,0,3,0,0,1
+q034,Java,ambiguous,word_sense,3,0.0,0.6442869262030828,q034-a,0,3,0,0,1
+q035,蓝牙耳机连接不上,ambiguous,missing_context,3,0.14285714285714285,0.7098097413968655,q035-a,1,3,0,0,0
+q036,附近的公园,ambiguous,missing_location,3,0.14285714285714285,0.7098097413968655,q036-a,1,3,0,0,0
+q037,下周末展览,ambiguous,relative_date,3,0.0,0.5413402936435214,q037-a,0,3,0,0,0
+q038,便宜的咖啡机,ambiguous,missing_budget,3,0.14285714285714285,0.7098097413968655,q038-a,1,3,0,0,0
+q039,熊猫,ambiguous,transliteration,3,0.0,0.6653152460429406,q039-a,0,3,0,0,0
+q040,飞盘规则,ambiguous,ambiguity,3,1.0,1.0,q040-a,3,3,1,0,0

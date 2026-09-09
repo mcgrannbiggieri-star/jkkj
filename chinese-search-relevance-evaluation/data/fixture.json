@@ -1,0 +1,1252 @@
+{
+  "provenance": {
+    "created": "2026-09-09",
+    "type": "synthetic",
+    "authorship": "Independent portfolio, authored with AI assistance",
+    "labels": "Constructed rubric labels; not independently collected human gold judgments"
+  },
+  "queries": [
+    {
+      "query_id": "q001",
+      "query": "星河图书馆官网",
+      "intent": "navigational",
+      "context": "寻找虚构星河图书馆的官方首页。",
+      "edge_case": "authority"
+    },
+    {
+      "query_id": "q002",
+      "query": "青禾学院教务系统登录",
+      "intent": "navigational",
+      "context": "学生需要直接进入虚构学院教务系统。",
+      "edge_case": "destination"
+    },
+    {
+      "query_id": "q003",
+      "query": "云杉笔记下载",
+      "intent": "navigational",
+      "context": "寻找虚构笔记应用官方桌面端下载。",
+      "edge_case": "authority"
+    },
+    {
+      "query_id": "q004",
+      "query": "山岚博物馆预约入口",
+      "intent": "navigational",
+      "context": "访问虚构博物馆官方预约页。",
+      "edge_case": "destination"
+    },
+    {
+      "query_id": "q005",
+      "query": "星帆邮箱网页版",
+      "intent": "navigational",
+      "context": "需要虚构星帆邮箱浏览器登录页面。",
+      "edge_case": "platform"
+    },
+    {
+      "query_id": "q006",
+      "query": "松果商城订单查询",
+      "intent": "navigational",
+      "context": "已登录虚构商城，希望查看个人订单。",
+      "edge_case": "task"
+    },
+    {
+      "query_id": "q007",
+      "query": "澄明社区密码重置",
+      "intent": "navigational",
+      "context": "寻找虚构社区账户的官方找回密码表单。",
+      "edge_case": "task"
+    },
+    {
+      "query_id": "q008",
+      "query": "北辰书店营业时间",
+      "intent": "navigational",
+      "context": "寻找虚构北辰书店官方当前营业安排。",
+      "edge_case": "freshness"
+    },
+    {
+      "query_id": "q009",
+      "query": "白鹭云服务状态页",
+      "intent": "navigational",
+      "context": "需要虚构白鹭云官方实时状态页，不是产品介绍。",
+      "edge_case": "destination"
+    },
+    {
+      "query_id": "q010",
+      "query": "新叶文档 API 文档",
+      "intent": "navigational",
+      "context": "开发者寻找虚构新叶文档产品的官方接口参考。",
+      "edge_case": "authority"
+    },
+    {
+      "query_id": "q011",
+      "query": "怎么给手机照片分类",
+      "intent": "informational",
+      "context": "想了解按时间与主题整理照片的方法。",
+      "edge_case": "procedure"
+    },
+    {
+      "query_id": "q012",
+      "query": "表格去重和筛选有什么区别",
+      "intent": "informational",
+      "context": "比较两种操作对原始行的影响。",
+      "edge_case": "comparison"
+    },
+    {
+      "query_id": "q013",
+      "query": "室内绿萝叶子发黄原因",
+      "intent": "informational",
+      "context": "希望了解常见养护排查，不提供具体诊断。",
+      "edge_case": "uncertainty"
+    },
+    {
+      "query_id": "q014",
+      "query": "离线地图怎么下载",
+      "intent": "informational",
+      "context": "希望出发前下载地图以便无网络查看。",
+      "edge_case": "offline"
+    },
+    {
+      "query_id": "q015",
+      "query": "怎样写会议纪要",
+      "intent": "informational",
+      "context": "想得到结构模板和行动项记录方法。",
+      "edge_case": "completeness"
+    },
+    {
+      "query_id": "q016",
+      "query": "为什么导出 CSV 中文乱码",
+      "intent": "informational",
+      "context": "定位编码不匹配，想了解排查步骤。",
+      "edge_case": "technical"
+    },
+    {
+      "query_id": "q017",
+      "query": "雨天拍照怎样保护相机",
+      "intent": "informational",
+      "context": "普通旅行场景，需要操作建议而非购买列表。",
+      "edge_case": "task"
+    },
+    {
+      "query_id": "q018",
+      "query": "番茄炒蛋先炒蛋还是番茄",
+      "intent": "informational",
+      "context": "家庭料理，了解常见顺序与口感差异。",
+      "edge_case": "comparison"
+    },
+    {
+      "query_id": "q019",
+      "query": "如何给 PDF 添加书签",
+      "intent": "informational",
+      "context": "目标是可点击的文档导航，不是浏览器收藏。",
+      "edge_case": "word_sense"
+    },
+    {
+      "query_id": "q020",
+      "query": "拉链卡住布料怎么办",
+      "intent": "informational",
+      "context": "衣物拉链轻微卡布，寻求温和处理步骤。",
+      "edge_case": "procedure"
+    },
+    {
+      "query_id": "q021",
+      "query": "上海周六双人陶艺课 300 元以内",
+      "intent": "transactional",
+      "context": "虚构供给；地点上海，周六，两人总价不超过300元。",
+      "edge_case": "budget"
+    },
+    {
+      "query_id": "q022",
+      "query": "杭州宠物友好民宿 两晚 800 以内",
+      "intent": "transactional",
+      "context": "虚构供给；两晚房费总价不超800元，允许携带猫。",
+      "edge_case": "eligibility"
+    },
+    {
+      "query_id": "q023",
+      "query": "南京今晚 19 点素食餐厅订位",
+      "intent": "transactional",
+      "context": "虚构供给；今晚19点，两人，需全素餐厅。",
+      "edge_case": "availability"
+    },
+    {
+      "query_id": "q024",
+      "query": "北京周日羽毛球场地 100 一小时",
+      "intent": "transactional",
+      "context": "虚构供给；北京，周日，室内，每小时100元以内。",
+      "edge_case": "unit_price"
+    },
+    {
+      "query_id": "q025",
+      "query": "深圳明天上午自行车租赁",
+      "intent": "transactional",
+      "context": "虚构供给；深圳，明天上午取车，需成人车。",
+      "edge_case": "time"
+    },
+    {
+      "query_id": "q026",
+      "query": "成都 200 元以内机械键盘现货",
+      "intent": "transactional",
+      "context": "虚构供给；成都自提，预算200元以内，需机械轴。",
+      "edge_case": "product_type"
+    },
+    {
+      "query_id": "q027",
+      "query": "苏州本周亲子烘焙 6 岁",
+      "intent": "transactional",
+      "context": "虚构供给；本周，苏州，一位成人加6岁儿童。",
+      "edge_case": "age"
+    },
+    {
+      "query_id": "q028",
+      "query": "青岛海边酒店可免费取消",
+      "intent": "transactional",
+      "context": "虚构供给；需要预订前确认免费取消截止时间。",
+      "edge_case": "cancellation"
+    },
+    {
+      "query_id": "q029",
+      "query": "武汉打印店 A3 彩印 今天取",
+      "intent": "transactional",
+      "context": "虚构供给；武汉，A3彩色打印，今天可取。",
+      "edge_case": "format"
+    },
+    {
+      "query_id": "q030",
+      "query": "西安周末书法体验无需自带材料",
+      "intent": "transactional",
+      "context": "虚构供给；西安周末场，需要提供笔墨纸。",
+      "edge_case": "included_items"
+    },
+    {
+      "query_id": "q031",
+      "query": "苹果",
+      "intent": "ambiguous",
+      "context": "无上下文；水果与科技品牌均为合理义项，优先解释歧义。",
+      "edge_case": "ambiguity"
+    },
+    {
+      "query_id": "q032",
+      "query": "小米",
+      "intent": "ambiguous",
+      "context": "上下文：正在做杂粮粥，询问食材。",
+      "edge_case": "context_override"
+    },
+    {
+      "query_id": "q033",
+      "query": "鼠标",
+      "intent": "ambiguous",
+      "context": "上下文：电脑外设选择，没有预算信息。",
+      "edge_case": "word_sense"
+    },
+    {
+      "query_id": "q034",
+      "query": "Java",
+      "intent": "ambiguous",
+      "context": "上下文：初学编程，想了解语言基础。",
+      "edge_case": "word_sense"
+    },
+    {
+      "query_id": "q035",
+      "query": "蓝牙耳机连接不上",
+      "intent": "ambiguous",
+      "context": "上下文：连接笔记本电脑，系统未说明。",
+      "edge_case": "missing_context"
+    },
+    {
+      "query_id": "q036",
+      "query": "附近的公园",
+      "intent": "ambiguous",
+      "context": "未给出位置；不能假定所在城市。",
+      "edge_case": "missing_location"
+    },
+    {
+      "query_id": "q037",
+      "query": "下周末展览",
+      "intent": "ambiguous",
+      "context": "上下文：上海，参照日期2026-09-09；下周末按9月19至20日解释。",
+      "edge_case": "relative_date"
+    },
+    {
+      "query_id": "q038",
+      "query": "便宜的咖啡机",
+      "intent": "ambiguous",
+      "context": "没有预算、用途或机器类型，低价标准未知。",
+      "edge_case": "missing_budget"
+    },
+    {
+      "query_id": "q039",
+      "query": "熊猫",
+      "intent": "ambiguous",
+      "context": "上下文：代码报错里出现 pandas，需要定位数据处理问题。",
+      "edge_case": "transliteration"
+    },
+    {
+      "query_id": "q040",
+      "query": "飞盘规则",
+      "intent": "ambiguous",
+      "context": "没有注明团队赛、双人练习或其他玩法。",
+      "edge_case": "ambiguity"
+    }
+  ],
+  "candidates": [
+    {
+      "candidate_id": "q001-a",
+      "query_id": "q001",
+      "title": "星河图书馆读书笔记",
+      "snippet": "个人记录借阅体验，不提供官方入口。",
+      "label": 1,
+      "rationale": "提及目标机构，但个人笔记不是指定官网。"
+    },
+    {
+      "candidate_id": "q001-b",
+      "query_id": "q001",
+      "title": "星河图书馆",
+      "snippet": "本馆官方首页：馆藏检索、读者服务与开放信息。",
+      "label": 3,
+      "rationale": "机构身份和首页用途均匹配。"
+    },
+    {
+      "candidate_id": "q001-c",
+      "query_id": "q001",
+      "title": "星河酒店官网",
+      "snippet": "酒店住宿与宴会服务首页。",
+      "label": 0,
+      "rationale": "同名词片段不代表同一机构。"
+    },
+    {
+      "candidate_id": "q002-a",
+      "query_id": "q002",
+      "title": "青禾学院教务处通知",
+      "snippet": "介绍教务系统登录流程，正文附入口。",
+      "label": 2,
+      "rationale": "可通往目标，但需要额外一步。"
+    },
+    {
+      "candidate_id": "q002-b",
+      "query_id": "q002",
+      "title": "青禾学院教务系统",
+      "snippet": "统一身份认证登录页，供在校学生使用。",
+      "label": 3,
+      "rationale": "直接提供指定系统登录目的地。"
+    },
+    {
+      "candidate_id": "q002-c",
+      "query_id": "q002",
+      "title": "青禾学院教务系统登录经验",
+      "snippet": "毕业生回忆旧版操作，入口已移除。",
+      "label": 1,
+      "rationale": "关键词完整，但旧经验不能直接登录。"
+    },
+    {
+      "candidate_id": "q003-a",
+      "query_id": "q003",
+      "title": "云杉笔记官方下载",
+      "snippet": "桌面版安装包与版本说明，发布者为云杉团队。",
+      "label": 3,
+      "rationale": "官方发布者和桌面端下载均满足。"
+    },
+    {
+      "candidate_id": "q003-b",
+      "query_id": "q003",
+      "title": "云杉笔记下载合集",
+      "snippet": "第三方镜像页面，发布者身份无法核实。",
+      "label": 1,
+      "rationale": "可见下载主题，但来源约束未满足。"
+    },
+    {
+      "candidate_id": "q003-c",
+      "query_id": "q003",
+      "title": "云杉森林照片",
+      "snippet": "高山针叶林摄影作品。",
+      "label": 0,
+      "rationale": "云杉在此指植物，与应用无关。"
+    },
+    {
+      "candidate_id": "q004-a",
+      "query_id": "q004",
+      "title": "山岚博物馆预约入口攻略",
+      "snippet": "游客文字教程，附官方预约链接。",
+      "label": 2,
+      "rationale": "可帮助找到入口，但不是直接预约页。"
+    },
+    {
+      "candidate_id": "q004-b",
+      "query_id": "q004",
+      "title": "山岚博物馆官方预约",
+      "snippet": "选择参观日期、场次并填写预约信息。",
+      "label": 3,
+      "rationale": "直接执行目标任务。"
+    },
+    {
+      "candidate_id": "q004-c",
+      "query_id": "q004",
+      "title": "山岚博物馆周边美食",
+      "snippet": "参观后的餐饮体验。",
+      "label": 0,
+      "rationale": "关联地点但不满足预约意图。"
+    },
+    {
+      "candidate_id": "q005-a",
+      "query_id": "q005",
+      "title": "星帆邮箱安卓下载",
+      "snippet": "手机安装包，未提供网页版入口。",
+      "label": 1,
+      "rationale": "产品正确，平台错误。"
+    },
+    {
+      "candidate_id": "q005-b",
+      "query_id": "q005",
+      "title": "星帆邮箱网页版评测",
+      "snippet": "对网页版功能的评论，没有登录入口。",
+      "label": 1,
+      "rationale": "提到目标页面但不提供导航。"
+    },
+    {
+      "candidate_id": "q005-c",
+      "query_id": "q005",
+      "title": "星帆邮箱网页登录",
+      "snippet": "浏览器输入邮箱账号后登录。",
+      "label": 3,
+      "rationale": "产品、平台和登录目的地均正确。"
+    },
+    {
+      "candidate_id": "q006-a",
+      "query_id": "q006",
+      "title": "松果商城订单查询帮助",
+      "snippet": "说明如何从账户菜单打开订单列表。",
+      "label": 2,
+      "rationale": "帮助完成任务，但需要额外导航。"
+    },
+    {
+      "candidate_id": "q006-b",
+      "query_id": "q006",
+      "title": "松果商城我的订单",
+      "snippet": "账户订单列表，可按订单状态筛选。",
+      "label": 3,
+      "rationale": "直接目标页面。"
+    },
+    {
+      "candidate_id": "q006-c",
+      "query_id": "q006",
+      "title": "松果商城新品推荐",
+      "snippet": "浏览新商品并加入购物车。",
+      "label": 0,
+      "rationale": "商城相同，但任务不同。"
+    },
+    {
+      "candidate_id": "q007-a",
+      "query_id": "q007",
+      "title": "澄明社区密码重置讨论",
+      "snippet": "用户交流重置失败经历，未给出表单。",
+      "label": 1,
+      "rationale": "主题相关但不能直接恢复账户。"
+    },
+    {
+      "candidate_id": "q007-b",
+      "query_id": "q007",
+      "title": "澄明社区找回密码",
+      "snippet": "输入注册邮箱，申请密码重置邮件。",
+      "label": 3,
+      "rationale": "直接提供官方恢复流程。"
+    },
+    {
+      "candidate_id": "q007-c",
+      "query_id": "q007",
+      "title": "澄明社区注册",
+      "snippet": "创建一个新账户。",
+      "label": 0,
+      "rationale": "新建账户不等于恢复已有账户。"
+    },
+    {
+      "candidate_id": "q008-a",
+      "query_id": "q008",
+      "title": "北辰书店旧活动海报",
+      "snippet": "去年活动当天营业至深夜，仅适用于该活动日。",
+      "label": 1,
+      "rationale": "历史临时安排不能回答当前营业时间。"
+    },
+    {
+      "candidate_id": "q008-b",
+      "query_id": "q008",
+      "title": "北辰书店门店信息",
+      "snippet": "官方本月营业安排：每日开放时段及临时调整。",
+      "label": 3,
+      "rationale": "官方且时间范围符合当前需求。"
+    },
+    {
+      "candidate_id": "q008-c",
+      "query_id": "q008",
+      "title": "北辰书店营业时间整理",
+      "snippet": "第三方整理本月门店安排，注明转载官方信息。",
+      "label": 2,
+      "rationale": "信息相关且当期，但不是要求的官方目的地。"
+    },
+    {
+      "candidate_id": "q009-a",
+      "query_id": "q009",
+      "title": "白鹭云产品首页",
+      "snippet": "介绍计算与存储服务。",
+      "label": 1,
+      "rationale": "机构正确但缺少运行状态。"
+    },
+    {
+      "candidate_id": "q009-b",
+      "query_id": "q009",
+      "title": "白鹭云服务状态页说明",
+      "snippet": "文档解释状态颜色，并提供状态页链接。",
+      "label": 2,
+      "rationale": "可到达目标，仍有一次跳转。"
+    },
+    {
+      "candidate_id": "q009-c",
+      "query_id": "q009",
+      "title": "白鹭云运行状态",
+      "snippet": "官方状态面板：当前服务组件及事件记录。",
+      "label": 3,
+      "rationale": "直接满足运行状态查询。"
+    },
+    {
+      "candidate_id": "q010-a",
+      "query_id": "q010",
+      "title": "新叶文档 API 文档转载",
+      "snippet": "个人摘录旧版接口示例，未维护。",
+      "label": 1,
+      "rationale": "旧转载且非官方，不满足当前参考需求。"
+    },
+    {
+      "candidate_id": "q010-b",
+      "query_id": "q010",
+      "title": "新叶文档开发者参考",
+      "snippet": "官方接口索引、参数说明与版本化示例。",
+      "label": 3,
+      "rationale": "官方参考完整匹配。"
+    },
+    {
+      "candidate_id": "q010-c",
+      "query_id": "q010",
+      "title": "新叶文档使用教程",
+      "snippet": "教用户用界面编辑文档，没有接口内容。",
+      "label": 0,
+      "rationale": "产品正确但不是开发接口任务。"
+    },
+    {
+      "candidate_id": "q011-a",
+      "query_id": "q011",
+      "title": "手机照片分类方法",
+      "snippet": "先备份，再按日期建相册，以人物或活动添加主题标签。",
+      "label": 3,
+      "rationale": "提供可执行的分类步骤。"
+    },
+    {
+      "candidate_id": "q011-b",
+      "query_id": "q011",
+      "title": "手机照片分类软件广告",
+      "snippet": "购买会员即可解锁高级滤镜，未说明分类功能。",
+      "label": 0,
+      "rationale": "关键词包装的广告未回答方法。"
+    },
+    {
+      "candidate_id": "q011-c",
+      "query_id": "q011",
+      "title": "相册主题命名建议",
+      "snippet": "给旅行、家庭和票据相册命名，未说明时间归档。",
+      "label": 2,
+      "rationale": "回答主题部分，缺少时间维度。"
+    },
+    {
+      "candidate_id": "q012-a",
+      "query_id": "q012",
+      "title": "表格去重教程",
+      "snippet": "讲解删除重复记录的步骤，没有介绍筛选。",
+      "label": 2,
+      "rationale": "覆盖比较的一半。"
+    },
+    {
+      "candidate_id": "q012-b",
+      "query_id": "q012",
+      "title": "表格去重和筛选区别",
+      "snippet": "去重移除重复行，筛选临时隐藏不符合条件的行，配有示例。",
+      "label": 3,
+      "rationale": "直接解释关键区别。"
+    },
+    {
+      "candidate_id": "q012-c",
+      "query_id": "q012",
+      "title": "筛选器商品目录",
+      "snippet": "展示厨房滤网尺寸。",
+      "label": 0,
+      "rationale": "同词异义，与表格无关。"
+    },
+    {
+      "candidate_id": "q013-a",
+      "query_id": "q013",
+      "title": "绿萝叶黄排查",
+      "snippet": "检查浇水、光照与根部状态，多种原因可能并存。",
+      "label": 3,
+      "rationale": "列出常见方向并保留不确定性。"
+    },
+    {
+      "candidate_id": "q013-b",
+      "query_id": "q013",
+      "title": "室内绿萝叶子发黄必买营养液",
+      "snippet": "宣称所有黄叶都是缺肥，不需检查。",
+      "label": 1,
+      "rationale": "主题相关但绝对化且缺少排查依据。"
+    },
+    {
+      "candidate_id": "q013-c",
+      "query_id": "q013",
+      "title": "绿萝手绘教程",
+      "snippet": "绘制叶片轮廓和配色。",
+      "label": 0,
+      "rationale": "绘画主题不回答养护原因。"
+    },
+    {
+      "candidate_id": "q014-a",
+      "query_id": "q014",
+      "title": "离线地图下载步骤",
+      "snippet": "联网时选择城市并下载，下载完成后断网测试是否可打开。",
+      "label": 3,
+      "rationale": "包含准备、下载和离线验证。"
+    },
+    {
+      "candidate_id": "q014-b",
+      "query_id": "q014",
+      "title": "地图在线查看入口",
+      "snippet": "浏览器需要持续联网加载地图。",
+      "label": 0,
+      "rationale": "与离线约束相矛盾。"
+    },
+    {
+      "candidate_id": "q014-c",
+      "query_id": "q014",
+      "title": "离线地图占用空间说明",
+      "snippet": "介绍清理地图缓存，未提供下载步骤。",
+      "label": 1,
+      "rationale": "相关背景，但不能完成下载。"
+    },
+    {
+      "candidate_id": "q015-a",
+      "query_id": "q015",
+      "title": "会议纪要标题样式",
+      "snippet": "列出几种标题写法，没有正文模板。",
+      "label": 1,
+      "rationale": "只涉及边缘排版内容。"
+    },
+    {
+      "candidate_id": "q015-b",
+      "query_id": "q015",
+      "title": "会议纪要模板",
+      "snippet": "包括议题、结论、负责人、截止时间和待确认事项。",
+      "label": 3,
+      "rationale": "覆盖结构与行动项。"
+    },
+    {
+      "candidate_id": "q015-c",
+      "query_id": "q015",
+      "title": "会议纪要经验",
+      "snippet": "建议先记结论再补讨论，没有行动项字段。",
+      "label": 2,
+      "rationale": "方法有用，但责任和期限缺失。"
+    },
+    {
+      "candidate_id": "q016-a",
+      "query_id": "q016",
+      "title": "CSV 中文乱码排查",
+      "snippet": "核对导出编码和导入编码，使用明确的 UTF-8 导入选项再验证。",
+      "label": 3,
+      "rationale": "针对编码不一致提供操作路线。"
+    },
+    {
+      "candidate_id": "q016-b",
+      "query_id": "q016",
+      "title": "CSV 中文乱码修复下载",
+      "snippet": "只提供未知来源安装程序，无说明。",
+      "label": 1,
+      "rationale": "主题吻合但没有可审核的排查方法。"
+    },
+    {
+      "candidate_id": "q016-c",
+      "query_id": "q016",
+      "title": "CSV 文件是什么",
+      "snippet": "解释逗号分隔文本，不讨论字符编码。",
+      "label": 1,
+      "rationale": "仅背景知识，未回答乱码原因。"
+    },
+    {
+      "candidate_id": "q017-a",
+      "query_id": "q017",
+      "title": "雨天相机防护",
+      "snippet": "使用防雨罩，避免雨中换镜，入室后擦干外部并逐步回温。",
+      "label": 3,
+      "rationale": "提供场景相关操作。"
+    },
+    {
+      "candidate_id": "q017-b",
+      "query_id": "q017",
+      "title": "雨天拍照相机推荐",
+      "snippet": "比较新相机外观和促销价。",
+      "label": 0,
+      "rationale": "购买意图与防护任务不符。"
+    },
+    {
+      "candidate_id": "q017-c",
+      "query_id": "q017",
+      "title": "防雨罩尺寸说明",
+      "snippet": "介绍安装防雨罩的方法。",
+      "label": 2,
+      "rationale": "覆盖防护一部分，未涵盖使用后处理。"
+    },
+    {
+      "candidate_id": "q018-a",
+      "query_id": "q018",
+      "title": "番茄炒蛋顺序比较",
+      "snippet": "先炒蛋盛出可控制熟度；先炒番茄再加蛋会得到不同口感。",
+      "label": 3,
+      "rationale": "回答顺序并解释差异，避免唯一正确的断言。"
+    },
+    {
+      "candidate_id": "q018-b",
+      "query_id": "q018",
+      "title": "番茄炒蛋配料",
+      "snippet": "列出鸡蛋、番茄和盐，不说明顺序。",
+      "label": 1,
+      "rationale": "配料相关但核心问题未回答。"
+    },
+    {
+      "candidate_id": "q018-c",
+      "query_id": "q018",
+      "title": "番茄种植记录",
+      "snippet": "记录阳台番茄生长过程。",
+      "label": 0,
+      "rationale": "食材相关，任务无关。"
+    },
+    {
+      "candidate_id": "q019-a",
+      "query_id": "q019",
+      "title": "PDF 添加书签教程",
+      "snippet": "在支持书签的编辑器中选择目标页并新建书签，保存后验证跳转。",
+      "label": 3,
+      "rationale": "正确解释文档内部书签操作。"
+    },
+    {
+      "candidate_id": "q019-b",
+      "query_id": "q019",
+      "title": "PDF 添加浏览器书签",
+      "snippet": "将文件网址收藏到浏览器收藏夹。",
+      "label": 0,
+      "rationale": "书签义项错误，不能建立页内导航。"
+    },
+    {
+      "candidate_id": "q019-c",
+      "query_id": "q019",
+      "title": "PDF 目录设计",
+      "snippet": "介绍目录标题层级，不说明创建可点击书签。",
+      "label": 1,
+      "rationale": "概念接近但操作不足。"
+    },
+    {
+      "candidate_id": "q020-a",
+      "query_id": "q020",
+      "title": "拉链卡布处理",
+      "snippet": "停止硬拉，轻轻回退滑块，松开夹住的布料，再检查齿链。",
+      "label": 3,
+      "rationale": "按情景给出温和可执行步骤。"
+    },
+    {
+      "candidate_id": "q020-b",
+      "query_id": "q020",
+      "title": "拉链卡住布料维修报价",
+      "snippet": "列出虚构维修价目，没有自行处理方法。",
+      "label": 1,
+      "rationale": "可作为后续途径，但未回答当前方法。"
+    },
+    {
+      "candidate_id": "q020-c",
+      "query_id": "q020",
+      "title": "布料颜色搭配",
+      "snippet": "穿衣色彩示例。",
+      "label": 0,
+      "rationale": "不涉及故障处理。"
+    },
+    {
+      "candidate_id": "q021-a",
+      "query_id": "q021",
+      "title": "上海周六双人陶艺课",
+      "snippet": "两人一组，周六下午可预约，总价380元。",
+      "label": 1,
+      "rationale": "地点时间人数匹配，但超出硬预算。"
+    },
+    {
+      "candidate_id": "q021-b",
+      "query_id": "q021",
+      "title": "周末陶艺体验预约",
+      "snippet": "上海周六场，两人总价268元，含材料与烧制。",
+      "label": 3,
+      "rationale": "满足所有显式约束并可预约。"
+    },
+    {
+      "candidate_id": "q021-c",
+      "query_id": "q021",
+      "title": "上海陶艺单人课",
+      "snippet": "周六单人180元，不提供双人优惠。",
+      "label": 1,
+      "rationale": "两人需360元，不能把单人价格当总价。"
+    },
+    {
+      "candidate_id": "q022-a",
+      "query_id": "q022",
+      "title": "杭州宠物友好民宿",
+      "snippet": "两晚760元，仅接受小型犬，不接待猫。",
+      "label": 1,
+      "rationale": "价格地点符合，但宠物资格不符。"
+    },
+    {
+      "candidate_id": "q022-b",
+      "query_id": "q022",
+      "title": "杭州庭院住宿预订",
+      "snippet": "两晚总价780元，允许猫入住，宠物费已包含。",
+      "label": 3,
+      "rationale": "猫政策和总价均明确满足。"
+    },
+    {
+      "candidate_id": "q022-c",
+      "query_id": "q022",
+      "title": "杭州精品民宿",
+      "snippet": "两晚700元，禁止携带宠物。",
+      "label": 0,
+      "rationale": "明确拒绝核心入住条件。"
+    },
+    {
+      "candidate_id": "q023-a",
+      "query_id": "q023",
+      "title": "南京素食餐厅订位",
+      "snippet": "全素菜单，今晚19点两人桌有空位。",
+      "label": 3,
+      "rationale": "饮食、时间、人数和城市均匹配。"
+    },
+    {
+      "candidate_id": "q023-b",
+      "query_id": "q023",
+      "title": "南京今晚素食探店",
+      "snippet": "旧探店文章，餐厅提供肉类且不支持订位。",
+      "label": 1,
+      "rationale": "关键词相近，不能满足全素和预订。"
+    },
+    {
+      "candidate_id": "q023-c",
+      "query_id": "q023",
+      "title": "南京全素餐厅",
+      "snippet": "今晚已满，仅明晚19点可订。",
+      "label": 1,
+      "rationale": "餐厅类型正确，但时间不可用。"
+    },
+    {
+      "candidate_id": "q024-a",
+      "query_id": "q024",
+      "title": "北京周日羽毛球场地",
+      "snippet": "室内周日120元每小时，可预订。",
+      "label": 1,
+      "rationale": "超出每小时预算。"
+    },
+    {
+      "candidate_id": "q024-b",
+      "query_id": "q024",
+      "title": "北京球馆预订",
+      "snippet": "周日室内场地90元每小时，有余位。",
+      "label": 3,
+      "rationale": "全部约束满足。"
+    },
+    {
+      "candidate_id": "q024-c",
+      "query_id": "q024",
+      "title": "北京羽毛球两小时套餐",
+      "snippet": "室内周日180元两小时，可预订。",
+      "label": 3,
+      "rationale": "折合90元每小时，符合预算；没有单小时长度要求。"
+    },
+    {
+      "candidate_id": "q025-a",
+      "query_id": "q025",
+      "title": "深圳自行车租赁",
+      "snippet": "成人车可租，明天下午14点后取车。",
+      "label": 1,
+      "rationale": "城市车种符合，取车时间不符。"
+    },
+    {
+      "candidate_id": "q025-b",
+      "query_id": "q025",
+      "title": "深圳城市骑行租车",
+      "snippet": "成人车，明天上午9点可取车并预约。",
+      "label": 3,
+      "rationale": "明确满足时间和车种。"
+    },
+    {
+      "candidate_id": "q025-c",
+      "query_id": "q025",
+      "title": "深圳儿童自行车租赁",
+      "snippet": "明天上午可取，只有儿童车。",
+      "label": 0,
+      "rationale": "不能满足成人使用的核心要求。"
+    },
+    {
+      "candidate_id": "q026-a",
+      "query_id": "q026",
+      "title": "成都机械键盘现货",
+      "snippet": "机械轴，199元，成都门店当天可自提。",
+      "label": 3,
+      "rationale": "价格、类型、库存和地点均满足。"
+    },
+    {
+      "candidate_id": "q026-b",
+      "query_id": "q026",
+      "title": "成都键盘现货促销",
+      "snippet": "薄膜键盘，99元，自提有货。",
+      "label": 0,
+      "rationale": "不是机械轴，核心类型错误。"
+    },
+    {
+      "candidate_id": "q026-c",
+      "query_id": "q026",
+      "title": "成都机械键盘预售",
+      "snippet": "机械轴，179元，三周后发货。",
+      "label": 1,
+      "rationale": "类型和价格符合，但不满足现货。"
+    },
+    {
+      "candidate_id": "q027-a",
+      "query_id": "q027",
+      "title": "苏州亲子烘焙预约",
+      "snippet": "本周可约，接受5至8岁儿童与一位家长。",
+      "label": 3,
+      "rationale": "年龄和参与组合均符合。"
+    },
+    {
+      "candidate_id": "q027-b",
+      "query_id": "q027",
+      "title": "苏州本周亲子烘焙",
+      "snippet": "课程仅接待10岁以上儿童。",
+      "label": 0,
+      "rationale": "6岁儿童不符合报名资格。"
+    },
+    {
+      "candidate_id": "q027-c",
+      "query_id": "q027",
+      "title": "苏州成人烘焙课",
+      "snippet": "本周开班，只收成人。",
+      "label": 0,
+      "rationale": "不是亲子活动，也不接待儿童。"
+    },
+    {
+      "candidate_id": "q028-a",
+      "query_id": "q028",
+      "title": "青岛海边酒店低价房",
+      "snippet": "距离海边近，付款后不可取消。",
+      "label": 0,
+      "rationale": "明确违反核心取消条件。"
+    },
+    {
+      "candidate_id": "q028-b",
+      "query_id": "q028",
+      "title": "青岛海边酒店可免费取消",
+      "snippet": "入住前48小时可免费取消，房型可预订。",
+      "label": 3,
+      "rationale": "取消期限清楚且提供预订。"
+    },
+    {
+      "candidate_id": "q028-c",
+      "query_id": "q028",
+      "title": "青岛海景住宿",
+      "snippet": "宣传灵活入住，未说明退订费用。",
+      "label": 1,
+      "rationale": "不能从模糊宣传推断免费取消。"
+    },
+    {
+      "candidate_id": "q029-a",
+      "query_id": "q029",
+      "title": "武汉打印店 A3 彩印",
+      "snippet": "支持A3彩色，今天17点前可取件。",
+      "label": 3,
+      "rationale": "尺寸、颜色、地点、时效均满足。"
+    },
+    {
+      "candidate_id": "q029-b",
+      "query_id": "q029",
+      "title": "武汉打印店当天取",
+      "snippet": "只做A4黑白打印。",
+      "label": 0,
+      "rationale": "尺寸与颜色均不符合。"
+    },
+    {
+      "candidate_id": "q029-c",
+      "query_id": "q029",
+      "title": "武汉 A3 彩色打印",
+      "snippet": "支持所需规格，但最早明天下午取件。",
+      "label": 1,
+      "rationale": "规格符合，时效失败。"
+    },
+    {
+      "candidate_id": "q030-a",
+      "query_id": "q030",
+      "title": "西安周末书法体验",
+      "snippet": "课程包含毛笔、墨与纸，可预约。",
+      "label": 3,
+      "rationale": "周末地点和材料条件全部满足。"
+    },
+    {
+      "candidate_id": "q030-b",
+      "query_id": "q030",
+      "title": "西安书法周末班",
+      "snippet": "要求自带毛笔和练习纸。",
+      "label": 1,
+      "rationale": "活动符合但材料约束失败。"
+    },
+    {
+      "candidate_id": "q030-c",
+      "query_id": "q030",
+      "title": "西安书法材料包",
+      "snippet": "售卖笔墨纸，不提供体验课。",
+      "label": 0,
+      "rationale": "商品不是所需服务。"
+    },
+    {
+      "candidate_id": "q031-a",
+      "query_id": "q031",
+      "title": "苹果的常见含义",
+      "snippet": "分别介绍水果与科技品牌，并提供进一步选择。",
+      "label": 3,
+      "rationale": "不擅自假设意图，覆盖两种常见义项。"
+    },
+    {
+      "candidate_id": "q031-b",
+      "query_id": "q031",
+      "title": "苹果水果品种",
+      "snippet": "介绍水果口感和保存。",
+      "label": 2,
+      "rationale": "满足一种合理意图，但覆盖不完整。"
+    },
+    {
+      "candidate_id": "q031-c",
+      "query_id": "q031",
+      "title": "苹果手机产品介绍",
+      "snippet": "只介绍科技产品。",
+      "label": 2,
+      "rationale": "满足另一合理意图，不能独占最高等级。"
+    },
+    {
+      "candidate_id": "q032-a",
+      "query_id": "q032",
+      "title": "小米手机旗舰评测",
+      "snippet": "比较手机屏幕与相机。",
+      "label": 0,
+      "rationale": "实体词相同，但上下文明确为谷物。"
+    },
+    {
+      "candidate_id": "q032-b",
+      "query_id": "q032",
+      "title": "黄小米煮粥说明",
+      "snippet": "介绍谷物清洗与煮粥口感。",
+      "label": 3,
+      "rationale": "符合食材义项和烹饪场景。"
+    },
+    {
+      "candidate_id": "q032-c",
+      "query_id": "q032",
+      "title": "小米品牌故事",
+      "snippet": "科技品牌发展介绍。",
+      "label": 0,
+      "rationale": "品牌义项被上下文排除。"
+    },
+    {
+      "candidate_id": "q033-a",
+      "query_id": "q033",
+      "title": "鼠标绘画素材",
+      "snippet": "卡通老鼠的手绘图案。",
+      "label": 0,
+      "rationale": "把外设误读为动物主题。"
+    },
+    {
+      "candidate_id": "q033-b",
+      "query_id": "q033",
+      "title": "电脑指点设备指南",
+      "snippet": "比较有线与无线鼠标的握持和连接方式。",
+      "label": 3,
+      "rationale": "正确义项且支持外设选择。"
+    },
+    {
+      "candidate_id": "q033-c",
+      "query_id": "q033",
+      "title": "鼠标维修教程",
+      "snippet": "介绍微动开关维修，不讨论购买选择。",
+      "label": 1,
+      "rationale": "实体正确但子任务偏离。"
+    },
+    {
+      "candidate_id": "q034-a",
+      "query_id": "q034",
+      "title": "Java 岛旅行",
+      "snippet": "介绍海岛旅游路线。",
+      "label": 0,
+      "rationale": "地理义项与编程上下文不符。"
+    },
+    {
+      "candidate_id": "q034-b",
+      "query_id": "q034",
+      "title": "Java 编程入门",
+      "snippet": "介绍变量、条件分支与类的基础示例。",
+      "label": 3,
+      "rationale": "语言义项和入门深度匹配。"
+    },
+    {
+      "candidate_id": "q034-c",
+      "query_id": "q034",
+      "title": "Java 虚拟机高级调优",
+      "snippet": "讨论复杂运行参数，需要已有经验。",
+      "label": 1,
+      "rationale": "领域正确，但难度不适合初学者。"
+    },
+    {
+      "candidate_id": "q035-a",
+      "query_id": "q035",
+      "title": "蓝牙耳机连接不上手机",
+      "snippet": "只描述某款手机的菜单，不适用于电脑。",
+      "label": 1,
+      "rationale": "故障相似，但设备上下文不符。"
+    },
+    {
+      "candidate_id": "q035-b",
+      "query_id": "q035",
+      "title": "蓝牙耳机配对排查",
+      "snippet": "先检查配对模式和既有连接，再根据电脑系统选择步骤。",
+      "label": 3,
+      "rationale": "提供通用排查并承认缺失的系统信息。"
+    },
+    {
+      "candidate_id": "q035-c",
+      "query_id": "q035",
+      "title": "无线耳机音质评测",
+      "snippet": "比较音色，没有连接步骤。",
+      "label": 0,
+      "rationale": "未回答故障问题。"
+    },
+    {
+      "candidate_id": "q036-a",
+      "query_id": "q036",
+      "title": "附近的公园推荐上海篇",
+      "snippet": "仅列出上海景点，未确认用户位置。",
+      "label": 1,
+      "rationale": "可能碰巧相关，但不具备附近判断所需信息。"
+    },
+    {
+      "candidate_id": "q036-b",
+      "query_id": "q036",
+      "title": "公园地图位置选择",
+      "snippet": "先选择城市或输入位置，再查看周边公园。",
+      "label": 3,
+      "rationale": "获取完成任务必需的位置，而不擅自推断。"
+    },
+    {
+      "candidate_id": "q036-c",
+      "query_id": "q036",
+      "title": "公园规划史",
+      "snippet": "讲述城市绿地规划历史。",
+      "label": 0,
+      "rationale": "不满足本地查找意图。"
+    },
+    {
+      "candidate_id": "q037-a",
+      "query_id": "q037",
+      "title": "上海下周末展览旧清单",
+      "snippet": "标注2025年9月，活动已结束。",
+      "label": 0,
+      "rationale": "相似相对时间文字不能替代实际日期。"
+    },
+    {
+      "candidate_id": "q037-b",
+      "query_id": "q037",
+      "title": "上海展览预约",
+      "snippet": "虚构展览场次为2026年9月19至20日，可预约。",
+      "label": 3,
+      "rationale": "将相对日期解析为明确日期并匹配城市。"
+    },
+    {
+      "candidate_id": "q037-c",
+      "query_id": "q037",
+      "title": "上海本周末展览",
+      "snippet": "虚构场次为2026年9月12至13日。",
+      "label": 1,
+      "rationale": "城市和类型相同，但周末范围不符。"
+    },
+    {
+      "candidate_id": "q038-a",
+      "query_id": "q038",
+      "title": "便宜的咖啡机促销",
+      "snippet": "虚构产品1999元，宣称人人都买得起。",
+      "label": 1,
+      "rationale": "主观便宜不能证明符合未知预算。"
+    },
+    {
+      "candidate_id": "q038-b",
+      "query_id": "q038",
+      "title": "咖啡机选购预算表",
+      "snippet": "先选择预算和使用场景，再比较不同类型与价格。",
+      "label": 3,
+      "rationale": "识别缺失条件并提供可执行的选择路径。"
+    },
+    {
+      "candidate_id": "q038-c",
+      "query_id": "q038",
+      "title": "咖啡豆风味介绍",
+      "snippet": "介绍产区与烘焙度，不涉及设备。",
+      "label": 0,
+      "rationale": "相邻主题但不回答机器选择。"
+    },
+    {
+      "candidate_id": "q039-a",
+      "query_id": "q039",
+      "title": "熊猫动物百科",
+      "snippet": "介绍大熊猫的栖息地。",
+      "label": 0,
+      "rationale": "中文词面对应动物，但上下文明确为软件库。"
+    },
+    {
+      "candidate_id": "q039-b",
+      "query_id": "q039",
+      "title": "pandas 数据处理排错",
+      "snippet": "根据异常信息检查列名、数据类型和索引。",
+      "label": 3,
+      "rationale": "抓住软件库实体及排错任务。"
+    },
+    {
+      "candidate_id": "q039-c",
+      "query_id": "q039",
+      "title": "pandas 入门概览",
+      "snippet": "介绍表格数据结构，没有错误排查步骤。",
+      "label": 2,
+      "rationale": "领域正确，提供背景但任务覆盖不足。"
+    },
+    {
+      "candidate_id": "q040-a",
+      "query_id": "q040",
+      "title": "飞盘规则总览",
+      "snippet": "先区分极限飞盘团队赛与休闲投接，说明规则随玩法变化。",
+      "label": 3,
+      "rationale": "主动区分玩法，避免把一种规则当通用规则。"
+    },
+    {
+      "candidate_id": "q040-b",
+      "query_id": "q040",
+      "title": "极限飞盘比赛规则",
+      "snippet": "只讲团队比赛计分与攻防。",
+      "label": 2,
+      "rationale": "覆盖一个合理玩法，但未处理歧义。"
+    },
+    {
+      "candidate_id": "q040-c",
+      "query_id": "q040",
+      "title": "飞盘购买清单",
+      "snippet": "列举颜色和材质，不说明玩法。",
+      "label": 0,
+      "rationale": "购买任务不等于规则查询。"
+    }
+  ]
+}

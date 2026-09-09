@@ -1,0 +1,5 @@
+intent,query_count,macro_ndcg_at_3,top_best_count
+ambiguous,10,0.7255588369854682,2
+informational,10,0.8759971163223929,6
+navigational,10,0.787329864777551,1
+transactional,10,0.8106946746547612,5

@@ -1,0 +1,474 @@
+{
+  "task_count": 20,
+  "candidate_count": 40,
+  "evaluation_count": 240,
+  "passed": 204,
+  "failed": 36,
+  "pass_rate": 0.85,
+  "fully_passing_candidates": 20,
+  "by_category": {
+    "boundary": {
+      "passed": 68,
+      "total": 80,
+      "pass_rate": 0.85
+    },
+    "invalid": {
+      "passed": 80,
+      "total": 80,
+      "pass_rate": 1.0
+    },
+    "normal": {
+      "passed": 56,
+      "total": 80,
+      "pass_rate": 0.7
+    }
+  },
+  "outcome_counts": {
+    "exception": 80,
+    "value": 160
+  },
+  "candidates": [
+    {
+      "task_id": "01_factorial",
+      "candidate_id": "A",
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "01_factorial",
+      "candidate_id": "B",
+      "passed": 4,
+      "total": 6,
+      "pass_rate": 0.6666666666666666
+    },
+    {
+      "task_id": "02_prime",
+      "candidate_id": "A",
+      "passed": 4,
+      "total": 6,
+      "pass_rate": 0.6666666666666666
+    },
+    {
+      "task_id": "02_prime",
+      "candidate_id": "B",
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "03_median",
+      "candidate_id": "A",
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "03_median",
+      "candidate_id": "B",
+      "passed": 4,
+      "total": 6,
+      "pass_rate": 0.6666666666666666
+    },
+    {
+      "task_id": "04_brackets",
+      "candidate_id": "A",
+      "passed": 4,
+      "total": 6,
+      "pass_rate": 0.6666666666666666
+    },
+    {
+      "task_id": "04_brackets",
+      "candidate_id": "B",
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "05_unique",
+      "candidate_id": "A",
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "05_unique",
+      "candidate_id": "B",
+      "passed": 4,
+      "total": 6,
+      "pass_rate": 0.6666666666666666
+    },
+    {
+      "task_id": "06_flatten",
+      "candidate_id": "A",
+      "passed": 4,
+      "total": 6,
+      "pass_rate": 0.6666666666666666
+    },
+    {
+      "task_id": "06_flatten",
+      "candidate_id": "B",
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "07_intervals",
+      "candidate_id": "A",
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "07_intervals",
+      "candidate_id": "B",
+      "passed": 4,
+      "total": 6,
+      "pass_rate": 0.6666666666666666
+    },
+    {
+      "task_id": "08_search",
+      "candidate_id": "A",
+      "passed": 4,
+      "total": 6,
+      "pass_rate": 0.6666666666666666
+    },
+    {
+      "task_id": "08_search",
+      "candidate_id": "B",
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "09_chunk",
+      "candidate_id": "A",
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "09_chunk",
+      "candidate_id": "B",
+      "passed": 4,
+      "total": 6,
+      "pass_rate": 0.6666666666666666
+    },
+    {
+      "task_id": "10_rotate",
+      "candidate_id": "A",
+      "passed": 5,
+      "total": 6,
+      "pass_rate": 0.8333333333333334
+    },
+    {
+      "task_id": "10_rotate",
+      "candidate_id": "B",
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "11_rle",
+      "candidate_id": "A",
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "11_rle",
+      "candidate_id": "B",
+      "passed": 5,
+      "total": 6,
+      "pass_rate": 0.8333333333333334
+    },
+    {
+      "task_id": "12_words",
+      "candidate_id": "A",
+      "passed": 3,
+      "total": 6,
+      "pass_rate": 0.5
+    },
+    {
+      "task_id": "12_words",
+      "candidate_id": "B",
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "13_transpose",
+      "candidate_id": "A",
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "13_transpose",
+      "candidate_id": "B",
+      "passed": 5,
+      "total": 6,
+      "pass_rate": 0.8333333333333334
+    },
+    {
+      "task_id": "14_leap",
+      "candidate_id": "A",
+      "passed": 5,
+      "total": 6,
+      "pass_rate": 0.8333333333333334
+    },
+    {
+      "task_id": "14_leap",
+      "candidate_id": "B",
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "15_gcd",
+      "candidate_id": "A",
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "15_gcd",
+      "candidate_id": "B",
+      "passed": 4,
+      "total": 6,
+      "pass_rate": 0.6666666666666666
+    },
+    {
+      "task_id": "16_slug",
+      "candidate_id": "A",
+      "passed": 4,
+      "total": 6,
+      "pass_rate": 0.6666666666666666
+    },
+    {
+      "task_id": "16_slug",
+      "candidate_id": "B",
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "17_window_sum",
+      "candidate_id": "A",
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "17_window_sum",
+      "candidate_id": "B",
+      "passed": 3,
+      "total": 6,
+      "pass_rate": 0.5
+    },
+    {
+      "task_id": "18_top_k",
+      "candidate_id": "A",
+      "passed": 5,
+      "total": 6,
+      "pass_rate": 0.8333333333333334
+    },
+    {
+      "task_id": "18_top_k",
+      "candidate_id": "B",
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "19_merge_counts",
+      "candidate_id": "A",
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0
+    },
+    {
+      "task_id": "19_merge_counts",
+      "candidate_id": "B",
+      "passed": 5,
+      "total": 6,
+      "pass_rate": 0.8333333333333334
+    },
+    {
+      "task_id": "20_divide",
+      "candidate_id": "A",
+      "passed": 4,
+      "total": 6,
+      "pass_rate": 0.6666666666666666
+    },
+    {
+      "task_id": "20_divide",
+      "candidate_id": "B",
+      "passed": 6,
+      "total": 6,
+      "pass_rate": 1.0
+    }
+  ],
+  "preferences": [
+    {
+      "task_id": "01_factorial",
+      "preferred": "A",
+      "a_passed": 6,
+      "b_passed": 4,
+      "cases_per_candidate": 6,
+      "basis": "Unweighted exact test outcomes only"
+    },
+    {
+      "task_id": "02_prime",
+      "preferred": "B",
+      "a_passed": 4,
+      "b_passed": 6,
+      "cases_per_candidate": 6,
+      "basis": "Unweighted exact test outcomes only"
+    },
+    {
+      "task_id": "03_median",
+      "preferred": "A",
+      "a_passed": 6,
+      "b_passed": 4,
+      "cases_per_candidate": 6,
+      "basis": "Unweighted exact test outcomes only"
+    },
+    {
+      "task_id": "04_brackets",
+      "preferred": "B",
+      "a_passed": 4,
+      "b_passed": 6,
+      "cases_per_candidate": 6,
+      "basis": "Unweighted exact test outcomes only"
+    },
+    {
+      "task_id": "05_unique",
+      "preferred": "A",
+      "a_passed": 6,
+      "b_passed": 4,
+      "cases_per_candidate": 6,
+      "basis": "Unweighted exact test outcomes only"
+    },
+    {
+      "task_id": "06_flatten",
+      "preferred": "B",
+      "a_passed": 4,
+      "b_passed": 6,
+      "cases_per_candidate": 6,
+      "basis": "Unweighted exact test outcomes only"
+    },
+    {
+      "task_id": "07_intervals",
+      "preferred": "A",
+      "a_passed": 6,
+      "b_passed": 4,
+      "cases_per_candidate": 6,
+      "basis": "Unweighted exact test outcomes only"
+    },
+    {
+      "task_id": "08_search",
+      "preferred": "B",
+      "a_passed": 4,
+      "b_passed": 6,
+      "cases_per_candidate": 6,
+      "basis": "Unweighted exact test outcomes only"
+    },
+    {
+      "task_id": "09_chunk",
+      "preferred": "A",
+      "a_passed": 6,
+      "b_passed": 4,
+      "cases_per_candidate": 6,
+      "basis": "Unweighted exact test outcomes only"
+    },
+    {
+      "task_id": "10_rotate",
+      "preferred": "B",
+      "a_passed": 5,
+      "b_passed": 6,
+      "cases_per_candidate": 6,
+      "basis": "Unweighted exact test outcomes only"
+    },
+    {
+      "task_id": "11_rle",
+      "preferred": "A",
+      "a_passed": 6,
+      "b_passed": 5,
+      "cases_per_candidate": 6,
+      "basis": "Unweighted exact test outcomes only"
+    },
+    {
+      "task_id": "12_words",
+      "preferred": "B",
+      "a_passed": 3,
+      "b_passed": 6,
+      "cases_per_candidate": 6,
+      "basis": "Unweighted exact test outcomes only"
+    },
+    {
+      "task_id": "13_transpose",
+      "preferred": "A",
+      "a_passed": 6,
+      "b_passed": 5,
+      "cases_per_candidate": 6,
+      "basis": "Unweighted exact test outcomes only"
+    },
+    {
+      "task_id": "14_leap",
+      "preferred": "B",
+      "a_passed": 5,
+      "b_passed": 6,
+      "cases_per_candidate": 6,
+      "basis": "Unweighted exact test outcomes only"
+    },
+    {
+      "task_id": "15_gcd",
+      "preferred": "A",
+      "a_passed": 6,
+      "b_passed": 4,
+      "cases_per_candidate": 6,
+      "basis": "Unweighted exact test outcomes only"
+    },
+    {
+      "task_id": "16_slug",
+      "preferred": "B",
+      "a_passed": 4,
+      "b_passed": 6,
+      "cases_per_candidate": 6,
+      "basis": "Unweighted exact test outcomes only"
+    },
+    {
+      "task_id": "17_window_sum",
+      "preferred": "A",
+      "a_passed": 6,
+      "b_passed": 3,
+      "cases_per_candidate": 6,
+      "basis": "Unweighted exact test outcomes only"
+    },
+    {
+      "task_id": "18_top_k",
+      "preferred": "B",
+      "a_passed": 5,
+      "b_passed": 6,
+      "cases_per_candidate": 6,
+      "basis": "Unweighted exact test outcomes only"
+    },
+    {
+      "task_id": "19_merge_counts",
+      "preferred": "A",
+      "a_passed": 6,
+      "b_passed": 5,
+      "cases_per_candidate": 6,
+      "basis": "Unweighted exact test outcomes only"
+    },
+    {
+      "task_id": "20_divide",
+      "preferred": "B",
+      "a_passed": 4,
+      "b_passed": 6,
+      "cases_per_candidate": 6,
+      "basis": "Unweighted exact test outcomes only"
+    }
+  ]
+}

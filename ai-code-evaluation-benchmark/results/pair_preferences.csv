@@ -1,0 +1,21 @@
+task_id,preferred,a_passed,b_passed,cases_per_candidate,basis
+01_factorial,A,6,4,6,Unweighted exact test outcomes only
+02_prime,B,4,6,6,Unweighted exact test outcomes only
+03_median,A,6,4,6,Unweighted exact test outcomes only
+04_brackets,B,4,6,6,Unweighted exact test outcomes only
+05_unique,A,6,4,6,Unweighted exact test outcomes only
+06_flatten,B,4,6,6,Unweighted exact test outcomes only
+07_intervals,A,6,4,6,Unweighted exact test outcomes only
+08_search,B,4,6,6,Unweighted exact test outcomes only
+09_chunk,A,6,4,6,Unweighted exact test outcomes only
+10_rotate,B,5,6,6,Unweighted exact test outcomes only
+11_rle,A,6,5,6,Unweighted exact test outcomes only
+12_words,B,3,6,6,Unweighted exact test outcomes only
+13_transpose,A,6,5,6,Unweighted exact test outcomes only
+14_leap,B,5,6,6,Unweighted exact test outcomes only
+15_gcd,A,6,4,6,Unweighted exact test outcomes only
+16_slug,B,4,6,6,Unweighted exact test outcomes only
+17_window_sum,A,6,3,6,Unweighted exact test outcomes only
+18_top_k,B,5,6,6,Unweighted exact test outcomes only
+19_merge_counts,A,6,5,6,Unweighted exact test outcomes only
+20_divide,B,4,6,6,Unweighted exact test outcomes only

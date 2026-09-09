@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="850" viewBox="0 0 1280 850" role="img" aria-labelledby="title"><title id="title">Chinese search relevance</title>
+<rect x="0" y="0" width="1280" height="850" fill="#f5f2ea"/>
+<rect x="0" y="0" width="1280" height="10" fill="#087f78"/>
+<text x="55" y="70" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#087f78">INDEPENDENT EVALUATION / SEPTEMBER 2026</text>
+<text x="55" y="130" font-family="Segoe UI,Arial,sans-serif" font-size="46" font-weight="700" fill="#102d43">Chinese search relevance</text>
+<text x="55" y="175" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#586e80">Lexical baseline against constructed rubric judgments</text>
+<rect x="55" y="220" width="370" height="140" fill="#fffef9"/>
+<text x="79" y="256" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#586e80">QUERIES</text>
+<text x="79" y="325" font-family="Segoe UI,Arial,sans-serif" font-size="45" font-weight="700" fill="#102d43">40</text>
+<rect x="455" y="220" width="370" height="140" fill="#fffef9"/>
+<text x="479" y="256" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#586e80">CANDIDATES</text>
+<text x="479" y="325" font-family="Segoe UI,Arial,sans-serif" font-size="45" font-weight="700" fill="#102d43">120</text>
+<rect x="855" y="220" width="370" height="140" fill="#fffef9"/>
+<text x="879" y="256" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#586e80">MACRO NDCG@3</text>
+<text x="879" y="325" font-family="Segoe UI,Arial,sans-serif" font-size="45" font-weight="700" fill="#102d43">0.7999</text>
+<text x="55" y="420" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="700" fill="#102d43">Macro nDCG@3 by query intent (0 to 1)</text>
+<text x="55" y="496" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#102d43">Ambiguous</text>
+<rect x="320" y="473" width="780" height="28" fill="#dce5e3"/>
+<rect x="320" y="473" width="565.9358928486652" height="28" fill="#087f78"/>
+<text x="1120" y="496" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#102d43">0.726</text>
+<text x="55" y="552" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#102d43">Informational</text>
+<rect x="320" y="529" width="780" height="28" fill="#dce5e3"/>
+<rect x="320" y="529" width="683.2777507314664" height="28" fill="#087f78"/>
+<text x="1120" y="552" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#102d43">0.876</text>
+<text x="55" y="608" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#102d43">Navigational</text>
+<rect x="320" y="585" width="780" height="28" fill="#dce5e3"/>
+<rect x="320" y="585" width="614.1172945264898" height="28" fill="#087f78"/>
+<text x="1120" y="608" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#102d43">0.787</text>
+<text x="55" y="664" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#102d43">Transactional</text>
+<rect x="320" y="641" width="780" height="28" fill="#dce5e3"/>
+<rect x="320" y="641" width="632.3418462307137" height="28" fill="#087f78"/>
+<text x="1120" y="664" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#102d43">0.811</text>
+<text x="55" y="743" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#102d43">Top result has best label: 14/40 queries. Lexical ties: 7.</text>
+<text x="55" y="787" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#586e80">Synthetic AI-assisted examples. No model accuracy or independent human agreement is claimed.</text>
+</svg>

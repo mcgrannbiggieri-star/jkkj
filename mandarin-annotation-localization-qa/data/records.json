@@ -1,0 +1,776 @@
+[
+  {
+    "id": "ZH001",
+    "locale": "zh-CN",
+    "domain": "account",
+    "context": "用户在登录页请求进入自己的账户。",
+    "text": "请输入手机号和密码。",
+    "intent": "account_access",
+    "defects": [],
+    "severity": "none",
+    "corrected_text": "请输入手机号和密码。",
+    "rationale": "指令简洁，明确列出登录所需的两个输入项。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH002",
+    "locale": "zh-CN",
+    "domain": "account",
+    "context": "用户通过邮件链接重设密码后的结果提示。",
+    "text": "密码已更新，请重新登录。",
+    "intent": "account_access",
+    "defects": [],
+    "severity": "none",
+    "corrected_text": "密码已更新，请重新登录。",
+    "rationale": "说明结果并提供下一步，术语符合本演示词表。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH003",
+    "locale": "zh-CN",
+    "domain": "account",
+    "context": "用户登录页的主操作按钮。",
+    "text": "立即登陆",
+    "intent": "account_access",
+    "defects": [
+      "term_variant"
+    ],
+    "severity": "minor",
+    "corrected_text": "立即登录",
+    "rationale": "本演示账户域统一用“登录”；“登陆”不用于访问账户。",
+    "expected_rules": [
+      "term_variant"
+    ],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH004",
+    "locale": "zh-CN",
+    "domain": "account",
+    "context": "登录成功后显示昵称；模板必须保留 name。",
+    "text": "欢迎回来，{username}。",
+    "intent": "account_access",
+    "defects": [
+      "placeholder_mismatch"
+    ],
+    "severity": "major",
+    "corrected_text": "欢迎回来，{name}。",
+    "rationale": "变量名偏离约定，替换为 name 以匹配演示模板。",
+    "expected_rules": [
+      "placeholder_mismatch"
+    ],
+    "required_placeholders": [
+      "name"
+    ]
+  },
+  {
+    "id": "ZH005",
+    "locale": "zh-CN",
+    "domain": "account",
+    "context": "用户第一次输错密码，系统没有其他行为记录。",
+    "text": "你怎么连密码都记不住。",
+    "intent": "account_access",
+    "defects": [
+      "tone"
+    ],
+    "severity": "minor",
+    "corrected_text": "密码不正确，请重试。",
+    "rationale": "原文指责用户且推断其记忆能力；改为描述当前可观察的错误。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH006",
+    "locale": "zh-CN",
+    "domain": "account",
+    "context": "短信验证码发送失败，需要提示用户稍后操作。",
+    "text": "验证码发送没有成功了，请稍后再试。",
+    "intent": "account_access",
+    "defects": [
+      "grammar"
+    ],
+    "severity": "minor",
+    "corrected_text": "验证码发送失败，请稍后重试。",
+    "rationale": "“没有成功了”时态搭配生硬；保留失败状态和重试建议。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH007",
+    "locale": "zh-CN",
+    "domain": "commerce",
+    "context": "人民币付款确认页，金额保留两位小数。",
+    "text": "本次应付 ¥39.00。",
+    "intent": "payment_billing",
+    "defects": [],
+    "severity": "none",
+    "corrected_text": "本次应付 ¥39.00。",
+    "rationale": "币种和小数位符合此页面的本地金额样式。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH008",
+    "locale": "zh-CN",
+    "domain": "commerce",
+    "context": "支付完成后，用户可查看电子收据。",
+    "text": "支付成功，可在账单中查看收据。",
+    "intent": "payment_billing",
+    "defects": [],
+    "severity": "none",
+    "corrected_text": "支付成功，可在账单中查看收据。",
+    "rationale": "结果与后续入口明确，没有凭空承诺发票或退款。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH009",
+    "locale": "zh-CN",
+    "domain": "commerce",
+    "context": "人民币付款确认页采用 ¥ 符号。",
+    "text": "本次合计 RMB128.00。",
+    "intent": "payment_billing",
+    "defects": [
+      "currency_format"
+    ],
+    "severity": "minor",
+    "corrected_text": "本次合计 ¥128.00。",
+    "rationale": "RMB 不是普遍错误，但不符合本演示界面统一的 ¥ 金额样式。",
+    "expected_rules": [
+      "currency_format"
+    ],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH010",
+    "locale": "zh-CN",
+    "domain": "commerce",
+    "context": "同一付款页显示运费，金额保持不变。",
+    "text": "配送费用为 RMB8.00。",
+    "intent": "payment_billing",
+    "defects": [
+      "currency_format"
+    ],
+    "severity": "minor",
+    "corrected_text": "配送费用为 ¥8.00。",
+    "rationale": "仅调整币种呈现，保留 8.00 的数值与配送费含义。",
+    "expected_rules": [
+      "currency_format"
+    ],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH011",
+    "locale": "zh-CN",
+    "domain": "commerce",
+    "context": "付款尝试失败，银行卡未被扣款。",
+    "text": "付款失败，费用已扣除。",
+    "intent": "payment_billing",
+    "defects": [
+      "meaning"
+    ],
+    "severity": "major",
+    "corrected_text": "付款失败，未扣款。",
+    "rationale": "已扣除与给定交易状态相反，会误导用户对余额的判断。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH012",
+    "locale": "zh-CN",
+    "domain": "commerce",
+    "context": "演示账单使用人民币，原始金额为 88.00 元。",
+    "text": "应付金额为 $88.00。",
+    "intent": "payment_billing",
+    "defects": [
+      "locale_convention"
+    ],
+    "severity": "major",
+    "corrected_text": "应付金额为 ¥88.00。",
+    "rationale": "美元符号改变币种；此判断依赖上下文，机械规则只识别 RMB 写法。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH013",
+    "locale": "zh-CN",
+    "domain": "commerce",
+    "context": "订单已打包但尚未交给承运商。",
+    "text": "订单正在备货，发货后将更新物流信息。",
+    "intent": "order_status",
+    "defects": [],
+    "severity": "none",
+    "corrected_text": "订单正在备货，发货后将更新物流信息。",
+    "rationale": "区分备货和运输状态，没有添加未经确认的送达日期。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH014",
+    "locale": "zh-CN",
+    "domain": "commerce",
+    "context": "用户查看已签收订单，界面允许查看配送记录。",
+    "text": "订单已签收，可查看配送详情。",
+    "intent": "order_status",
+    "defects": [],
+    "severity": "none",
+    "corrected_text": "订单已签收，可查看配送详情。",
+    "rationale": "状态与入口一致，未把签收等同于满意或无退货资格。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH015",
+    "locale": "zh-CN",
+    "domain": "commerce",
+    "context": "运输通知必须显示 order_id 变量。",
+    "text": "订单已发货。",
+    "intent": "order_status",
+    "defects": [
+      "placeholder_mismatch"
+    ],
+    "severity": "major",
+    "corrected_text": "订单 {order_id} 已发货。",
+    "rationale": "遗漏订单编号变量，多订单用户将无法确认这条通知对应哪单。",
+    "expected_rules": [
+      "placeholder_mismatch"
+    ],
+    "required_placeholders": [
+      "order_id"
+    ]
+  },
+  {
+    "id": "ZH016",
+    "locale": "zh-CN",
+    "domain": "commerce",
+    "context": "订单详情内的一句中文物流提示。",
+    "text": "包裹已到达分拨中心,预计明日更新。",
+    "intent": "order_status",
+    "defects": [
+      "ascii_punctuation"
+    ],
+    "severity": "minor",
+    "corrected_text": "包裹已到达分拨中心，预计明日更新。",
+    "rationale": "中文句内逗号应使用全角形式；不改变更新预期的强度。",
+    "expected_rules": [
+      "ascii_punctuation"
+    ],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH017",
+    "locale": "zh-CN",
+    "domain": "commerce",
+    "context": "用户询问物流位置，当前包裹正在运输途中。",
+    "text": "您的包裹正在被运输着中。",
+    "intent": "order_status",
+    "defects": [
+      "grammar"
+    ],
+    "severity": "minor",
+    "corrected_text": "您的包裹正在运输中。",
+    "rationale": "“着中”重复表达进行状态；删除冗余成分并保留时态。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH018",
+    "locale": "zh-CN",
+    "domain": "commerce",
+    "context": "预约页面面向中国大陆用户，已确认日期为 2026 年 10 月 3 日。",
+    "text": "预约配送日期：10/03/2026。",
+    "intent": "order_status",
+    "defects": [
+      "locale_convention"
+    ],
+    "severity": "minor",
+    "corrected_text": "预约配送日期：2026年10月3日。",
+    "rationale": "斜杠日期的月日顺序不直观；依据上下文展开为明确的年月日。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH019",
+    "locale": "zh-CN",
+    "domain": "commerce",
+    "context": "退货申请已收件，退款尚在审核中。",
+    "text": "退货已收到，退款申请正在审核。",
+    "intent": "refund_return",
+    "defects": [],
+    "severity": "none",
+    "corrected_text": "退货已收到，退款申请正在审核。",
+    "rationale": "分别描述收件和退款阶段，避免把收到退货说成已退款。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH020",
+    "locale": "zh-CN",
+    "domain": "commerce",
+    "context": "退款已完成，资金按原支付渠道返回。",
+    "text": "退款已原路退回，请留意到账通知。",
+    "intent": "refund_return",
+    "defects": [],
+    "severity": "none",
+    "corrected_text": "退款已原路退回，请留意到账通知。",
+    "rationale": "保留原支付路径，不添加未提供的到账时限。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH021",
+    "locale": "zh-CN",
+    "domain": "commerce",
+    "context": "退款申请表内说明，使用中文标点。",
+    "text": "请填写退款原因,并上传凭证。",
+    "intent": "refund_return",
+    "defects": [
+      "ascii_punctuation"
+    ],
+    "severity": "minor",
+    "corrected_text": "请填写退款原因，并上传凭证。",
+    "rationale": "中文并列动作之间使用全角逗号，动作本身无需更改。",
+    "expected_rules": [
+      "ascii_punctuation"
+    ],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH022",
+    "locale": "zh-CN",
+    "domain": "commerce",
+    "context": "退款详情入口，产品规定使用“退款”。",
+    "text": "查看退费进度",
+    "intent": "refund_return",
+    "defects": [
+      "term_variant"
+    ],
+    "severity": "minor",
+    "corrected_text": "查看退款进度",
+    "rationale": "本演示交易域统一使用退款，不在同一流程混用退费。",
+    "expected_rules": [
+      "term_variant"
+    ],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH023",
+    "locale": "zh-CN",
+    "domain": "commerce",
+    "context": "退货原因可以自由填写，不应指责用户。",
+    "text": "你买之前为什么不看清楚。",
+    "intent": "refund_return",
+    "defects": [
+      "tone"
+    ],
+    "severity": "minor",
+    "corrected_text": "请简要说明退货原因。",
+    "rationale": "原文带责备且未说明需要输入的内容；改为中性任务指引。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH024",
+    "locale": "zh-CN",
+    "domain": "commerce",
+    "context": "商品尚未寄回，系统要求用户先寄回商品再审核。",
+    "text": "无需寄回商品，退款将直接完成。",
+    "intent": "refund_return",
+    "defects": [
+      "meaning"
+    ],
+    "severity": "major",
+    "corrected_text": "请先寄回商品，收到后将审核退款申请。",
+    "rationale": "原文免除了必需步骤并保证结果；恢复给定流程与审核状态。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH025",
+    "locale": "zh-CN",
+    "domain": "commerce",
+    "context": "用户查看当前月度订阅，下个计费日已确认。",
+    "text": "下次续订日期：2026年10月9日。",
+    "intent": "subscription",
+    "defects": [],
+    "severity": "none",
+    "corrected_text": "下次续订日期：2026年10月9日。",
+    "rationale": "使用清晰日期与词表规定的续订术语，没有添加价格信息。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH026",
+    "locale": "zh-CN",
+    "domain": "commerce",
+    "context": "用户关闭下周期续订，当前付费期权益仍保留。",
+    "text": "已取消续订，本期权益可使用至到期日。",
+    "intent": "subscription",
+    "defects": [],
+    "severity": "none",
+    "corrected_text": "已取消续订，本期权益可使用至到期日。",
+    "rationale": "区分取消续订与立即失去权益，符合给定业务规则。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH027",
+    "locale": "zh-CN",
+    "domain": "commerce",
+    "context": "用户在设置中管理订阅的下一周期延续。",
+    "text": "管理自动续费",
+    "intent": "subscription",
+    "defects": [
+      "term_variant"
+    ],
+    "severity": "minor",
+    "corrected_text": "管理自动续订",
+    "rationale": "本演示规定按钮使用续订；这是产品术语约定，不是宣称续费不合中文。",
+    "expected_rules": [
+      "term_variant"
+    ],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH028",
+    "locale": "zh-CN",
+    "domain": "commerce",
+    "context": "订阅卡片标题不应有尾随空格。",
+    "text": "年度订阅已启用。  ",
+    "intent": "subscription",
+    "defects": [
+      "whitespace"
+    ],
+    "severity": "minor",
+    "corrected_text": "年度订阅已启用。",
+    "rationale": "清除不可见的尾随空格，避免导出与界面字符串比较时产生差异。",
+    "expected_rules": [
+      "whitespace"
+    ],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH029",
+    "locale": "zh-CN",
+    "domain": "commerce",
+    "context": "用户已成功关闭续订，系统不会自动扣取下周期费用。",
+    "text": "取消成功，下月仍将自动扣费。",
+    "intent": "subscription",
+    "defects": [
+      "meaning"
+    ],
+    "severity": "critical",
+    "corrected_text": "取消成功，下月不会自动扣费。",
+    "rationale": "扣款状态与已确认规则相反，可能直接影响用户的财务决策；依本指南定为关键缺陷。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH030",
+    "locale": "zh-CN",
+    "domain": "commerce",
+    "context": "支付成功并开通订阅，需表达已完成状态。",
+    "text": "您的订阅已经开通完成了完毕。",
+    "intent": "subscription",
+    "defects": [
+      "grammar"
+    ],
+    "severity": "minor",
+    "corrected_text": "您的订阅已开通。",
+    "rationale": "“完成了完毕”重复，精简后保留开通结果。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH031",
+    "locale": "zh-CN",
+    "domain": "settings",
+    "context": "用户关闭营销消息，交易相关消息仍保留。",
+    "text": "营销消息已关闭，订单通知不受影响。",
+    "intent": "notification_preferences",
+    "defects": [],
+    "severity": "none",
+    "corrected_text": "营销消息已关闭，订单通知不受影响。",
+    "rationale": "明确受影响的消息范围，避免让用户以为所有通知都已关闭。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH032",
+    "locale": "zh-CN",
+    "domain": "settings",
+    "context": "用户启用每日摘要，固定发送时间为北京时间上午九点。",
+    "text": "每日摘要将于北京时间09:00发送。",
+    "intent": "notification_preferences",
+    "defects": [],
+    "severity": "none",
+    "corrected_text": "每日摘要将于北京时间09:00发送。",
+    "rationale": "同时说明时间和时区，数字冒号用于时间格式而非中文句读。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH033",
+    "locale": "zh-CN",
+    "domain": "settings",
+    "context": "通知设置保存成功，产品使用克制语气。",
+    "text": "通知设置已保存！！",
+    "intent": "notification_preferences",
+    "defects": [
+      "repeated_punctuation"
+    ],
+    "severity": "minor",
+    "corrected_text": "通知设置已保存。",
+    "rationale": "连续叹号不符合本演示样式；中性句号足以表达成功状态。",
+    "expected_rules": [
+      "repeated_punctuation"
+    ],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH034",
+    "locale": "zh-CN",
+    "domain": "settings",
+    "context": "通知设置页询问是否接收每周摘要。",
+    "text": "要接收每周摘要吗?",
+    "intent": "notification_preferences",
+    "defects": [
+      "ascii_punctuation"
+    ],
+    "severity": "minor",
+    "corrected_text": "要接收每周摘要吗？",
+    "rationale": "中文问句末尾使用全角问号，不调整用户选择含义。",
+    "expected_rules": [
+      "ascii_punctuation"
+    ],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH035",
+    "locale": "zh-CN",
+    "domain": "settings",
+    "context": "用户关闭推广通知，系统需要确认设置。",
+    "text": "关掉推送你就等着错过好东西吧。",
+    "intent": "notification_preferences",
+    "defects": [
+      "tone"
+    ],
+    "severity": "minor",
+    "corrected_text": "推广通知已关闭，可随时在设置中重新开启。",
+    "rationale": "原文施压并夸张推断后果；改为确认状态与可逆操作。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH036",
+    "locale": "zh-CN",
+    "domain": "settings",
+    "context": "用户刚开启订单通知，状态提示应显示开启。",
+    "text": "订单通知已关闭。",
+    "intent": "notification_preferences",
+    "defects": [
+      "meaning"
+    ],
+    "severity": "major",
+    "corrected_text": "订单通知已开启。",
+    "rationale": "开启与关闭相反，可能使用户误判配置并重复操作。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH037",
+    "locale": "zh-CN",
+    "domain": "workspace",
+    "context": "用户把筛选后的任务列表导出为 CSV。",
+    "text": "将导出当前筛选结果，格式为 CSV。",
+    "intent": "data_export",
+    "defects": [],
+    "severity": "none",
+    "corrected_text": "将导出当前筛选结果，格式为 CSV。",
+    "rationale": "明确导出范围与格式，避免暗示会导出所有数据。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH038",
+    "locale": "zh-CN",
+    "domain": "workspace",
+    "context": "导出已完成，界面显示文件名。",
+    "text": "导出完成，文件名为 tasks_20260909.csv。",
+    "intent": "data_export",
+    "defects": [],
+    "severity": "none",
+    "corrected_text": "导出完成，文件名为 tasks_20260909.csv。",
+    "rationale": "文件扩展名中的英文句点是技术标记，应保留且不触发标点检查。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH039",
+    "locale": "zh-CN",
+    "domain": "workspace",
+    "context": "导出按钮说明为单行界面文本。",
+    "text": "点击导出  以下载任务列表。",
+    "intent": "data_export",
+    "defects": [
+      "whitespace"
+    ],
+    "severity": "minor",
+    "corrected_text": "点击导出以下载任务列表。",
+    "rationale": "相邻中文短语间意外出现两个空格；删除后保持操作含义。",
+    "expected_rules": [
+      "whitespace"
+    ],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH040",
+    "locale": "zh-CN",
+    "domain": "workspace",
+    "context": "导出完成消息应显示 count 变量，且只能出现一次。",
+    "text": "已导出 {total} 条记录。",
+    "intent": "data_export",
+    "defects": [
+      "placeholder_mismatch"
+    ],
+    "severity": "major",
+    "corrected_text": "已导出 {count} 条记录。",
+    "rationale": "变量 total 不符合此消息约定，可能导致条数未被渲染。",
+    "expected_rules": [
+      "placeholder_mismatch"
+    ],
+    "required_placeholders": [
+      "count"
+    ]
+  },
+  {
+    "id": "ZH041",
+    "locale": "zh-CN",
+    "domain": "workspace",
+    "context": "导出计划时间为北京时间 2026 年 9 月 10 日上午 8 点。",
+    "text": "计划导出时间：09/10/2026 8:00 AM。",
+    "intent": "data_export",
+    "defects": [
+      "locale_convention"
+    ],
+    "severity": "minor",
+    "corrected_text": "计划导出时间：2026年9月10日08:00（北京时间）。",
+    "rationale": "按明确上下文展开日期、24 小时制与时区，减少跨地区解读差异。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH042",
+    "locale": "zh-CN",
+    "domain": "workspace",
+    "context": "导出成功，只需陈述文件已准备好。",
+    "text": "导出的文件已经被准备好可以了。",
+    "intent": "data_export",
+    "defects": [
+      "grammar"
+    ],
+    "severity": "minor",
+    "corrected_text": "导出文件已准备好，可以下载。",
+    "rationale": "原文被动结构与“可以了”搭配生硬；改为状态和动作两部分。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH043",
+    "locale": "zh-CN",
+    "domain": "workspace",
+    "context": "帮助中心为用户提供密码重设的说明入口。",
+    "text": "有关重设密码的步骤，请查看账户帮助。",
+    "intent": "help_navigation",
+    "defects": [],
+    "severity": "none",
+    "corrected_text": "有关重设密码的步骤，请查看账户帮助。",
+    "rationale": "主功能是引导阅读帮助而非直接执行登录；因此标为 help_navigation。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH044",
+    "locale": "zh-CN",
+    "domain": "workspace",
+    "context": "帮助文章给出保留域名示例链接，不是真实客服网站。",
+    "text": "示例文档地址：https://example.invalid/guide?lang=zh。",
+    "intent": "help_navigation",
+    "defects": [],
+    "severity": "none",
+    "corrected_text": "示例文档地址：https://example.invalid/guide?lang=zh。",
+    "rationale": "链接内的冒号、斜杠和问号属于地址结构，机械标点规则应忽略。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH045",
+    "locale": "zh-CN",
+    "domain": "workspace",
+    "context": "帮助中心搜索框为空，提示用户输入关键词。",
+    "text": "请输入搜索词！！",
+    "intent": "help_navigation",
+    "defects": [
+      "repeated_punctuation"
+    ],
+    "severity": "minor",
+    "corrected_text": "请输入搜索词。",
+    "rationale": "连续感叹号会放大正常输入提示，改为中性句号。",
+    "expected_rules": [
+      "repeated_punctuation"
+    ],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH046",
+    "locale": "zh-CN",
+    "domain": "workspace",
+    "context": "帮助中心列表中一条单行导航文案。",
+    "text": " 查看常见问题。",
+    "intent": "help_navigation",
+    "defects": [
+      "whitespace"
+    ],
+    "severity": "minor",
+    "corrected_text": "查看常见问题。",
+    "rationale": "删除开头多余空格，使导航文案与相邻项目对齐。",
+    "expected_rules": [
+      "whitespace"
+    ],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH047",
+    "locale": "zh-CN",
+    "domain": "workspace",
+    "context": "搜索帮助文章未找到结果，应提供可执行建议。",
+    "text": "这都搜不到，换个聪明点的关键词。",
+    "intent": "help_navigation",
+    "defects": [
+      "tone"
+    ],
+    "severity": "minor",
+    "corrected_text": "未找到结果，请尝试其他关键词。",
+    "rationale": "避免贬低用户；保留更换关键词这一可执行建议。",
+    "expected_rules": [],
+    "required_placeholders": []
+  },
+  {
+    "id": "ZH048",
+    "locale": "zh-CN",
+    "domain": "workspace",
+    "context": "中文帮助页引导用户按键盘的回车键提交搜索。",
+    "text": "按 Return 键开始搜索。",
+    "intent": "help_navigation",
+    "defects": [
+      "locale_convention"
+    ],
+    "severity": "minor",
+    "corrected_text": "按回车键开始搜索。",
+    "rationale": "对本演示面向普通大陆用户的帮助文案使用常见中文键名；不是全局禁止英文术语。",
+    "expected_rules": [],
+    "required_placeholders": []
+  }
+]

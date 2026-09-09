@@ -1,0 +1,33 @@
+﻿id,defects,severity,text,corrected_text,rationale,status
+ZH003,term_variant,minor,立即登陆,立即登录,本演示账户域统一用“登录”；“登陆”不用于访问账户。,proposed_demo_correction
+ZH004,placeholder_mismatch,major,欢迎回来，{username}。,欢迎回来，{name}。,变量名偏离约定，替换为 name 以匹配演示模板。,proposed_demo_correction
+ZH005,tone,minor,你怎么连密码都记不住。,密码不正确，请重试。,原文指责用户且推断其记忆能力；改为描述当前可观察的错误。,proposed_demo_correction
+ZH006,grammar,minor,验证码发送没有成功了，请稍后再试。,验证码发送失败，请稍后重试。,“没有成功了”时态搭配生硬；保留失败状态和重试建议。,proposed_demo_correction
+ZH009,currency_format,minor,本次合计 RMB128.00。,本次合计 ¥128.00。,RMB 不是普遍错误，但不符合本演示界面统一的 ¥ 金额样式。,proposed_demo_correction
+ZH010,currency_format,minor,配送费用为 RMB8.00。,配送费用为 ¥8.00。,仅调整币种呈现，保留 8.00 的数值与配送费含义。,proposed_demo_correction
+ZH011,meaning,major,付款失败，费用已扣除。,付款失败，未扣款。,已扣除与给定交易状态相反，会误导用户对余额的判断。,proposed_demo_correction
+ZH012,locale_convention,major,应付金额为 $88.00。,应付金额为 ¥88.00。,美元符号改变币种；此判断依赖上下文，机械规则只识别 RMB 写法。,proposed_demo_correction
+ZH015,placeholder_mismatch,major,订单已发货。,订单 {order_id} 已发货。,遗漏订单编号变量，多订单用户将无法确认这条通知对应哪单。,proposed_demo_correction
+ZH016,ascii_punctuation,minor,"包裹已到达分拨中心,预计明日更新。",包裹已到达分拨中心，预计明日更新。,中文句内逗号应使用全角形式；不改变更新预期的强度。,proposed_demo_correction
+ZH017,grammar,minor,您的包裹正在被运输着中。,您的包裹正在运输中。,“着中”重复表达进行状态；删除冗余成分并保留时态。,proposed_demo_correction
+ZH018,locale_convention,minor,预约配送日期：10/03/2026。,预约配送日期：2026年10月3日。,斜杠日期的月日顺序不直观；依据上下文展开为明确的年月日。,proposed_demo_correction
+ZH021,ascii_punctuation,minor,"请填写退款原因,并上传凭证。",请填写退款原因，并上传凭证。,中文并列动作之间使用全角逗号，动作本身无需更改。,proposed_demo_correction
+ZH022,term_variant,minor,查看退费进度,查看退款进度,本演示交易域统一使用退款，不在同一流程混用退费。,proposed_demo_correction
+ZH023,tone,minor,你买之前为什么不看清楚。,请简要说明退货原因。,原文带责备且未说明需要输入的内容；改为中性任务指引。,proposed_demo_correction
+ZH024,meaning,major,无需寄回商品，退款将直接完成。,请先寄回商品，收到后将审核退款申请。,原文免除了必需步骤并保证结果；恢复给定流程与审核状态。,proposed_demo_correction
+ZH027,term_variant,minor,管理自动续费,管理自动续订,本演示规定按钮使用续订；这是产品术语约定，不是宣称续费不合中文。,proposed_demo_correction
+ZH028,whitespace,minor,年度订阅已启用。  ,年度订阅已启用。,清除不可见的尾随空格，避免导出与界面字符串比较时产生差异。,proposed_demo_correction
+ZH029,meaning,critical,取消成功，下月仍将自动扣费。,取消成功，下月不会自动扣费。,扣款状态与已确认规则相反，可能直接影响用户的财务决策；依本指南定为关键缺陷。,proposed_demo_correction
+ZH030,grammar,minor,您的订阅已经开通完成了完毕。,您的订阅已开通。,“完成了完毕”重复，精简后保留开通结果。,proposed_demo_correction
+ZH033,repeated_punctuation,minor,通知设置已保存！！,通知设置已保存。,连续叹号不符合本演示样式；中性句号足以表达成功状态。,proposed_demo_correction
+ZH034,ascii_punctuation,minor,要接收每周摘要吗?,要接收每周摘要吗？,中文问句末尾使用全角问号，不调整用户选择含义。,proposed_demo_correction
+ZH035,tone,minor,关掉推送你就等着错过好东西吧。,推广通知已关闭，可随时在设置中重新开启。,原文施压并夸张推断后果；改为确认状态与可逆操作。,proposed_demo_correction
+ZH036,meaning,major,订单通知已关闭。,订单通知已开启。,开启与关闭相反，可能使用户误判配置并重复操作。,proposed_demo_correction
+ZH039,whitespace,minor,点击导出  以下载任务列表。,点击导出以下载任务列表。,相邻中文短语间意外出现两个空格；删除后保持操作含义。,proposed_demo_correction
+ZH040,placeholder_mismatch,major,已导出 {total} 条记录。,已导出 {count} 条记录。,变量 total 不符合此消息约定，可能导致条数未被渲染。,proposed_demo_correction
+ZH041,locale_convention,minor,计划导出时间：09/10/2026 8:00 AM。,计划导出时间：2026年9月10日08:00（北京时间）。,按明确上下文展开日期、24 小时制与时区，减少跨地区解读差异。,proposed_demo_correction
+ZH042,grammar,minor,导出的文件已经被准备好可以了。,导出文件已准备好，可以下载。,原文被动结构与“可以了”搭配生硬；改为状态和动作两部分。,proposed_demo_correction
+ZH045,repeated_punctuation,minor,请输入搜索词！！,请输入搜索词。,连续感叹号会放大正常输入提示，改为中性句号。,proposed_demo_correction
+ZH046,whitespace,minor, 查看常见问题。,查看常见问题。,删除开头多余空格，使导航文案与相邻项目对齐。,proposed_demo_correction
+ZH047,tone,minor,这都搜不到，换个聪明点的关键词。,未找到结果，请尝试其他关键词。,避免贬低用户；保留更换关键词这一可执行建议。,proposed_demo_correction
+ZH048,locale_convention,minor,按 Return 键开始搜索。,按回车键开始搜索。,对本演示面向普通大陆用户的帮助文案使用常见中文键名；不是全局禁止英文术语。,proposed_demo_correction

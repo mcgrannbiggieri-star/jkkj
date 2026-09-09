@@ -1,0 +1,41 @@
+query_id,query,intent,context,edge_case
+q001,星河图书馆官网,navigational,寻找虚构星河图书馆的官方首页。,authority
+q002,青禾学院教务系统登录,navigational,学生需要直接进入虚构学院教务系统。,destination
+q003,云杉笔记下载,navigational,寻找虚构笔记应用官方桌面端下载。,authority
+q004,山岚博物馆预约入口,navigational,访问虚构博物馆官方预约页。,destination
+q005,星帆邮箱网页版,navigational,需要虚构星帆邮箱浏览器登录页面。,platform
+q006,松果商城订单查询,navigational,已登录虚构商城，希望查看个人订单。,task
+q007,澄明社区密码重置,navigational,寻找虚构社区账户的官方找回密码表单。,task
+q008,北辰书店营业时间,navigational,寻找虚构北辰书店官方当前营业安排。,freshness
+q009,白鹭云服务状态页,navigational,需要虚构白鹭云官方实时状态页，不是产品介绍。,destination
+q010,新叶文档 API 文档,navigational,开发者寻找虚构新叶文档产品的官方接口参考。,authority
+q011,怎么给手机照片分类,informational,想了解按时间与主题整理照片的方法。,procedure
+q012,表格去重和筛选有什么区别,informational,比较两种操作对原始行的影响。,comparison
+q013,室内绿萝叶子发黄原因,informational,希望了解常见养护排查，不提供具体诊断。,uncertainty
+q014,离线地图怎么下载,informational,希望出发前下载地图以便无网络查看。,offline
+q015,怎样写会议纪要,informational,想得到结构模板和行动项记录方法。,completeness
+q016,为什么导出 CSV 中文乱码,informational,定位编码不匹配，想了解排查步骤。,technical
+q017,雨天拍照怎样保护相机,informational,普通旅行场景，需要操作建议而非购买列表。,task
+q018,番茄炒蛋先炒蛋还是番茄,informational,家庭料理，了解常见顺序与口感差异。,comparison
+q019,如何给 PDF 添加书签,informational,目标是可点击的文档导航，不是浏览器收藏。,word_sense
+q020,拉链卡住布料怎么办,informational,衣物拉链轻微卡布，寻求温和处理步骤。,procedure
+q021,上海周六双人陶艺课 300 元以内,transactional,虚构供给；地点上海，周六，两人总价不超过300元。,budget
+q022,杭州宠物友好民宿 两晚 800 以内,transactional,虚构供给；两晚房费总价不超800元，允许携带猫。,eligibility
+q023,南京今晚 19 点素食餐厅订位,transactional,虚构供给；今晚19点，两人，需全素餐厅。,availability
+q024,北京周日羽毛球场地 100 一小时,transactional,虚构供给；北京，周日，室内，每小时100元以内。,unit_price
+q025,深圳明天上午自行车租赁,transactional,虚构供给；深圳，明天上午取车，需成人车。,time
+q026,成都 200 元以内机械键盘现货,transactional,虚构供给；成都自提，预算200元以内，需机械轴。,product_type
+q027,苏州本周亲子烘焙 6 岁,transactional,虚构供给；本周，苏州，一位成人加6岁儿童。,age
+q028,青岛海边酒店可免费取消,transactional,虚构供给；需要预订前确认免费取消截止时间。,cancellation
+q029,武汉打印店 A3 彩印 今天取,transactional,虚构供给；武汉，A3彩色打印，今天可取。,format
+q030,西安周末书法体验无需自带材料,transactional,虚构供给；西安周末场，需要提供笔墨纸。,included_items
+q031,苹果,ambiguous,无上下文；水果与科技品牌均为合理义项，优先解释歧义。,ambiguity
+q032,小米,ambiguous,上下文：正在做杂粮粥，询问食材。,context_override
+q033,鼠标,ambiguous,上下文：电脑外设选择，没有预算信息。,word_sense
+q034,Java,ambiguous,上下文：初学编程，想了解语言基础。,word_sense
+q035,蓝牙耳机连接不上,ambiguous,上下文：连接笔记本电脑，系统未说明。,missing_context
+q036,附近的公园,ambiguous,未给出位置；不能假定所在城市。,missing_location
+q037,下周末展览,ambiguous,上下文：上海，参照日期2026-09-09；下周末按9月19至20日解释。,relative_date
+q038,便宜的咖啡机,ambiguous,没有预算、用途或机器类型，低价标准未知。,missing_budget
+q039,熊猫,ambiguous,上下文：代码报错里出现 pandas，需要定位数据处理问题。,transliteration
+q040,飞盘规则,ambiguous,没有注明团队赛、双人练习或其他玩法。,ambiguity

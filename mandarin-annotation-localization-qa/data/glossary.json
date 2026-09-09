@@ -1,0 +1,24 @@
+[
+  {
+    "domain": "account",
+    "preferred": "登录",
+    "forbidden": [
+      "登陆",
+      "登入"
+    ]
+  },
+  {
+    "domain": "commerce",
+    "preferred": "退款",
+    "forbidden": [
+      "退费"
+    ]
+  },
+  {
+    "domain": "commerce",
+    "preferred": "续订",
+    "forbidden": [
+      "续费"
+    ]
+  }
+]

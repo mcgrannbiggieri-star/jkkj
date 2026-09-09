@@ -1,0 +1,8 @@
+{
+  "dataset_sha256": "f7a76e0a73cf160b0dd0dd4fbca7ff87fbfdc1a97c7e8d8b7e2921c5330121d1",
+  "python": "3.12.14",
+  "platform": "Windows",
+  "timeout_seconds": 2.0,
+  "provenance": "New AI-assisted portfolio; constructed candidates; no real model outputs or client work",
+  "schema_version": 1
+}

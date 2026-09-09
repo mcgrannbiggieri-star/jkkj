@@ -1,0 +1,41 @@
+{
+  "authored_date": "2026-09-09",
+  "provenance": "Independent AI-assisted newly authored demonstration",
+  "records": 48,
+  "clean_records": 16,
+  "flawed_records": 32,
+  "mechanically_flagged_records": 16,
+  "subjective_only_records": 16,
+  "rule_expectation_mismatches": 0,
+  "corrected_text_rule_hits": 0,
+  "intent_counts": {
+    "account_access": 6,
+    "data_export": 6,
+    "help_navigation": 6,
+    "notification_preferences": 6,
+    "order_status": 6,
+    "payment_billing": 6,
+    "refund_return": 6,
+    "subscription": 6
+  },
+  "defect_counts": {
+    "ascii_punctuation": 3,
+    "currency_format": 2,
+    "grammar": 4,
+    "locale_convention": 4,
+    "meaning": 4,
+    "placeholder_mismatch": 3,
+    "repeated_punctuation": 2,
+    "term_variant": 3,
+    "tone": 4,
+    "whitespace": 3
+  },
+  "severity_counts": {
+    "critical": 1,
+    "major": 7,
+    "minor": 24,
+    "none": 16
+  },
+  "source_sha256": "547bff7a28cc20cde76d5e15a0e5224122418aa45745d30e7524780bde0433f4",
+  "glossary_sha256": "19071f35f1c284fdf8f8f5c791315c31baf4828386dba394cd96cd3d2c947aeb"
+}

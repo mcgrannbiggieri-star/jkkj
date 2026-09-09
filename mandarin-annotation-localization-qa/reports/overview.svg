@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="850" viewBox="0 0 1280 850" role="img" aria-labelledby="title"><title id="title">Mandarin localization QA</title>
+<rect x="0" y="0" width="1280" height="850" fill="#f5f2ea"/>
+<rect x="0" y="0" width="1280" height="10" fill="#087f78"/>
+<text x="55" y="70" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#087f78">INDEPENDENT EVALUATION / SEPTEMBER 2026</text>
+<text x="55" y="130" font-family="Segoe UI,Arial,sans-serif" font-size="46" font-weight="700" fill="#102d43">Mandarin localization QA</text>
+<text x="55" y="175" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="400" fill="#586e80">Constructed examples, traceable corrections and narrow rules</text>
+<rect x="55" y="220" width="370" height="140" fill="#fffef9"/>
+<text x="79" y="256" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#586e80">EXAMPLES</text>
+<text x="79" y="325" font-family="Segoe UI,Arial,sans-serif" font-size="45" font-weight="700" fill="#102d43">48</text>
+<rect x="455" y="220" width="370" height="140" fill="#fffef9"/>
+<text x="479" y="256" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#586e80">PROPOSED CORRECTIONS</text>
+<text x="479" y="325" font-family="Segoe UI,Arial,sans-serif" font-size="45" font-weight="700" fill="#102d43">32</text>
+<rect x="855" y="220" width="370" height="140" fill="#fffef9"/>
+<text x="879" y="256" font-family="Segoe UI,Arial,sans-serif" font-size="14" font-weight="700" fill="#586e80">INTENTS</text>
+<text x="879" y="325" font-family="Segoe UI,Arial,sans-serif" font-size="45" font-weight="700" fill="#102d43">8</text>
+<text x="55" y="420" font-family="Segoe UI,Arial,sans-serif" font-size="23" font-weight="700" fill="#102d43">Original records by review route (count)</text>
+<text x="55" y="496" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#102d43">Clean original text</text>
+<rect x="320" y="473" width="780" height="28" fill="#dce5e3"/>
+<rect x="320" y="473" width="260.0" height="28" fill="#087f78"/>
+<text x="1120" y="496" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#102d43">16</text>
+<text x="55" y="552" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#102d43">Mechanically flagged</text>
+<rect x="320" y="529" width="780" height="28" fill="#dce5e3"/>
+<rect x="320" y="529" width="260.0" height="28" fill="#087f78"/>
+<text x="1120" y="552" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#102d43">16</text>
+<text x="55" y="608" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#102d43">Contextual issues only</text>
+<rect x="320" y="585" width="780" height="28" fill="#dce5e3"/>
+<rect x="320" y="585" width="260.0" height="28" fill="#087f78"/>
+<text x="1120" y="608" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#102d43">16</text>
+<text x="55" y="743" font-family="Segoe UI,Arial,sans-serif" font-size="18" font-weight="400" fill="#102d43">Rule expectation mismatches: 0. Corrected-text rule hits: 0.</text>
+<text x="55" y="787" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="400" fill="#586e80">Synthetic AI-assisted examples. No model accuracy or independent human agreement is claimed.</text>
+</svg>

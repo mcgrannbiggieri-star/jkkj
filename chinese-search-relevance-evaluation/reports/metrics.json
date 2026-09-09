@@ -1,0 +1,22 @@
+{
+  "query_count": 40,
+  "candidate_count": 120,
+  "macro_ndcg_at_1": 0.45,
+  "macro_ndcg_at_3": 0.7998951231850433,
+  "top_best_count": 14,
+  "top_tie_queries": 7,
+  "zero_ideal_queries": 0,
+  "label_distribution": {
+    "0": 32,
+    "1": 34,
+    "2": 13,
+    "3": 41
+  },
+  "fixture_sha256": "b6818d99481e9d94fae0095ecb88f77a3f229c9588f8da5ee9bad0bd386f45ac",
+  "provenance": {
+    "created": "2026-09-09",
+    "type": "synthetic",
+    "authorship": "Independent portfolio, authored with AI assistance",
+    "labels": "Constructed rubric labels; not independently collected human gold judgments"
+  }
+}
