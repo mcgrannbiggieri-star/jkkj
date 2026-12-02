@@ -1,6 +1,6 @@
 # AI Evaluation & Engineering Portfolio — 2026 Public Edition
 
-A responsive React / Next.js / TypeScript presentation layer for six inspectable case studies across AI response evaluation, code and model evaluation, Chinese language and search quality, and annotation QA.
+A responsive React / Next.js / TypeScript presentation layer for seven inspectable case studies across AI response evaluation, code and model evaluation, Chinese language and search quality, and annotation QA.
 
 **Public portfolio:** https://mcgrannbiggieri-star.github.io/jkkj/
 
@@ -36,6 +36,6 @@ The source record deliberately distinguishes acceptance from independently measu
 
 ## Evidence boundary
 
-The site links six independent projects. Each linked project has its own methods and limitations. Synthetic examples are explicitly identified. The source excludes original private deployment configuration, contact details, downloadable resumes, workbooks and unverified employment histories. Public source publication dates do not establish when an earlier private project was created.
+The site links seven independent projects. Each linked project has its own methods and limitations. Synthetic examples are explicitly identified. The source excludes original private deployment configuration, contact details, downloadable resumes, workbooks and unverified employment histories. Public source publication dates do not establish when an earlier private project was created.
 
 Automated checks cover deterministic behavior and rendered content. They do not constitute a full assistive-technology, cross-browser or usability audit.

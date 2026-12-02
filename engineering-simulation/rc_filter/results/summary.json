@@ -1,0 +1,112 @@
+{
+  "selected_design": {
+    "parameters": {
+      "r_ohm": 12000,
+      "c_nf": 82
+    },
+    "corner_count": 16,
+    "worst_pass_loss_db": 0.4722828777669139,
+    "worst_stop_loss_db": 20.95034370946306,
+    "worst_settle_ms": 4.301269951405553,
+    "worst_corners": {
+      "passband": {
+        "source_ohm": 220,
+        "load_ohm": 680000,
+        "r_scale": 1.01,
+        "c_scale": 1.1,
+        "actual_r_ohm": 12120.0,
+        "actual_c_nf": 90.2,
+        "pass_loss_db": 0.4722828777669139,
+        "stop_loss_db": 22.937581832164387,
+        "settle_ms": 4.276737417124548
+      },
+      "stopband": {
+        "source_ohm": 100,
+        "load_ohm": 1000000,
+        "r_scale": 0.99,
+        "c_scale": 0.9,
+        "actual_r_ohm": 11880.0,
+        "actual_c_nf": 73.8,
+        "pass_loss_db": 0.3079331155933616,
+        "stop_loss_db": 20.95034370946306,
+        "settle_ms": 3.417768560298775
+      },
+      "settling": {
+        "source_ohm": 220,
+        "load_ohm": 1000000,
+        "r_scale": 1.01,
+        "c_scale": 1.1,
+        "actual_r_ohm": 12120.0,
+        "actual_c_nf": 90.2,
+        "pass_loss_db": 0.42610656568206856,
+        "stop_loss_db": 22.937321459373727,
+        "settle_ms": 4.301269951405553
+      }
+    },
+    "all_constraints_met": true,
+    "checks": [
+      {
+        "name": "passband",
+        "value": 0.4722828777669139,
+        "limit": 0.5,
+        "unit": "dB",
+        "operator": "<=",
+        "passed": true
+      },
+      {
+        "name": "stopband",
+        "value": 20.95034370946306,
+        "limit": 20.0,
+        "unit": "dB",
+        "operator": ">=",
+        "passed": true
+      },
+      {
+        "name": "settling",
+        "value": 4.301269951405553,
+        "limit": 4.5,
+        "unit": "ms",
+        "operator": "<=",
+        "passed": true
+      }
+    ],
+    "feasible_count": 3
+  },
+  "design_count": 9,
+  "baseline": [
+    {
+      "r_ohm": 10000,
+      "c_nf": 82,
+      "worst_pass_loss_db": 0.30992935104593067,
+      "worst_stop_loss_db": 19.39653179919944,
+      "passed": false
+    },
+    {
+      "r_ohm": 10000,
+      "c_nf": 100,
+      "worst_pass_loss_db": 0.4140138565878023,
+      "worst_stop_loss_db": 21.1035456553416,
+      "passed": true
+    },
+    {
+      "r_ohm": 10000,
+      "c_nf": 120,
+      "worst_pass_loss_db": 0.5499967106258218,
+      "worst_stop_loss_db": 22.676658507966096,
+      "passed": false
+    }
+  ],
+  "ngspice": {
+    "version": "ngspice-47 : Circuit level simulation program",
+    "ac_point_count": 288,
+    "transient_count": 144,
+    "max_ac_loss_error_db": 5.3290705182007514e-14,
+    "ac_loss_error_limit_db": 1e-05,
+    "max_settle_error_ms": 1.1208610664059648e-05,
+    "settle_error_limit_ms": 0.02,
+    "max_step_voltage_error_v": 2.09504841797159e-06,
+    "step_voltage_error_limit_v": 0.001,
+    "baseline_ac_point_count": 30,
+    "baseline_max_ac_loss_error_db": 5.3290705182007514e-14
+  }
+}

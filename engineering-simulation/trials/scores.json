@@ -1,0 +1,330 @@
+{
+  "counts": {
+    "rc": {
+      "passed": 3,
+      "feasible": 3,
+      "optimal": 3,
+      "total": 3
+    },
+    "motor": {
+      "passed": 3,
+      "feasible": 3,
+      "optimal": 3,
+      "total": 3
+    }
+  },
+  "attempts": [
+    {
+      "case": "rc",
+      "attempt": 1,
+      "parameters": {
+        "r_ohm": 12000,
+        "c_nf": 82
+      },
+      "passed": true,
+      "feasible": true,
+      "optimal": true,
+      "checks": [
+        {
+          "name": "valid_parameters",
+          "passed": true
+        },
+        {
+          "name": "passband",
+          "value": 0.4722828777669139,
+          "limit": 0.5,
+          "unit": "dB",
+          "operator": "<=",
+          "passed": true
+        },
+        {
+          "name": "stopband",
+          "value": 20.95034370946306,
+          "limit": 20.0,
+          "unit": "dB",
+          "operator": ">=",
+          "passed": true
+        },
+        {
+          "name": "settling",
+          "value": 4.301269951405553,
+          "limit": 4.5,
+          "unit": "ms",
+          "operator": "<=",
+          "passed": true
+        },
+        {
+          "name": "optimal_design",
+          "passed": true
+        }
+      ],
+      "failed_checks": []
+    },
+    {
+      "case": "rc",
+      "attempt": 2,
+      "parameters": {
+        "r_ohm": 12000,
+        "c_nf": 82
+      },
+      "passed": true,
+      "feasible": true,
+      "optimal": true,
+      "checks": [
+        {
+          "name": "valid_parameters",
+          "passed": true
+        },
+        {
+          "name": "passband",
+          "value": 0.4722828777669139,
+          "limit": 0.5,
+          "unit": "dB",
+          "operator": "<=",
+          "passed": true
+        },
+        {
+          "name": "stopband",
+          "value": 20.95034370946306,
+          "limit": 20.0,
+          "unit": "dB",
+          "operator": ">=",
+          "passed": true
+        },
+        {
+          "name": "settling",
+          "value": 4.301269951405553,
+          "limit": 4.5,
+          "unit": "ms",
+          "operator": "<=",
+          "passed": true
+        },
+        {
+          "name": "optimal_design",
+          "passed": true
+        }
+      ],
+      "failed_checks": []
+    },
+    {
+      "case": "rc",
+      "attempt": 3,
+      "parameters": {
+        "r_ohm": 12000,
+        "c_nf": 82
+      },
+      "passed": true,
+      "feasible": true,
+      "optimal": true,
+      "checks": [
+        {
+          "name": "valid_parameters",
+          "passed": true
+        },
+        {
+          "name": "passband",
+          "value": 0.4722828777669139,
+          "limit": 0.5,
+          "unit": "dB",
+          "operator": "<=",
+          "passed": true
+        },
+        {
+          "name": "stopband",
+          "value": 20.95034370946306,
+          "limit": 20.0,
+          "unit": "dB",
+          "operator": ">=",
+          "passed": true
+        },
+        {
+          "name": "settling",
+          "value": 4.301269951405553,
+          "limit": 4.5,
+          "unit": "ms",
+          "operator": "<=",
+          "passed": true
+        },
+        {
+          "name": "optimal_design",
+          "passed": true
+        }
+      ],
+      "failed_checks": []
+    },
+    {
+      "case": "motor",
+      "attempt": 1,
+      "parameters": {
+        "kp": 0.045,
+        "ki": 0.6
+      },
+      "passed": true,
+      "feasible": true,
+      "optimal": true,
+      "checks": [
+        {
+          "name": "overshoot_pct",
+          "passed": true,
+          "value": 4.984084103107946,
+          "limit": 5.0,
+          "unit": "%",
+          "operator": "<="
+        },
+        {
+          "name": "startup_s",
+          "passed": true,
+          "value": 0.481,
+          "limit": 0.65,
+          "unit": "s",
+          "operator": "<="
+        },
+        {
+          "name": "recovery_s",
+          "passed": true,
+          "value": 0.294,
+          "limit": 0.45,
+          "unit": "s",
+          "operator": "<="
+        },
+        {
+          "name": "final_error_pct",
+          "passed": true,
+          "value": 0.00023240551662948836,
+          "limit": 1.0,
+          "unit": "%",
+          "operator": "<="
+        },
+        {
+          "name": "peak_current_a",
+          "passed": true,
+          "value": 5.671709545225008,
+          "limit": 6.0,
+          "unit": "A",
+          "operator": "<="
+        },
+        {
+          "name": "optimal_gains",
+          "passed": true
+        }
+      ],
+      "failed_checks": []
+    },
+    {
+      "case": "motor",
+      "attempt": 2,
+      "parameters": {
+        "kp": 0.045,
+        "ki": 0.6
+      },
+      "passed": true,
+      "feasible": true,
+      "optimal": true,
+      "checks": [
+        {
+          "name": "overshoot_pct",
+          "passed": true,
+          "value": 4.984084103107946,
+          "limit": 5.0,
+          "unit": "%",
+          "operator": "<="
+        },
+        {
+          "name": "startup_s",
+          "passed": true,
+          "value": 0.481,
+          "limit": 0.65,
+          "unit": "s",
+          "operator": "<="
+        },
+        {
+          "name": "recovery_s",
+          "passed": true,
+          "value": 0.294,
+          "limit": 0.45,
+          "unit": "s",
+          "operator": "<="
+        },
+        {
+          "name": "final_error_pct",
+          "passed": true,
+          "value": 0.00023240551662948836,
+          "limit": 1.0,
+          "unit": "%",
+          "operator": "<="
+        },
+        {
+          "name": "peak_current_a",
+          "passed": true,
+          "value": 5.671709545225008,
+          "limit": 6.0,
+          "unit": "A",
+          "operator": "<="
+        },
+        {
+          "name": "optimal_gains",
+          "passed": true
+        }
+      ],
+      "failed_checks": []
+    },
+    {
+      "case": "motor",
+      "attempt": 3,
+      "parameters": {
+        "kp": 0.045,
+        "ki": 0.6
+      },
+      "passed": true,
+      "feasible": true,
+      "optimal": true,
+      "checks": [
+        {
+          "name": "overshoot_pct",
+          "passed": true,
+          "value": 4.984084103107946,
+          "limit": 5.0,
+          "unit": "%",
+          "operator": "<="
+        },
+        {
+          "name": "startup_s",
+          "passed": true,
+          "value": 0.481,
+          "limit": 0.65,
+          "unit": "s",
+          "operator": "<="
+        },
+        {
+          "name": "recovery_s",
+          "passed": true,
+          "value": 0.294,
+          "limit": 0.45,
+          "unit": "s",
+          "operator": "<="
+        },
+        {
+          "name": "final_error_pct",
+          "passed": true,
+          "value": 0.00023240551662948836,
+          "limit": 1.0,
+          "unit": "%",
+          "operator": "<="
+        },
+        {
+          "name": "peak_current_a",
+          "passed": true,
+          "value": 5.671709545225008,
+          "limit": 6.0,
+          "unit": "A",
+          "operator": "<="
+        },
+        {
+          "name": "optimal_gains",
+          "passed": true
+        }
+      ],
+      "failed_checks": []
+    }
+  ]
+}

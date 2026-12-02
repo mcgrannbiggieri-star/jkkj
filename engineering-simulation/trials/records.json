@@ -1,0 +1,55 @@
+{
+  "benchmark_version": "v1",
+  "run_date": "2026-12-03",
+  "configuration": {
+    "host": "Codex",
+    "model": "gpt-6.2-sol",
+    "reasoning_effort": "medium",
+    "session_mode": "fresh agent sessions without inherited conversation (fork_turns: none)",
+    "inputs": "The public TASK.md and starter.py for the matching case, pasted into each session with the same instruction below.",
+    "isolation": "The sessions shared the tool host. Isolation was instruction-based, with no filesystem-level enforcement.",
+    "candidate_instruction": "Solve the engineering task below using only this message. You may use functions.exec for self-contained in-memory JavaScript arithmetic. Do not call nested tools, read files, browse, contact other agents, or use outside context. Return exactly one raw JSON object matching the task, without Markdown or prose."
+  },
+  "sha256_utf8_lf": {
+    "run.py": "2cf1e3dc7c9482099daf37cb548244ea08292f996ddb083eaa8622411a6c3fbd",
+    "report_trials.py": "26aea36d67ceccee2a6fa7731bc55d4ce5effe7face5cb30abdedeae83137d40",
+    "rc_filter/TASK.md": "db9083ecc38591b8e93f7638f7391eb5a9d690b7f05deff04d99629ba06f6699",
+    "rc_filter/starter.py": "268397494f62473d37f981d9683b15ec8a73ba0ae754946e55a01406d62def53",
+    "rc_filter/case.py": "bf42bf6fcadf4004eaa3ec6754f3b02f9f1a5cda588aceecb6d928d580831329",
+    "dc_motor/TASK.md": "16999b3296745845973532d01698477826a34e637e6e70ef179942e012d719d7",
+    "dc_motor/starter.py": "12fedeb44a180b1698db6c4d82dcf90491eeaf747292485765bcfd87b5e84749",
+    "dc_motor/case.py": "a5d84a9e92cc174965d5a73938efb88d91646a4d956c1d89e9fee51da1396e39"
+  },
+  "trials": [
+    {
+      "case": "rc",
+      "attempt": 1,
+      "raw_answer": "{\"r_ohm\":12000,\"c_nf\":82}"
+    },
+    {
+      "case": "rc",
+      "attempt": 2,
+      "raw_answer": "{\"r_ohm\":12000,\"c_nf\":82}"
+    },
+    {
+      "case": "rc",
+      "attempt": 3,
+      "raw_answer": "{\"r_ohm\":12000,\"c_nf\":82}"
+    },
+    {
+      "case": "motor",
+      "attempt": 1,
+      "raw_answer": "{\"kp\":0.045,\"ki\":0.6}"
+    },
+    {
+      "case": "motor",
+      "attempt": 2,
+      "raw_answer": "{\"kp\":0.045,\"ki\":0.6}"
+    },
+    {
+      "case": "motor",
+      "attempt": 3,
+      "raw_answer": "{\"kp\":0.045,\"ki\":0.6}"
+    }
+  ]
+}

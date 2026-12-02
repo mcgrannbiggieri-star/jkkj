@@ -1,0 +1,185 @@
+{
+  "reference": {
+    "parameters": {
+      "kp": 0.045,
+      "ki": 0.6
+    },
+    "passed": true,
+    "all_constraints_met": true,
+    "optimal": true,
+    "checks": [
+      {
+        "name": "overshoot_pct",
+        "passed": true,
+        "value": 4.984084103107946,
+        "limit": 5.0,
+        "unit": "%",
+        "operator": "<="
+      },
+      {
+        "name": "startup_s",
+        "passed": true,
+        "value": 0.481,
+        "limit": 0.65,
+        "unit": "s",
+        "operator": "<="
+      },
+      {
+        "name": "recovery_s",
+        "passed": true,
+        "value": 0.294,
+        "limit": 0.45,
+        "unit": "s",
+        "operator": "<="
+      },
+      {
+        "name": "final_error_pct",
+        "passed": true,
+        "value": 0.00023240551662948836,
+        "limit": 1.0,
+        "unit": "%",
+        "operator": "<="
+      },
+      {
+        "name": "peak_current_a",
+        "passed": true,
+        "value": 5.671709545225008,
+        "limit": 6.0,
+        "unit": "A",
+        "operator": "<="
+      },
+      {
+        "name": "optimal_gains",
+        "passed": true
+      }
+    ],
+    "candidate_count": 48,
+    "feasible_count": 8,
+    "worst_metrics": {
+      "overshoot_pct": 4.984084103107946,
+      "startup_s": 0.481,
+      "recovery_s": 0.294,
+      "final_error_pct": 0.00023240551662948836,
+      "peak_current_a": 5.671709545225008
+    },
+    "scenarios": [
+      {
+        "name": "nominal",
+        "inertia_kg_m2": 0.0002,
+        "damping_nm_s_rad": 0.0001,
+        "torque_nm": 0.03,
+        "metrics": {
+          "overshoot_pct": 3.474883681150361,
+          "startup_s": 0.437,
+          "recovery_s": 0.248,
+          "final_error_pct": 8.69190797868915e-05,
+          "peak_current_a": 5.6015858369809415
+        }
+      },
+      {
+        "name": "J0.9_b0.9_load0.030",
+        "inertia_kg_m2": 0.00018,
+        "damping_nm_s_rad": 9e-05,
+        "torque_nm": 0.03,
+        "metrics": {
+          "overshoot_pct": 2.1737106415778293,
+          "startup_s": 0.361,
+          "recovery_s": 0.23900000000000002,
+          "final_error_pct": 4.077439639872035e-05,
+          "peak_current_a": 5.52618537305342
+        }
+      },
+      {
+        "name": "J0.9_b0.9_load0.045",
+        "inertia_kg_m2": 0.00018,
+        "damping_nm_s_rad": 9e-05,
+        "torque_nm": 0.045,
+        "metrics": {
+          "overshoot_pct": 2.1737106415778293,
+          "startup_s": 0.361,
+          "recovery_s": 0.278,
+          "final_error_pct": 6.11617052926921e-05,
+          "peak_current_a": 5.52618537305342
+        }
+      },
+      {
+        "name": "J0.9_b1.1_load0.030",
+        "inertia_kg_m2": 0.00018,
+        "damping_nm_s_rad": 0.00011000000000000002,
+        "torque_nm": 0.03,
+        "metrics": {
+          "overshoot_pct": 2.0059514635808453,
+          "startup_s": 0.334,
+          "recovery_s": 0.23900000000000002,
+          "final_error_pct": 4.055607280059741e-05,
+          "peak_current_a": 5.526510413042022
+        }
+      },
+      {
+        "name": "J0.9_b1.1_load0.045",
+        "inertia_kg_m2": 0.00018,
+        "damping_nm_s_rad": 0.00011000000000000002,
+        "torque_nm": 0.045,
+        "metrics": {
+          "overshoot_pct": 2.0059514635808453,
+          "startup_s": 0.334,
+          "recovery_s": 0.278,
+          "final_error_pct": 6.0834243875476394e-05,
+          "peak_current_a": 5.526510413042022
+        }
+      },
+      {
+        "name": "J1.1_b0.9_load0.030",
+        "inertia_kg_m2": 0.00022000000000000003,
+        "damping_nm_s_rad": 9e-05,
+        "torque_nm": 0.03,
+        "metrics": {
+          "overshoot_pct": 4.984084103107946,
+          "startup_s": 0.481,
+          "recovery_s": 0.256,
+          "final_error_pct": 0.00013473799462941318,
+          "peak_current_a": 5.671370954036696
+        }
+      },
+      {
+        "name": "J1.1_b0.9_load0.045",
+        "inertia_kg_m2": 0.00022000000000000003,
+        "damping_nm_s_rad": 9e-05,
+        "torque_nm": 0.045,
+        "metrics": {
+          "overshoot_pct": 4.984084103107946,
+          "startup_s": 0.481,
+          "recovery_s": 0.294,
+          "final_error_pct": 0.00020207855705586033,
+          "peak_current_a": 5.671370954036696
+        }
+      },
+      {
+        "name": "J1.1_b1.1_load0.030",
+        "inertia_kg_m2": 0.00022000000000000003,
+        "damping_nm_s_rad": 0.00011000000000000002,
+        "torque_nm": 0.03,
+        "metrics": {
+          "overshoot_pct": 4.7698849277171345,
+          "startup_s": 0.48,
+          "recovery_s": 0.256,
+          "final_error_pct": 0.00015495180254094365,
+          "peak_current_a": 5.671709545225008
+        }
+      },
+      {
+        "name": "J1.1_b1.1_load0.045",
+        "inertia_kg_m2": 0.00022000000000000003,
+        "damping_nm_s_rad": 0.00011000000000000002,
+        "torque_nm": 0.045,
+        "metrics": {
+          "overshoot_pct": 4.7698849277171345,
+          "startup_s": 0.48,
+          "recovery_s": 0.294,
+          "final_error_pct": 0.00023240551662948836,
+          "peak_current_a": 5.671709545225008
+        }
+      }
+    ]
+  }
+}

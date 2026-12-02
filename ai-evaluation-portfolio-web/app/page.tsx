@@ -33,7 +33,7 @@ export default function Home() {
           <h1>Evidence for how<br/>I <em>evaluate and build.</em></h1>
           <p className="intro">A professional portfolio consolidated and published in 2026 to demonstrate evaluation and engineering methods developed through project-based work since 2023.</p>
           <p className="boundary">All public examples use synthetic, constructed, or public data and do not disclose client materials.</p>
-          <div className="actions"><a className="button" href="#projects">Explore six case studies ↓</a><a href="#method">How to read the evidence ↗</a></div>
+          <div className="actions"><a className="button" href="#projects">Explore seven case studies ↓</a><a href="#method">How to read the evidence ↗</a></div>
           <p className="edition">PUBLIC PORTFOLIO EDITION · AUGUST–SEPTEMBER 2026</p>
         </div>
         <aside className="evidence-map" aria-label="Evaluation workflow">
@@ -49,7 +49,7 @@ export default function Home() {
       </section>
 
       <section className="tracks" id="tracks" aria-labelledby="tracks-title">
-        <div className="section-title"><div><p className="eyebrow">01 / PROFESSIONAL FOCUS</p><h2 id="tracks-title">Six case studies. Four connected disciplines.</h2></div><p>The portfolio site is the viewing layer. Each case study links to its own inspectable evidence.</p></div>
+        <div className="section-title"><div><p className="eyebrow">01 / PROFESSIONAL FOCUS</p><h2 id="tracks-title">Seven case studies. Four connected disciplines.</h2></div><p>The portfolio site is the viewing layer. Each case study links to its own inspectable evidence.</p></div>
         <div className="track-grid">{tracks.map((track, index) => <article className="track" key={track.id}><span>0{index + 1}</span><div><h3>{track.label}</h3><p>{track.note}</p></div><b>{projects.filter(project => project.track === track.id).length}</b></article>)}</div>
       </section>
 

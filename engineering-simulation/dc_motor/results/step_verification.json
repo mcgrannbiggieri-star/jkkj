@@ -1,0 +1,210 @@
+{
+  "control_step_s": 0.001,
+  "baseline_plant_step_s": 0.0005,
+  "refined_plant_step_s": 0.00025,
+  "refined_constraints_met": true,
+  "scenarios": [
+    {
+      "name": "nominal",
+      "baseline": {
+        "overshoot_pct": 3.474883681150361,
+        "startup_s": 0.437,
+        "recovery_s": 0.248,
+        "final_error_pct": 8.69190797868915e-05,
+        "peak_current_a": 5.6015858369809415
+      },
+      "refined": {
+        "overshoot_pct": 3.474842072271124,
+        "startup_s": 0.437,
+        "recovery_s": 0.248,
+        "final_error_pct": 8.691674221207714e-05,
+        "peak_current_a": 5.603242805133966
+      },
+      "absolute_changes": {
+        "startup_s": 0.0,
+        "recovery_s": 0.0,
+        "peak_current_a": 0.0016569681530249625
+      }
+    },
+    {
+      "name": "J0.9_b0.9_load0.030",
+      "baseline": {
+        "overshoot_pct": 2.1737106415778293,
+        "startup_s": 0.361,
+        "recovery_s": 0.23900000000000002,
+        "final_error_pct": 4.077439639872035e-05,
+        "peak_current_a": 5.52618537305342
+      },
+      "refined": {
+        "overshoot_pct": 2.173666360020649,
+        "startup_s": 0.361,
+        "recovery_s": 0.23900000000000002,
+        "final_error_pct": 4.07727588060346e-05,
+        "peak_current_a": 5.528191328897166
+      },
+      "absolute_changes": {
+        "startup_s": 0.0,
+        "recovery_s": 0.0,
+        "peak_current_a": 0.0020059558437459657
+      }
+    },
+    {
+      "name": "J0.9_b0.9_load0.045",
+      "baseline": {
+        "overshoot_pct": 2.1737106415778293,
+        "startup_s": 0.361,
+        "recovery_s": 0.278,
+        "final_error_pct": 6.11617052926921e-05,
+        "peak_current_a": 5.52618537305342
+      },
+      "refined": {
+        "overshoot_pct": 2.173666360020649,
+        "startup_s": 0.361,
+        "recovery_s": 0.278,
+        "final_error_pct": 6.115924887539185e-05,
+        "peak_current_a": 5.528191328897166
+      },
+      "absolute_changes": {
+        "startup_s": 0.0,
+        "recovery_s": 0.0,
+        "peak_current_a": 0.0020059558437459657
+      }
+    },
+    {
+      "name": "J0.9_b1.1_load0.030",
+      "baseline": {
+        "overshoot_pct": 2.0059514635808453,
+        "startup_s": 0.334,
+        "recovery_s": 0.23900000000000002,
+        "final_error_pct": 4.055607280059741e-05,
+        "peak_current_a": 5.526510413042022
+      },
+      "refined": {
+        "overshoot_pct": 2.0059078484845916,
+        "startup_s": 0.334,
+        "recovery_s": 0.23900000000000002,
+        "final_error_pct": 4.055427210341328e-05,
+        "peak_current_a": 5.528516733809301
+      },
+      "absolute_changes": {
+        "startup_s": 0.0,
+        "recovery_s": 0.0,
+        "peak_current_a": 0.002006320767279135
+      }
+    },
+    {
+      "name": "J0.9_b1.1_load0.045",
+      "baseline": {
+        "overshoot_pct": 2.0059514635808453,
+        "startup_s": 0.334,
+        "recovery_s": 0.278,
+        "final_error_pct": 6.0834243875476394e-05,
+        "peak_current_a": 5.526510413042022
+      },
+      "refined": {
+        "overshoot_pct": 2.0059078484845916,
+        "startup_s": 0.334,
+        "recovery_s": 0.278,
+        "final_error_pct": 6.083154282970018e-05,
+        "peak_current_a": 5.528516733809301
+      },
+      "absolute_changes": {
+        "startup_s": 0.0,
+        "recovery_s": 0.0,
+        "peak_current_a": 0.002006320767279135
+      }
+    },
+    {
+      "name": "J1.1_b0.9_load0.030",
+      "baseline": {
+        "overshoot_pct": 4.984084103107946,
+        "startup_s": 0.481,
+        "recovery_s": 0.256,
+        "final_error_pct": 0.00013473799462941318,
+        "peak_current_a": 5.671370954036696
+      },
+      "refined": {
+        "overshoot_pct": 4.984047206976418,
+        "startup_s": 0.481,
+        "recovery_s": 0.256,
+        "final_error_pct": 0.0001347348589361021,
+        "peak_current_a": 5.6727566298884735
+      },
+      "absolute_changes": {
+        "startup_s": 0.0,
+        "recovery_s": 0.0,
+        "peak_current_a": 0.0013856758517771794
+      }
+    },
+    {
+      "name": "J1.1_b0.9_load0.045",
+      "baseline": {
+        "overshoot_pct": 4.984084103107946,
+        "startup_s": 0.481,
+        "recovery_s": 0.294,
+        "final_error_pct": 0.00020207855705586033,
+        "peak_current_a": 5.671370954036696
+      },
+      "refined": {
+        "overshoot_pct": 4.984047206976418,
+        "startup_s": 0.481,
+        "recovery_s": 0.294,
+        "final_error_pct": 0.00020207385598683126,
+        "peak_current_a": 5.6727566298884735
+      },
+      "absolute_changes": {
+        "startup_s": 0.0,
+        "recovery_s": 0.0,
+        "peak_current_a": 0.0013856758517771794
+      }
+    },
+    {
+      "name": "J1.1_b1.1_load0.030",
+      "baseline": {
+        "overshoot_pct": 4.7698849277171345,
+        "startup_s": 0.48,
+        "recovery_s": 0.256,
+        "final_error_pct": 0.00015495180254094365,
+        "peak_current_a": 5.671709545225008
+      },
+      "refined": {
+        "overshoot_pct": 4.769847728665779,
+        "startup_s": 0.48,
+        "recovery_s": 0.256,
+        "final_error_pct": 0.00015494781462860752,
+        "peak_current_a": 5.673095538053157
+      },
+      "absolute_changes": {
+        "startup_s": 0.0,
+        "recovery_s": 0.0,
+        "peak_current_a": 0.0013859928281485523
+      }
+    },
+    {
+      "name": "J1.1_b1.1_load0.045",
+      "baseline": {
+        "overshoot_pct": 4.7698849277171345,
+        "startup_s": 0.48,
+        "recovery_s": 0.294,
+        "final_error_pct": 0.00023240551662948836,
+        "peak_current_a": 5.671709545225008
+      },
+      "refined": {
+        "overshoot_pct": 4.769847728665779,
+        "startup_s": 0.48,
+        "recovery_s": 0.294,
+        "final_error_pct": 0.00023239953684742808,
+        "peak_current_a": 5.673095538053157
+      },
+      "absolute_changes": {
+        "startup_s": 0.0,
+        "recovery_s": 0.0,
+        "peak_current_a": 0.0013859928281485523
+      }
+    }
+  ],
+  "max_startup_change_s": 0.0,
+  "max_recovery_change_s": 0.0,
+  "max_peak_current_change_a": 0.002006320767279135,
+  "passed": true
+}
