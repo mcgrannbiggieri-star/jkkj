@@ -34,7 +34,7 @@ export default function Home() {
           <p className="intro">A professional portfolio consolidated and published in 2026 to demonstrate evaluation and engineering methods developed through project-based work since 2023.</p>
           <p className="boundary">All public examples use synthetic, constructed, or public data and do not disclose client materials.</p>
           <div className="actions"><a className="button" href="#projects">Explore seven case studies ↓</a><a href="#method">How to read the evidence ↗</a></div>
-          <p className="edition">PUBLIC PORTFOLIO EDITION · AUGUST–SEPTEMBER 2026</p>
+          <p className="edition">PUBLIC PORTFOLIO · TIMELINE BY PROJECT</p>
         </div>
         <aside className="evidence-map" aria-label="Evaluation workflow">
           <p>FROM QUESTION TO RECORD</p>
@@ -57,7 +57,9 @@ export default function Home() {
         <div className="section-title"><div><p className="eyebrow">02 / SELECTED WORK</p><h2>Inspect the work behind the claim.</h2></div><p>Methods, examples and runnable checks.<br/>Every project states what its evidence can support.</p></div>
         <div className="controls"><div className="filters" role="group" aria-label="Filter by project category">{categories.map(([id, label]) => <button key={id} aria-pressed={category === id} onClick={() => setCategory(id)}>{label}</button>)}</div><label className="search">Search skills or projects<input type="search" value={query} onChange={(event) => setQuery(event.target.value)} placeholder="Try Python or localization" /></label></div>
         <p className="count" aria-live="polite">{selected.length} projects shown</p>
-        <div className="project-grid">{selected.map((project) => <article className="project" key={project.id}><p className="tag">{project.tag}</p><p className="track-label">{trackLabels[project.track]}</p><h3>{project.title}</h3><p>{project.summary}</p><p className="evidence">{project.evidence}</p><details><summary>Evidence & limitations</summary><p>{project.provenance}</p><p>{project.limitations}</p></details><a className="project-link" href={project.url}>Inspect repository <span aria-hidden="true">↗</span></a></article>)}</div>
+        <div className="project-grid">{selected.map((project) => <article className="project" key={project.id}><p className="tag">{project.tag}</p><p className="track-label">{trackLabels[project.track]}</p><h3>{project.title}</h3>
+          <p className="project-timeline"><strong>{project.timeline.heading}</strong><br />{project.timeline.detail}</p>
+          <p>{project.summary}</p><p className="evidence">{project.evidence}</p><details><summary>Evidence & limitations</summary><p>{project.provenance}</p><p>{project.limitations}</p></details><a className="project-link" href={project.url}>Inspect repository <span aria-hidden="true">↗</span></a></article>)}</div>
         {!selected.length && <div className="empty"><h3>No matching projects</h3><p>Try a broader term or clear the filters.</p><button onClick={() => { setQuery(''); setCategory('all'); }}>Clear filters</button></div>}
       </section>
 

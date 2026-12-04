@@ -1,4 +1,4 @@
-# AI Evaluation & Engineering Portfolio — 2026 Public Edition
+# AI Evaluation & Engineering Portfolio
 
 [**View the portfolio website →**](https://mcgrannbiggieri-star.github.io/jkkj/)
 
@@ -8,15 +8,17 @@ The website is the primary viewing experience. The repositories provide the unde
 
 ## Seven core case studies
 
-| Professional focus | Case study | Evidence at a glance |
-|---|---|---|
-| AI Response Evaluation | [Bilingual LLM Response Evaluation](https://github.com/mcgrannbiggieri-star/bilingual-llm-evaluation) | 60 prompt instances · 120 responses · two scoring runs |
-| Code and Model Evaluation | [Code Evaluation Benchmark](ai-code-evaluation-benchmark/) | 20 tasks · 40 constructed candidates · 240 executed checks |
-| Code and Model Evaluation | [Regression Model Benchmark](https://github.com/mcgrannbiggieri-star/regression-model-benchmark) | 20,640 rows · eight features · held-out evaluation |
-| Code and Model Evaluation | [Engineering Simulation and Agent Evaluation](engineering-simulation/) | RC filter and DC motor models · parameter sweeps · automated graders and scored Agent submissions |
-| Chinese Language and Search Quality | [Chinese Search Relevance Evaluation](chinese-search-relevance-evaluation/) | 40 synthetic queries · 120 candidate snippets · query-level diagnostics |
-| Chinese Language and Search Quality | [Mandarin Annotation and Localization QA](mandarin-annotation-localization-qa/) | 48 examples · eight intents · auditable corrections |
-| Annotation Quality | [COCO Annotation Quality Audit](https://github.com/mcgrannbiggieri-star/coco-annotation-quality-audit) | 300 images · 2,168 annotations · 77 categories |
+Original completion dates are listed where known. For portfolio cases linked to earlier professional experience, the related work and the public case dates are both shown.
+
+| Timeline | Case study | Professional focus | Evidence at a glance |
+| --- | --- | --- | --- |
+| **2024 · Related work:** code evaluation, Apr–Nov.<br>Portfolio benchmark created Sep 9, 2026. | [Code Evaluation Benchmark](ai-code-evaluation-benchmark/) | Code and Model Evaluation | 20 tasks · 40 constructed candidates · 240 executed checks |
+| **2024 · Related work:** chatbot response evaluation, Apr–Nov.<br>Portfolio study published Aug 31, 2026. | [Bilingual LLM Response Evaluation](https://github.com/mcgrannbiggieri-star/bilingual-llm-evaluation) | AI Response Evaluation | 60 prompt instances · 120 responses · two scoring runs |
+| **2025 · Original project completed.**<br>Public benchmark released Aug 31, 2026. | [Regression Model Benchmark](https://github.com/mcgrannbiggieri-star/regression-model-benchmark) | Code and Model Evaluation | 20,640 rows · eight features · held-out evaluation |
+| **2025 · Original project completed.**<br>Public audit released Aug 31, 2026. | [COCO Annotation Quality Audit](https://github.com/mcgrannbiggieri-star/coco-annotation-quality-audit) | Annotation Quality | 300 images · 2,168 annotations · 77 categories |
+| **2025 · Related work:** training-data annotation QA, Apr–Nov.<br>Portfolio case authored Sep 9, 2026. | [Mandarin Annotation and Localization QA](mandarin-annotation-localization-qa/) | Chinese Language and Search Quality | 48 examples · eight intents · auditable corrections |
+| **2026 · Case authored Sep 9 and published Sep 10.** | [Chinese Search Relevance Evaluation](chinese-search-relevance-evaluation/) | Chinese Language and Search Quality | 40 synthetic queries · 120 candidate snippets · query-level diagnostics |
+| **2026 · Agent pilot completed and published Dec 3.** | [Engineering Simulation and Agent Evaluation](engineering-simulation/) | Code and Model Evaluation | RC filter and DC motor models · parameter sweeps · automated graders and scored Agent submissions |
 
 ## Portfolio presentation layer
 

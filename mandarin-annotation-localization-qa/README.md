@@ -1,5 +1,7 @@
 # Mandarin Annotation & Localization QA
 
+> **Related experience:** Training-data annotation and quality review, April–November 2025.<br>**Mandarin localization portfolio case authored:** September 9, 2026. **Public release:** September 10, 2026.
+
 A traceable Chinese language-quality workflow with original examples, intent labels, a domain-scoped glossary, severity decisions, proposed revisions and deterministic mechanical checks.
 
 **Origin:** This is a new independent portfolio demonstration authored with AI assistance on **2026-09-09**. Texts, labels and proposed corrections are constructed examples, not employer deliverables, real customer messages, or independent human judgments.

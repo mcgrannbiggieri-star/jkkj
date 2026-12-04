@@ -1,5 +1,7 @@
 # Chinese Search Relevance Evaluation
 
+> **Portfolio case authored:** September 9, 2026.<br>**Public release:** September 10, 2026.
+
 An inspectable Chinese query-to-result evaluation workflow: intent and context, graded candidate judgments, a deterministic lexical ranking baseline, and per-query ranking diagnostics.
 
 **Origin:** Independently authored with AI assistance on **2026-09-09**. All queries and candidate snippets are synthetic illustrations. They are not live search results, platform tasks, customer records, or independent human gold judgments.

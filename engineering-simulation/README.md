@@ -1,5 +1,7 @@
 # Engineering Simulation and Agent Evaluation
 
+> **Agent pilot completed and published:** December 3, 2026.
+
 Two worked cases turn engineering requirements into verifiable design decisions. Each case defines a finite design space, enumerates its operating conditions, checks every constraint, and explains why the selected parameters win. The portfolio uses a circuit simulator for the RC case and a numerical plant model for the PI control case.
 
 | Case | Design decision | Technical evidence |

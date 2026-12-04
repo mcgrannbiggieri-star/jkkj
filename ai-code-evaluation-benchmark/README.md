@@ -1,5 +1,7 @@
 # Code Evaluation Benchmark — Constructed Python Cases
 
+> **Related experience:** Python code evaluation, April–November 2024.<br>**Portfolio benchmark created:** September 9, 2026. **Public release:** September 10, 2026.
+
 An executable portfolio showing how to compare code candidates against explicit specifications, normal inputs, boundaries and invalid inputs, then trace preference decisions to exact test outcomes.
 
 **Origin:** Created with AI assistance on **2026-09-09**. The 40 candidate implementations are intentionally constructed fixtures: one reference and one erroneous implementation for each of 20 tasks. They are **not outputs sampled from real AI models**, historic client work or platform evaluation records.
